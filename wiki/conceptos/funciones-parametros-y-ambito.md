@@ -53,8 +53,15 @@ calcularRaiz(27, indice=3)
 Python decide si una variable usada dentro de una función es local o global con una regla simple: si en algún punto del cuerpo de la función se le **asigna** un valor, Python la trata como local — aunque exista una variable global con el mismo nombre ([[fuentes/introduccion-a-la-programacion-con-python-3]]). Esto provoca `UnboundLocalError` si se intenta leer esa variable antes de asignarle un valor dentro de la función, incluso si "obviamente" ya tiene un valor global. Para forzar que una función **modifique** (no solo lea) una variable global, hay que declararlo explícitamente al principio de la función: `global nombre_variable`. Sin esta declaración, Python simplemente crea una variable local nueva con el mismo nombre, que desaparece al terminar la función, dejando la global original intacta.
 
 ## Paso de parámetros: valor vs. referencia
-- **Por valor**: el parámetro formal recibe una *copia* del valor del parámetro actual; los cambios dentro del subprograma no afectan a la variable original. Es el comportamiento de los tipos simples (int, float, bool) en Python.
-- **Por referencia** (parámetro variable): se pasa la dirección de memoria del parámetro actual; los cambios dentro del subprograma sí modifican la variable original al volver. Corresponde al comportamiento de los objetos mutables en Python (p. ej. una [[conceptos/listas-python|lista]] modificada "in place" dentro de una función — ver sección anterior).
+Los dos modelos clásicos, presentes en Pascal, C++ y el pseudocódigo del libro (`E` / `E/S`):
+- **Por valor**: el parámetro formal recibe una *copia* del valor del parámetro actual; los cambios dentro del subprograma no afectan a la variable original.
+- **Por referencia** (parámetro variable): se pasa la dirección de memoria del parámetro actual; los cambios dentro del subprograma sí modifican la variable original al volver.
+
+**Python no usa ninguno de los dos según el tipo.** Siempre pasa una **referencia al objeto**: el parámetro es un nombre nuevo que apunta al mismo objeto que el argumento. A esto se lo suele llamar paso "por asignación" o "por objeto". Lo que cambia el resultado es la [[conceptos/mutabilidad-y-referencias|mutabilidad]] y qué hace la función con el parámetro:
+- Si **modifica el objeto** (`lista.append(x)`, `lista[0] = x`), el cambio se ve afuera, porque hay un solo objeto. Solo pasa con objetos mutables, como una [[conceptos/listas-python|lista]] modificada "in place" (ver sección anterior).
+- Si **reasigna el parámetro** (`n = n + 1`, `lista = []`), el nombre local pasa a apuntar a otro objeto y la variable original no cambia. Esto vale para cualquier tipo, también para listas.
+
+Con `int`, `str` o tuplas no hay forma de modificar el objeto, así que solo queda reasignar: por eso *parecen* pasarse por valor, aunque no se copian.
 
 ## Sobrecarga de funciones (C++/Java)
 Definir varias funciones con el **mismo nombre** pero distinta lista de parámetros (cantidad o tipo); el compilador elige cuál ejecutar según los argumentos de la llamada. C y Pascal no la soportan; C++ y Java sí. Python tampoco la soporta de forma nativa (se simula con parámetros opcionales o `*args`).
