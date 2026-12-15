@@ -51,7 +51,7 @@ Per `CLAUDE.md`, page bodies are **freeform**, not a fixed section template — 
 - Use `[[wikilinks]]` to connect pages to each other.
 - Cite sources with `[[fuentes/nombre]]`.
 - Include a `## Referencias` section at the end **only if** the page cites multiple sources.
-- **Maximum ~500 words per page.** If a page's content would exceed that, split it into sub-pages (e.g. `algoritmos-ordenamiento.md` + `algoritmos-ordenamiento-comparacion.md`) and link between them — don't let a single page balloon past the limit.
+- **Maximum ~500 words per page** (code blocks excluded; tolerated up to ~700). Beyond that, split into sub-pages following the pattern in `CLAUDE.md`: the original page stays as the parent with its intro, a `## Subpáginas` section and `## Referencias`; each sub-page starts with `> Subpágina de [[...]]` and inherits `tags` and `fuentes`. Exempt pages (study guides, course/book maps, TP analyses, single-class note summaries) are listed in `CLAUDE.md`.
 - Be concise: dense, information-rich summaries, not inflated prose.
 - Use absolute dates always (`2026-06-29`), never relative ones ("ayer", "la semana pasada").
 

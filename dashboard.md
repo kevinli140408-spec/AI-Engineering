@@ -46,12 +46,14 @@ where !titulo or !tipo or !creado or !actualizado or !tags
 
 ---
 
-## 3. Páginas que superan ~500 palabras (candidatas a dividir)
+## 3. Páginas que superan ~700 palabras (candidatas a dividir)
 
 ```dataview
 table file.size as "tamaño (bytes)", round(file.size / 8) as "~palabras (estimado)"
 from "wiki"
-where file.size > 4300
+where file.size > 5800
+and !startswith(file.name, "guia-estudio")
+and !startswith(file.name, "estructura-")
 sort file.size desc
 ```
 

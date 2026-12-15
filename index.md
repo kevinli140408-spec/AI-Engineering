@@ -33,7 +33,15 @@
 - [[fuentes/orden-busqueda-mm]] — Métodos de ordenamiento (selección, burbujeo, inserción) y búsqueda (2026-06-30)
 - [[fuentes/guia-estudio-algoritmia-mm]] — Guía de estudio integral de Algoritmia, 48 páginas (2026-06-30)
 - [[fuentes/joyanes-aguilar-fundamentos-de-programacion]] — Libro de texto Fundamentos de Programación, 802 págs., ingesta completa: 18 capítulos + 4 apéndices (2026-06-30 a 2026-07-01)
+- [[fuentes/joyanes-aguilar-cap01-05]] — Caps. 1-5: computadoras, metodología, estructura de un programa, estructuras selectivas y repetitivas (2026-12-15)
+- [[fuentes/joyanes-aguilar-cap06-09]] — Caps. 6-9: subprogramas, arrays, cadenas y archivos (2026-12-15)
+- [[fuentes/joyanes-aguilar-cap10-13]] — Caps. 10-13: ordenación, búsqueda, intercalación, estructuras dinámicas lineales y no lineales (2026-12-15)
+- [[fuentes/joyanes-aguilar-cap14-16]] — Caps. 14-16: recursividad, tipos abstractos de datos y diseño de clases (2026-12-15)
+- [[fuentes/joyanes-aguilar-cap17-18]] — Caps. 17-18: relaciones entre clases y resolución de problemas (2026-12-15)
+- [[fuentes/joyanes-aguilar-apendices]] — Apéndices A-D: especificación del lenguaje algorítmico UPSAM 2.0 (2026-12-15)
 - [[fuentes/introduccion-a-la-programacion-con-python-3]] — Libro de texto Marzal/Gracia/García (UJI), 408 págs., ingesta completa: 8 capítulos (2026-07-01)
+- [[fuentes/marzal-python3-cap01-04]] — Caps. 1-4: introducción, calculadora avanzada, programas y estructuras de control (2026-12-15)
+- [[fuentes/marzal-python3-cap05-08]] — Caps. 5-8: tipos estructurados (secuencias y clases), funciones y ficheros (2026-12-15)
 - [[fuentes/teoria-sistemas-clase1-uade]] — Clase 1: intro a Teoría de Sistemas, orígenes (Bertalanffy), elementos y tipos de sistemas (2026-07-24)
 - [[fuentes/teoria-sistemas-clase2-uade]] — Clase 2: enfoque reduccionista vs. enfoque sistémico (2026-07-24)
 - [[fuentes/teoria-sistemas-clase3-uade]] — Clase 3: propiedades de los sistemas (sinergia, entropía, homeostasis, retroalimentación) (2026-07-24)
@@ -149,28 +157,44 @@
 - [[conceptos/texto-argumentativo]] — Estructura: tema, problema, hipótesis, argumentación, refutación, conclusión
 - [[conceptos/pensamiento-computacional]] — Analizar problemas y diseñar soluciones sin necesidad de computadora
 - [[conceptos/algoritmo]] — Secuencia finita, repetible y correcta de pasos; pseudocódigo y diagramas
+- [[conceptos/algoritmo-propiedades-formales-e-historia]] — Las 5 propiedades formales (Knuth) y el origen del término
 - [[conceptos/lenguajes-de-programacion]] — Niveles (máquina/bajo/alto), compilados vs interpretados, paradigmas
+- [[conceptos/generaciones-de-lenguajes]] — De la 1.ª a la 5.ª generación: máquina, ensamblador, alto nivel, 4GL y lenguajes declarativos
 - [[conceptos/variable-programacion]] — Nombre, tipo de dato y dirección de memoria; tipos int/float/str/bool
+- [[conceptos/variables-asignacion-y-memoria]] — La asignación no es una ecuación, modelo de memoria, variables no inicializadas, reglas de identificadores
 - [[conceptos/estructura-secuencial]] — Acciones ejecutadas una tras otra, de arriba hacia abajo
 - [[conceptos/estructura-condicional]] — if/elif/else; operadores relacionales y lógicos (and/or)
+- [[conceptos/estructura-condicional-match-y-pseudocodigo]] — match-case (Python 3.10) y condicionales en pseudocódigo UPSAM
 - [[conceptos/estructura-iterativa]] — Ciclos while/for; contadores, acumuladores, ciclos infinitos; mientras/hacer-mientras/repetir/desde
+- [[conceptos/estructura-iterativa-pseudocodigo-y-for-in]] — Ciclos en pseudocódigo UPSAM y for…in sobre secuencias
 - [[conceptos/funciones-programacion]] — Programación modular; parámetros, return, módulos random/math/time; función vs. procedimiento, ámbito, paso por valor/referencia
+- [[conceptos/funciones-parametros-y-ambito]] — Parámetros por omisión y por nombre, retorno múltiple, ámbito local/global, paso por valor/referencia, sobrecarga
+- [[conceptos/funciones-biblioteca-y-lambda]] — Funciones de módulos (random, math, time), docstrings, lambda, funciones que modifican listas, funciones vs. procedimientos
 - [[conceptos/recursividad]] — Funciones que se llaman a sí mismas; directa/indirecta, condiciones de corrección, recursión vs. iteración
+- [[conceptos/recursividad-ejemplos-y-problemas]] — Factorial, Fibonacci, recursión sobre listas y problemas clásicos resueltos
 - [[conceptos/cadenas-de-caracteres]] — Strings: operadores, métodos, f-strings; equivalencias con funciones de cadena en pseudocódigo algorítmico
+- [[conceptos/cadenas-formato-y-escape]] — f-strings, format, secuencias de escape y conversión cadena ↔ lista
+- [[conceptos/cadenas-pseudocodigo-y-referencias]] — Cadenas en pseudocódigo UPSAM, copia por referencia, cadena vs. identificador
 - [[conceptos/listas-python]] — Estructura de datos ordenada y mutable; slicing, métodos, recorrido
+- [[conceptos/listas-python-slicing-y-metodos]] — Indexación, slicing y métodos de lista (append, insert, pop, sort…)
+- [[conceptos/listas-python-avanzado]] — map/filter, comprensiones, pass, matrices como lista de listas, identidad y mutabilidad
 - [[conceptos/algoritmos-busqueda]] — Búsqueda secuencial y binaria sobre listas; transformación de claves (hashing) y colisiones
 - [[conceptos/algoritmos-ordenamiento]] — Selección, burbujeo, inserción, Shell y quicksort
 - [[conceptos/intercalacion]] — Combinar dos vectores ordenados en uno solo (merge)
 - [[conceptos/paradigmas-de-programacion]] — Imperativo, declarativo, orientado a objetos, funcional; línea histórica de lenguajes
 - [[conceptos/organizacion-de-computadoras]] — Arquitectura Von Neumann, UCP, memoria, almacenamiento, sistema operativo
 - [[conceptos/representacion-de-la-informacion]] — Bits, sistemas de numeración, ASCII/Unicode, codificación de datos
+- [[conceptos/representacion-de-datos-numericos]] — Enteros, reales y formatos numéricos en memoria
 - [[conceptos/redes-y-web]] — LAN/WAN, cliente-servidor, P2P, Internet, Web 2.0
 - [[conceptos/metodologia-de-la-programacion]] — Fases de resolución de problemas, diseño descendente, programación modular y estructurada
 - [[conceptos/programacion-orientada-a-objetos]] — Objetos, clases, TAD, identificación de objetos en 4 pasos, abstracción, encapsulamiento, herencia, polimorfismo
+- [[conceptos/poo-en-python-y-lenguajes]] — Lenguajes orientados a objetos, modelado UML, ciclo de vida del objeto y clases en Python
 - [[conceptos/operadores-y-expresiones]] — Tipos de datos, operadores aritméticos/relacionales/lógicos, precedencia, funciones internas
 - [[conceptos/arrays-vectores-matrices]] — Arrays estáticos: vectores, matrices, almacenamiento en memoria (filas vs. columnas)
 - [[conceptos/estructuras-registros]] — Registros heterogéneos, arrays de estructuras, uniones, enumeraciones
 - [[conceptos/archivos-ficheros]] — Jerarquía de datos, organización secuencial/directa/indexada, streams vs. open() de Python
+- [[conceptos/archivos-en-python]] — Protocolo abrir → leer/escribir → cerrar, pickle, modos de apertura, try/except/finally y por qué cerrar
+- [[conceptos/archivos-en-python-lectura-y-formatos]] — Delimitadores, CSV sin módulos, seek(0), for vs. métodos de lectura, no cargar todo en memoria, UTF-8
 - [[conceptos/algoritmos-archivos]] — Algoritmos de creación/consulta/actualización; transformación de clave (hash), colisiones, indexación
 - [[conceptos/ordenacion-externa]] — Ordenación de archivos grandes: partición, fusión, mezcla directa/natural/equilibrada
 - [[conceptos/listas-enlazadas]] — Punteros, nodos, listas simple/circular/doblemente enlazada
@@ -185,9 +209,12 @@
 - [[conceptos/herencia]] — Generalización/especialización, herencia simple/múltiple, accesibilidad
 - [[conceptos/clases-abstractas]] — Clase y operación abstracta, redefinición, base del polimorfismo
 - [[conceptos/ciclo-de-vida-del-software]] — Modelo en cascada, Proceso Unificado, roles cliente/desarrollador/usuario
+- [[conceptos/modelo-en-cascada]] — Fases del modelo en cascada del ciclo de vida del software
 - [[conceptos/principios-diseno-software]] — Abstracción, ocultación, modularidad (acoplamiento/cohesión), las "-idades" de calidad
 - [[conceptos/estilo-y-documentacion]] — 12 reglas de estilo de programación; documentación de usuario vs. de sistema
+- [[conceptos/documentacion-de-programas]] — Documentación interna y externa; programa vs. sesión interactiva
 - [[conceptos/depuracion-y-pruebas]] — Tipos de error, técnicas de depuración, pruebas caja negra/blanca, verificación formal
+- [[conceptos/tecnicas-de-prueba]] — Selección de datos de prueba, técnicas de prueba (caja negra/blanca) y verificación formal
 - [[conceptos/lenguaje-algoritmico-upsam]] — Referencia formal del pseudocódigo: sintaxis, operadores, biblioteca estándar, POO
 - [[conceptos/guia-sintaxis-c]] — Preprocesador, macros, tipos/tamaños, punteros a funciones, campos de bits en C
 - [[conceptos/tipo-abstracto-de-dato]] — Modelo de dato que separa especificación (comportamiento) de implementación; base de la clase

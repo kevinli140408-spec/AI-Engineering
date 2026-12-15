@@ -54,7 +54,8 @@ aliases: ["Título Legible", "SIGLA"]          # opcional, ver abajo
 - Usar `[[enlaces wiki]]` para conectar páginas entre sí
 - Citar fuentes con `[[fuentes/nombre]]`
 - Incluir sección `## Referencias` al final si la página cita múltiples fuentes
-- Máximo ~500 palabras por página; si crece más, dividir en sub-páginas
+- Máximo ~500 palabras por página (sin contar bloques de código); se tolera hasta ~700. Si crece más, dividir en sub-páginas: la página original queda como página principal, con su introducción, una sección `## Subpáginas` con los enlaces y `## Referencias`; cada subpágina abre con `> Subpágina de [[...]]` y hereda `tags` y `fuentes`.
+- Exentas del límite: guías de estudio de parcial (`analisis/guia-estudio-*`), mapas de curso o de libro (`analisis/estructura-*`), análisis de TP y resúmenes de un único apunte de clase.
 
 ---
 
