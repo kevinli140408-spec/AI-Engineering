@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [lenguaje-c, preprocesador, punteros, sintaxis]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Guía de Sintaxis del Lenguaje C

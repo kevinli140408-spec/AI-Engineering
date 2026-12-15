@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [almacenamiento, hdd, ssd, nvme, m2, sata, bloques, fragmentacion]
-fuentes: [arquitectura-computadoras-clase9-apuntes-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 ---
 
 # Discos HDD y SSD

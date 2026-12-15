@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, epistemologia, metodo-cientifico]
-fuentes: [teoria-sistemas-clase2-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase2-uade]]"]
 ---
 
 # Enfoque Sistémico

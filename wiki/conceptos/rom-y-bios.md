@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, rom, bios, eeprom, arranque]
-fuentes: [arquitectura-computadoras-clase8-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
 ---
 
 # ROM y BIOS

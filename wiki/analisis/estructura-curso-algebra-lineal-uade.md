@@ -4,7 +4,7 @@ tipo: analisis
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [sintesis, algebra-lineal, uade]
-fuentes: [matrices-definiciones-operaciones-uade, determinante-matriz-inversa-uade, sistemas-ecuaciones-lineales-uade, espacios-vectoriales-uade, transformaciones-lineales-uade, autovalores-autovectores-diagonalizacion-uade, matriz-cambio-base-uade]
+fuentes: ["[[fuentes/matrices-definiciones-operaciones-uade]]", "[[fuentes/determinante-matriz-inversa-uade]]", "[[fuentes/sistemas-ecuaciones-lineales-uade]]", "[[fuentes/espacios-vectoriales-uade]]", "[[fuentes/transformaciones-lineales-uade]]", "[[fuentes/autovalores-autovectores-diagonalizacion-uade]]", "[[fuentes/matriz-cambio-base-uade]]"]
 ---
 
 # Estructura del Curso: Álgebra Lineal — Matrices y Sistemas

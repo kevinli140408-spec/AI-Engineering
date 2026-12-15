@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-28
 tags: [ciclo-de-vida, ingenieria-de-software, modelo-en-cascada, proceso-unificado, uml]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion, teoria-sistemas-clase6-uade]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/teoria-sistemas-clase6-uade]]"]
 ---
 
 # Ciclo de Vida del Software

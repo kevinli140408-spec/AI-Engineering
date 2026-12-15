@@ -2,9 +2,9 @@
 titulo: "Estructura del Curso de Arquitectura de Computadoras (UADE)"
 tipo: analisis
 creado: 2026-08-19
-actualizado: 2026-10-24
+actualizado: 2026-12-15
 tags: [hardware, uade, arquitectura-von-neumann, sistemas-de-numeracion, representacion, alu]
-fuentes: [arquitectura-computadoras-clase1-uade, arquitectura-computadoras-clase2-uade, arquitectura-computadoras-clase3-uade, arquitectura-computadoras-clase4-uade, arquitectura-computadoras-clase5-uade, arquitectura-computadoras-clase6-uade, arquitectura-computadoras-clase7-apunte-uade, arquitectura-computadoras-clase8-apunte-uade, arquitectura-computadoras-clase9-apuntes-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase6-uade]]", "[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 ---
 
 # Estructura del Curso de Arquitectura de Computadoras (UADE)
@@ -62,3 +62,7 @@ Guía completa y autocontenida del primer parcial: [[analisis/guia-estudio-parci
 - [[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]
 - [[fuentes/joyanes-aguilar-fundamentos-de-programacion]]
 - [[entidades/uade]]
+
+## Material de estudio (artefactos de Claude)
+- [[fuentes/artefacto-guia-arquitectura-computadoras-completa]] — guía de todo el curso (clases 1-9) con 50 preguntas de examen
+- [[fuentes/artefacto-guion-defensa-tpo2-arquitectura]] — guion de la defensa oral del TP de data center

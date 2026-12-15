@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-19
 actualizado: 2026-09-15
 tags: [hardware, arquitectura-von-neumann, cpu]
-fuentes: [arquitectura-computadoras-clase2-uade, arquitectura-computadoras-clase3-uade, arquitectura-computadoras-clase4-notas-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-notas-uade]]"]
 ---
 
 # Interrupciones

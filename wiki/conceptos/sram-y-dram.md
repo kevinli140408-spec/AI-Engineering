@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, ram, sram, dram, dimm, sincronia]
-fuentes: [arquitectura-computadoras-clase8-apunte-uade, arquitectura-computadoras-clase9-apuntes-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 ---
 
 # SRAM y DRAM

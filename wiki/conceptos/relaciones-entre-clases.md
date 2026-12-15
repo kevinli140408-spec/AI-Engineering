@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [uml, relaciones, asociacion, agregacion, composicion, multiplicidad]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Relaciones entre Clases: Dependencia, Asociación, Agregación

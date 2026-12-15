@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [algebra, conjuntos-numericos]
-fuentes: [numeros-reales-uade]
+fuentes: ["[[fuentes/numeros-reales-uade]]"]
 ---
 
 # Números Reales

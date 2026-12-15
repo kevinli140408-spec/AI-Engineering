@@ -5,7 +5,7 @@ description: Answers questions using existing wiki knowledge first, and research
 
 # Research Assistant Skill
 
-> Canonical spec: `CLAUDE.md` at the vault root defines the frontmatter schema, body conventions, and the general Query operation (answer using the wiki, optionally save as `analisis` if valuable). This skill implements Query, plus an external-research extension for when the wiki doesn't already have the answer. Shared operational detail lives in `../_shared/wiki-conventions.md`. Never contradicts `CLAUDE.md` — if anything here seems to conflict with it, `CLAUDE.md` wins.
+> Canonical spec: `CLAUDE.md` at the vault root defines the frontmatter schema, body conventions, and the general Query operation (answer using the wiki, optionally save as `analisis` if valuable). This skill implements Query, plus an external-research extension for when the wiki doesn't already have the answer. Shared operational detail lives in `../../_shared/wiki-conventions.md`. Never contradicts `CLAUDE.md` — if anything here seems to conflict with it, `CLAUDE.md` wins.
 
 ## Purpose
 Answer the user's question — from the existing wiki when possible, from external research when not — and turn anything worth keeping into structured wiki knowledge.

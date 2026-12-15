@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, espacios-vectoriales, base, coordenadas]
-fuentes: [espacios-vectoriales-uade]
+fuentes: ["[[fuentes/espacios-vectoriales-uade]]"]
 ---
 
 # Base de un Espacio Vectorial

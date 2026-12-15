@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-09-15
 actualizado: 2026-10-24
 tags: [empresa, arquitectura, risc, hardware]
-fuentes: [arquitectura-computadoras-clase5-uade, arquitectura-computadoras-clase5-notas-uade, arquitectura-computadoras-clase7-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase5-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 ---
 
 # ARM

@@ -4,7 +4,7 @@ tipo: analisis
 creado: 2026-09-16
 actualizado: 2026-10-24
 tags: [arquitectura-de-computadoras, uade, guia-de-estudio, parcial, representacion, alu]
-fuentes: [arquitectura-computadoras-clase1-uade, arquitectura-computadoras-clase2-uade, arquitectura-computadoras-clase3-uade, arquitectura-computadoras-clase4-uade, arquitectura-computadoras-clase4-notas-uade, arquitectura-computadoras-clase4-apunte-uade, arquitectura-computadoras-clase5-uade, arquitectura-computadoras-clase5-notas-uade, arquitectura-computadoras-clase5-apunte-uade, arquitectura-computadoras-clase6-uade, arquitectura-computadoras-clase6-notas-uade, arquitectura-computadoras-clase6-apunte-uade, arquitectura-computadoras-clase7-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase4-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase4-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase5-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase5-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase6-uade]]", "[[fuentes/arquitectura-computadoras-clase6-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase6-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 ---
 
 # Guía de Estudio — Primer Parcial de Arquitectura de Computadoras

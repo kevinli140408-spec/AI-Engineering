@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [persona, teoria-de-sistemas, enfoque-de-sistemas]
-fuentes: [teoria-sistemas-clase1-uade, teoria-sistemas-clase2-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]", "[[fuentes/teoria-sistemas-clase2-uade]]"]
 ---
 
 # John P. van Gigch

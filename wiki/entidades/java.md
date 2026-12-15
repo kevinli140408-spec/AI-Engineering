@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [java, lenguaje-de-programacion, herramienta]
-fuentes: [introduccion-a-la-programacion-con-python-3]
+fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 ---
 
 # Java (lenguaje)

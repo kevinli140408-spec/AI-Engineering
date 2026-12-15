@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Páginas sin enlaces salientes (candidatas a huérfanas)
+## 1. Páginas sin enlaces salientes
 
 ```dataview
 list
@@ -15,6 +15,17 @@ and tipo != "weekly-review"
 ```
 
 > Si aparecen páginas aquí → decirle a Claude: "agrega wikilinks a estas páginas: [lista]"
+
+### 1b. Páginas huérfanas (sin enlaces entrantes)
+
+```dataview
+list
+from "wiki"
+where length(file.inlinks) = 0
+and tipo != "weekly-review"
+```
+
+> Huérfana = nadie la enlaza (index.md sí cuenta). Si aparecen → "agrega backlinks a estas páginas: [lista]"
 
 ---
 
@@ -38,9 +49,9 @@ where !titulo or !tipo or !creado or !actualizado or !tags
 ## 3. Páginas que superan ~500 palabras (candidatas a dividir)
 
 ```dataview
-table file.size as "tamaño (bytes)", round(file.size / 4) as "~palabras"
+table file.size as "tamaño (bytes)", round(file.size / 8) as "~palabras (estimado)"
 from "wiki"
-where file.size > 2000
+where file.size > 4300
 sort file.size desc
 ```
 
@@ -72,7 +83,7 @@ group by tipo
 
 ---
 
-## 6. Todos los tags existentes y cuántas páginas los usan
+## 6. Tags de uso único (candidatos a unificar)
 
 ```dataview
 table length(rows) as total, rows.file.link as páginas
@@ -80,15 +91,16 @@ from "wiki"
 where tags
 flatten tags as tag
 group by tag
-sort length(rows) desc
+where length(rows) = 1
+sort tag asc
 ```
 
 > Tags que aparecen solo 1 vez → probablemente son variantes de otro tag ya existente (ej: `matematica` vs `matemáticas`). Decirle a Claude: "unifica estos tags: [lista]"
-> Tags con nombres muy similares → candidatos a consolidar en uno solo.
 
-## 7. Conceptos raices
+## 7. Tags más usados (top 20)
+
 ```dataview
-table length(rows) as total, rows.file.link as páginas
+table length(rows) as total
 from "wiki"
 where tags
 flatten tags as tag
@@ -96,6 +108,17 @@ group by tag
 sort length(rows) desc
 limit 20
 ```
+
+## 8. Artefactos de Claude registrados
+
+```dataview
+table titulo as artefacto, actualizado
+from "wiki/fuentes"
+where contains(tags, "artefacto-claude")
+sort file.name asc
+```
+
+> Inventario y procedimiento para agregar uno nuevo: [[entidades/claude-artifacts]].
 
 **Flujo de mantenimiento recomendado**
 

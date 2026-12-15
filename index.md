@@ -77,9 +77,18 @@
 - [[fuentes/programacion1-archivos-thompson]] — Clase 9: archivos de texto, apertura/lectura/escritura/cierre (2026-09-09)
 - [[fuentes/programacion1-json-thompson]] — Clase 9b: JSON, módulo json, JSON Lines (2026-09-09)
 - [[fuentes/programacion1-recursividad-thompson]] — Clase 10: recursividad, factorial, Fibonacci, listas, Torres de Hanoi (2026-09-09)
+- [[fuentes/artefacto-resumenes-clases-programacion1]] — Artefacto de Claude: resúmenes de Programación I, una pestaña por clase (1-9) (2026-12-15)
+- [[fuentes/artefacto-matematica-discreta-guia-parcial]] — Artefacto de Claude: guía del parcial de Matemática Discreta, clases 1-5 (lógica, conjuntos, Boole, combinatoria) (2026-12-15)
+- [[fuentes/artefacto-libro-redstone-minecraft]] — Artefacto de Claude: manual de redstone de Minecraft Java 26.3, en chino (compuertas, relojes, memoria) (2026-12-15)
+- [[fuentes/artefacto-guion-defensa-tpo2-arquitectura]] — Artefacto de Claude: guion de la defensa oral del TP de data center, Equipo 5 (2026-12-15)
+- [[fuentes/artefacto-matematica-discreta-clases-6-12]] — Artefacto de Claude: guía de Matemática Discreta, clases 5-12 (conteo, relaciones, inducción, grafos, recurrencias, grupos) (2026-12-15)
+- [[fuentes/artefacto-guia-fundamentos-quimica]] — Artefacto de Claude: guía práctica del parcial de Fundamentos de Química, unidades 1-6 (2026-12-15)
+- [[fuentes/artefacto-guia-tpo-programacion1]] — Artefacto de Claude: guía del TPO de Programación I, sistema de gestión de contactos (2026-12-15)
+- [[fuentes/artefacto-guia-arquitectura-computadoras-completa]] — Artefacto de Claude: guía completa de Arquitectura de Computadoras (clases 1-9) con 50 preguntas de examen (2026-12-15)
 
 ## Entidades
 - [[entidades/obsidian]] — Editor de notas markdown con enlaces bidireccionales
+- [[entidades/claude-artifacts]] — Documentos publicados por Claude en claude.ai; inventario de los 8 artefactos propios
 - [[entidades/uade]] — Universidad Argentina de la Empresa
 - [[entidades/python]] — Lenguaje de programación interpretado, alto nivel, multiparadigma
 - [[entidades/guido-van-rossum]] — Creador del lenguaje Python

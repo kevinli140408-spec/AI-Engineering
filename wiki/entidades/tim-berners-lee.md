@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [persona, web, internet, cern]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Tim Berners-Lee

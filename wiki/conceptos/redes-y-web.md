@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [redes, internet, web, cliente-servidor]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Redes y la Web

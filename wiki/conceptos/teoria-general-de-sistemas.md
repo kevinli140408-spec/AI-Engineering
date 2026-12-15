@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, epistemologia, interdisciplinariedad]
-fuentes: [teoria-sistemas-clase1-uade, teoria-sistemas-clase2-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]", "[[fuentes/teoria-sistemas-clase2-uade]]"]
 ---
 
 # Teoría General de Sistemas (TGS)

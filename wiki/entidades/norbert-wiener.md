@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [persona, cibernetica, matematica, historia-de-la-ciencia]
-fuentes: [teoria-sistemas-clase4-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase4-uade]]"]
 ---
 
 # Norbert Wiener

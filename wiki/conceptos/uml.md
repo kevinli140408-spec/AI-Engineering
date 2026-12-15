@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-28
 tags: [uml, modelado, diagramas, poo, omg]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # UML (Unified Modeling Language)

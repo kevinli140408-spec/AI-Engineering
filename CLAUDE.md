@@ -40,9 +40,12 @@ tipo: fuente | entidad | concepto | analisis
 creado: YYYY-MM-DD
 actualizado: YYYY-MM-DD
 tags: [tag1, tag2]
-fuentes: [nombre-de-fuente]   # solo para entidades/conceptos/análisis
+fuentes: ["[[fuentes/nombre-de-fuente]]"]   # solo para entidades/conceptos/análisis
 ---
 ```
+
+- `fuentes` se escribe como lista de wikilinks entre comillas (`"[[fuentes/x]]"`), no como nombres sueltos: así Obsidian los cuenta como enlaces (grafo, backlinks, clic en el panel de Propiedades) y Dataview los lee como links. Lista vacía: `fuentes: []`.
+- Los artefactos de Claude (documentos de claude.ai) se registran como `tipo: fuente` con el tag `artefacto-claude` y el enlace en el cuerpo; inventario en [[entidades/claude-artifacts]].
 
 ### Contenido
 - Usar `[[enlaces wiki]]` para conectar páginas entre sí

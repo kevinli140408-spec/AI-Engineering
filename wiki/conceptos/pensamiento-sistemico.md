@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, pensamiento-sistemico, quinta-disciplina]
-fuentes: [teoria-sistemas-clase7-uade, teoria-sistemas-clase8-uade, teoria-sistemas-clase9-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase7-uade]]", "[[fuentes/teoria-sistemas-clase8-uade]]", "[[fuentes/teoria-sistemas-clase9-uade]]"]
 ---
 
 # Pensamiento Sistémico

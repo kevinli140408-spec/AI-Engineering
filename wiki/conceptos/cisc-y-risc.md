@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-09-15
 actualizado: 2026-10-24
 tags: [cpu, isa, cisc, risc, x86, arm]
-fuentes: [arquitectura-computadoras-clase5-uade, arquitectura-computadoras-clase5-notas-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase5-notas-uade]]"]
 ---
 
 # CISC y RISC

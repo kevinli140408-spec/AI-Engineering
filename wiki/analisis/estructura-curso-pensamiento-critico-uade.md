@@ -4,7 +4,7 @@ tipo: analisis
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, uade, sintesis, curso]
-fuentes: [logica-mm, simbolizacion-proposiciones-mm, tablas-de-verdad-mm, relaciones-logicas-mm, razonamientos-mm, validez-razonamientos-mm, metodo-demostrativo-mm, logica-predicados-mm, argumentacion-inductiva-mm, falacias-materiales-mm, textos-argumentativos-mm]
+fuentes: ["[[fuentes/logica-mm]]", "[[fuentes/simbolizacion-proposiciones-mm]]", "[[fuentes/tablas-de-verdad-mm]]", "[[fuentes/relaciones-logicas-mm]]", "[[fuentes/razonamientos-mm]]", "[[fuentes/validez-razonamientos-mm]]", "[[fuentes/metodo-demostrativo-mm]]", "[[fuentes/logica-predicados-mm]]", "[[fuentes/argumentacion-inductiva-mm]]", "[[fuentes/falacias-materiales-mm]]", "[[fuentes/textos-argumentativos-mm]]"]
 ---
 
 # Estructura del Curso Pensamiento Crítico y Comunicación (UADE)

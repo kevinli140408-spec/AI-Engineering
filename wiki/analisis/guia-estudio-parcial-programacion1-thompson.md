@@ -4,7 +4,7 @@ tipo: analisis
 creado: 2026-09-16
 actualizado: 2026-09-16
 tags: [python, programacion, guia-de-estudio, parcial, listas, cadenas, funciones]
-fuentes: [programacion1-introduccion-thompson, programacion1-funciones-thompson, programacion1-listas1-thompson, programacion1-listas2-thompson, programacion1-cadenas1-thompson, programacion1-cadenas2-thompson]
+fuentes: ["[[fuentes/programacion1-introduccion-thompson]]", "[[fuentes/programacion1-funciones-thompson]]", "[[fuentes/programacion1-listas1-thompson]]", "[[fuentes/programacion1-listas2-thompson]]", "[[fuentes/programacion1-cadenas1-thompson]]", "[[fuentes/programacion1-cadenas2-thompson]]"]
 ---
 
 # Guía de Estudio — Programación I (Thompson), Clases 1 a 6

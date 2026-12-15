@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [pseudocodigo, upsam, referencia, sintaxis]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Lenguaje Algorítmico UPSAM 2.0 (referencia formal)

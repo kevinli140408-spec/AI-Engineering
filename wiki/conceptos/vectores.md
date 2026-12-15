@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [geometria, vectores, algebra-lineal]
-fuentes: [vectores-uade]
+fuentes: ["[[fuentes/vectores-uade]]"]
 ---
 
 # Vectores

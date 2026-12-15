@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [persona, hardware, historia-computacion, intel]
-fuentes: [arquitectura-computadoras-clase2-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase2-uade]]"]
 ---
 
 # Gordon Moore

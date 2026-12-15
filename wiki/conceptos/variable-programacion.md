@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-09-09
 tags: [variables, tipos-de-datos, python]
-fuentes: [algoritmos-secuenciales-mm, guia-estudio-algoritmia-mm, joyanes-aguilar-fundamentos-de-programacion, introduccion-a-la-programacion-con-python-3, programacion1-introduccion-thompson, programacion1-cadenas1-thompson]
+fuentes: ["[[fuentes/algoritmos-secuenciales-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-introduccion-thompson]]", "[[fuentes/programacion1-cadenas1-thompson]]"]
 ---
 
 # Variable (Programación)

@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-09-15
 tags: [bits, codificacion, ascii, unicode, sistemas-de-numeracion]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion, introduccion-a-la-programacion-con-python-3, arquitectura-computadoras-clase3-uade, arquitectura-computadoras-clase4-uade]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-uade]]"]
 ---
 
 # Representación de la Información

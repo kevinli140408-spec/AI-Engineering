@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [recoleccion-de-basura, memoria, poo, java, csharp, python]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Recolección de Basura (Garbage Collection)

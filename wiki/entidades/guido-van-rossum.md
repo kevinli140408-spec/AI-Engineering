@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-06-30
 actualizado: 2026-07-01
 tags: [persona, python, creador]
-fuentes: [guia-estudio-algoritmia-mm, introduccion-a-la-programacion-con-python-3]
+fuentes: ["[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 ---
 
 # Guido van Rossum

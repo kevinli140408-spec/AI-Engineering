@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, ingenieria-de-software, analisis-estructurado, dfd, der]
-fuentes: [teoria-sistemas-clase6-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase6-uade]]"]
 ---
 
 # Metodología de Análisis Estructurada

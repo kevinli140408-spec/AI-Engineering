@@ -4,7 +4,7 @@ tipo: analisis
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [algoritmia, programacion, sintesis, uade, joyanes-aguilar]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Estructura del Libro *Fundamentos de Programación* y su relación con el curso UADE

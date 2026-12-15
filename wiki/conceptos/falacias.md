@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, falacias, argumentacion]
-fuentes: [falacias-materiales-mm]
+fuentes: ["[[fuentes/falacias-materiales-mm]]"]
 ---
 
 # Falacias

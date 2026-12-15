@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, sistemas-de-ecuaciones]
-fuentes: [sistemas-ecuaciones-lineales-uade]
+fuentes: ["[[fuentes/sistemas-ecuaciones-lineales-uade]]"]
 ---
 
 # Sistema de Ecuaciones Lineales

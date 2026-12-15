@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [empresa, hardware, x86, procesadores]
-fuentes: [arquitectura-computadoras-clase6-apunte-uade, arquitectura-computadoras-clase7-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase6-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 ---
 
 # Intel

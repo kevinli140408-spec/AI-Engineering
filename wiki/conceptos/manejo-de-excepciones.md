@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [excepciones, try-except, python, manejo-de-errores]
-fuentes: [introduccion-a-la-programacion-con-python-3, programacion1-excepciones-thompson]
+fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-excepciones-thompson]]"]
 ---
 
 # Manejo de Excepciones (try/except)

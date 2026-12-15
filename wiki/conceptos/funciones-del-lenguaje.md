@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, lenguaje, comunicacion]
-fuentes: [logica-mm]
+fuentes: ["[[fuentes/logica-mm]]"]
 ---
 
 # Funciones del Lenguaje

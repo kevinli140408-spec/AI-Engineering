@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, induccion, razonamiento]
-fuentes: [argumentacion-inductiva-mm]
+fuentes: ["[[fuentes/argumentacion-inductiva-mm]]"]
 ---
 
 # Argumentación Inductiva

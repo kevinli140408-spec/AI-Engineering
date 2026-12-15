@@ -2,9 +2,9 @@
 titulo: "TP de Data Center — Arquitectura de Computadoras (síntesis Clases 7-9)"
 tipo: analisis
 creado: 2026-10-24
-actualizado: 2026-10-24
+actualizado: 2026-12-15
 tags: [arquitectura-de-computadoras, tp, data-center, evaluacion, compatibilidad]
-fuentes: [arquitectura-computadoras-clase7-apunte-uade, arquitectura-computadoras-clase8-apunte-uade, arquitectura-computadoras-clase9-apuntes-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 ---
 
 # TP de Data Center — síntesis de las Clases 7, 8 y 9
@@ -60,3 +60,4 @@ Las 12 preguntas del apunte cubren DRAM/SRAM, Dual Channel, DDR vs. GDDR/HBM, an
 ## Referencias
 - [[fuentes/arquitectura-computadoras-clase7-apunte-uade]] · [[fuentes/arquitectura-computadoras-clase8-apunte-uade]] · [[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]
 - [[analisis/estructura-curso-arquitectura-computadoras-uade]]
+- Defensa oral: [[fuentes/artefacto-guion-defensa-tpo2-arquitectura]]

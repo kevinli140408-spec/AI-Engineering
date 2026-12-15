@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [geometria, rectas, algebra-lineal]
-fuentes: [rectas-uade]
+fuentes: ["[[fuentes/rectas-uade]]"]
 ---
 
 # Rectas

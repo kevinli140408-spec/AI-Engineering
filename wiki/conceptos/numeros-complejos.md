@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [algebra, numeros-complejos]
-fuentes: [complejos-uade]
+fuentes: ["[[fuentes/complejos-uade]]"]
 ---
 
 # Números Complejos

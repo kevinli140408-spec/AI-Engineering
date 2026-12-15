@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, propiedades-sistemicas, homeostasis]
-fuentes: [teoria-sistemas-clase3-uade, teoria-sistemas-clase4-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase3-uade]]", "[[fuentes/teoria-sistemas-clase4-uade]]"]
 ---
 
 # Homeostasis

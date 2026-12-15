@@ -5,7 +5,7 @@ description: Converts raw source document(s) — PDF, PPT, Word, Markdown, notes
 
 # Ingest Skill
 
-> Canonical spec: `CLAUDE.md` at the vault root defines the frontmatter schema, body conventions, and the general Ingest operation. Shared operational detail (batch handling, large files, archiving) lives in `../_shared/wiki-conventions.md`. This file adds only what's specific to Ingest, and never contradicts `CLAUDE.md` — if anything here seems to conflict with it, `CLAUDE.md` wins.
+> Canonical spec: `CLAUDE.md` at the vault root defines the frontmatter schema, body conventions, and the general Ingest operation. Shared operational detail (batch handling, large files, archiving) lives in `../../_shared/wiki-conventions.md`. This file adds only what's specific to Ingest, and never contradicts `CLAUDE.md` — if anything here seems to conflict with it, `CLAUDE.md` wins.
 
 ## Purpose
 Convert raw sources into structured wiki knowledge, with the user's input on what to emphasize.

@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [persona, hardware, historia-computacion, electricidad]
-fuentes: [arquitectura-computadoras-clase1-uade, arquitectura-computadoras-clase2-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]"]
 ---
 
 # Thomas Edison

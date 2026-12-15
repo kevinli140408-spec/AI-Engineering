@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [empresa, hardware, gpu, ia]
-fuentes: [arquitectura-computadoras-clase7-apunte-uade, arquitectura-computadoras-clase8-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
 ---
 
 # NVIDIA

@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [python, graficos, turtle, interfaz-grafica]
-fuentes: [introduccion-a-la-programacion-con-python-3]
+fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 ---
 
 # Gráficos de Tortuga (módulo turtle)

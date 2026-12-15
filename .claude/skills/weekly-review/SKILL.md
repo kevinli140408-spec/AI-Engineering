@@ -5,7 +5,7 @@ description: Generates a dated, read-only weekly report on wiki activity, health
 
 # Weekly Review Skill
 
-> Extension beyond `CLAUDE.md`'s three core operations — this is a periodic, report-only variant of the Lint operation. It never edits content pages; for on-demand fixes, use `wiki-maintenance` instead. Frontmatter schema and body conventions still follow `CLAUDE.md` / `../_shared/wiki-conventions.md` wherever applicable.
+> Extension beyond `CLAUDE.md`'s three core operations — this is a periodic, report-only variant of the Lint operation. It never edits content pages; for on-demand fixes, use `wiki-maintenance` instead. Frontmatter schema and body conventions still follow `CLAUDE.md` / `../../_shared/wiki-conventions.md` wherever applicable.
 
 ## Purpose
 Produce a periodic, read-only, dated health report on the knowledge wiki.

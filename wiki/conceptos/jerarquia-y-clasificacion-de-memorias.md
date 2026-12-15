@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, jerarquia, volatilidad, latencia, acceso]
-fuentes: [arquitectura-computadoras-clase8-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
 ---
 
 # Jerarquía y Clasificación de Memorias

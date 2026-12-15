@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-30
 tags: [logica, tautologia, contradiccion, contingencia]
-fuentes: [tablas-de-verdad-mm]
+fuentes: ["[[fuentes/tablas-de-verdad-mm]]"]
 ---
 
 # Clasificación de Proposiciones

@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, arquitectura-von-neumann, sistemas-embebidos]
-fuentes: [arquitectura-computadoras-clase2-uade, arquitectura-computadoras-clase3-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]"]
 ---
 
 # Arquitectura Harvard

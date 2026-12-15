@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [c, cplusplus, lenguaje-de-programacion, herramienta]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # C / C++ (lenguajes)

@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, historia-computacion, intel, transistores]
-fuentes: [arquitectura-computadoras-clase2-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase2-uade]]"]
 ---
 
 # Ley de Moore

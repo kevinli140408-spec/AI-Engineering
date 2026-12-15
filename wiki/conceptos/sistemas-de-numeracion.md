@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-19
 actualizado: 2026-10-24
 tags: [hardware, sistemas-de-numeracion, binario]
-fuentes: [arquitectura-computadoras-clase3-uade, arquitectura-computadoras-clase4-apunte-uade, arquitectura-computadoras-clase5-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase5-apunte-uade]]"]
 ---
 
 # Sistemas de Numeración

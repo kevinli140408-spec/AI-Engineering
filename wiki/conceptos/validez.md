@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, validez, razonamiento]
-fuentes: [validez-razonamientos-mm]
+fuentes: ["[[fuentes/validez-razonamientos-mm]]"]
 ---
 
 # Validez de Razonamientos

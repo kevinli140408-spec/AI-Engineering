@@ -5,7 +5,7 @@ description: Commits and pushes wiki changes to the git repository with a descri
 
 # Git Backup Skill
 
-> The safety rule "never delete wiki pages" (see `../_shared/wiki-conventions.md`) extends here to git history: never run destructive git commands without explicit confirmation.
+> The safety rule "never delete wiki pages" (see `../../_shared/wiki-conventions.md`) extends here to git history: never run destructive git commands without explicit confirmation.
 
 ## Purpose
 Backup and version control the knowledge wiki.

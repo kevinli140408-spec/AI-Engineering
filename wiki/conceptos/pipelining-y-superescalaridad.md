@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-09-15
 actualizado: 2026-09-15
 tags: [cpu, pipelining, paralelismo, arquitectura]
-fuentes: [arquitectura-computadoras-clase5-uade, arquitectura-computadoras-clase5-notas-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase5-notas-uade]]"]
 ---
 
 # Pipelining y Superescalaridad

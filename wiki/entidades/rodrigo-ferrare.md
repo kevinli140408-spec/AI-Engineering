@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [persona, docente, uade]
-fuentes: [teoria-sistemas-clase1-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]"]
 ---
 
 # Ing. Rodrigo Ferrare

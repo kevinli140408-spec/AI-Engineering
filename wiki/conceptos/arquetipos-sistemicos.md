@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, pensamiento-sistemico, arquetipos-sistemicos, quinta-disciplina]
-fuentes: [teoria-sistemas-clase9-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase9-uade]]"]
 ---
 
 # Arquetipos Sistémicos

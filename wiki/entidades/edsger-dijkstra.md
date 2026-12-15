@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [persona, algoritmos, programacion-estructurada, verificacion-formal]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Edsger W. Dijkstra

@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-06-30
 actualizado: 2026-09-09
 tags: [python, lenguaje-de-programacion, herramienta]
-fuentes: [guia-estudio-algoritmia-mm, pensamiento-computacional-mm, introduccion-a-la-programacion-con-python-3, programacion1-introduccion-thompson]
+fuentes: ["[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/pensamiento-computacional-mm]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-introduccion-thompson]]"]
 ---
 
 # Python (lenguaje)

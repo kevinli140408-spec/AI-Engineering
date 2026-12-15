@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, autovalores, autovectores]
-fuentes: [autovalores-autovectores-diagonalizacion-uade]
+fuentes: ["[[fuentes/autovalores-autovectores-diagonalizacion-uade]]"]
 ---
 
 # Autovalores y Autovectores

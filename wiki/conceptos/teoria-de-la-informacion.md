@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, teoria-de-la-informacion, comunicacion]
-fuentes: [teoria-sistemas-clase4-uade, teoria-sistemas-clase5-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase4-uade]]", "[[fuentes/teoria-sistemas-clase5-uade]]"]
 ---
 
 # Teoría de la Información

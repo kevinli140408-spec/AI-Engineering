@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-06-25
 actualizado: 2026-06-25
 tags: [herramienta, editor, markdown]
-fuentes: [bienvenido-obsidian]
+fuentes: ["[[fuentes/bienvenido-obsidian]]"]
 ---
 
 # Obsidian

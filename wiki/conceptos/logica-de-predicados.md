@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, predicados, cuantificadores]
-fuentes: [logica-predicados-mm]
+fuentes: ["[[fuentes/logica-predicados-mm]]"]
 ---
 
 # Lógica de Predicados

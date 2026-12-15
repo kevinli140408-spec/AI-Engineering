@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, electricidad, transistores, semiconductores]
-fuentes: [arquitectura-computadoras-clase2-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase2-uade]]"]
 ---
 
 # Semiconductores y Transistores

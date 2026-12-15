@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [estructuras-de-control, secuencial, python]
-fuentes: [algoritmos-secuenciales-mm, guia-estudio-algoritmia-mm]
+fuentes: ["[[fuentes/algoritmos-secuenciales-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]"]
 ---
 
 # Estructura de Control Secuencial

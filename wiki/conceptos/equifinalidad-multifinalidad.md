@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, propiedades-sistemicas]
-fuentes: [teoria-sistemas-clase3-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase3-uade]]"]
 ---
 
 # Equifinalidad y Multifinalidad

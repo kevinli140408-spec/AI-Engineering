@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, demostracion, reglas-logicas, leyes-logicas]
-fuentes: [metodo-demostrativo-mm]
+fuentes: ["[[fuentes/metodo-demostrativo-mm]]"]
 ---
 
 # Método Demostrativo

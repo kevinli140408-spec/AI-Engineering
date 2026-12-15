@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [pensamiento-computacional, algoritmia, resolucion-de-problemas]
-fuentes: [pensamiento-computacional-mm, guia-estudio-algoritmia-mm]
+fuentes: ["[[fuentes/pensamiento-computacional-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]"]
 ---
 
 # Pensamiento Computacional

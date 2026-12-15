@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, electricidad, ley-de-ohm]
-fuentes: [arquitectura-computadoras-clase1-uade, arquitectura-computadoras-clase2-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]"]
 ---
 
 # Electricidad Básica Aplicada a Hardware

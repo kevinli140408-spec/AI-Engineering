@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-30
 tags: [logica, tablas-de-verdad, conectivas]
-fuentes: [tablas-de-verdad-mm]
+fuentes: ["[[fuentes/tablas-de-verdad-mm]]"]
 ---
 
 # Tabla de Verdad

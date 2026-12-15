@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-09-15
 actualizado: 2026-09-15
 tags: [punto-flotante, ieee-754, representacion]
-fuentes: [arquitectura-computadoras-clase4-uade, introduccion-a-la-programacion-con-python-3]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 ---
 
 # Punto Flotante IEEE 754

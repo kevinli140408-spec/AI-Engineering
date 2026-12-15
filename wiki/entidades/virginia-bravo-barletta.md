@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [profesora, uade, algebra-lineal]
-fuentes: [transformaciones-lineales-uade, autovalores-autovectores-diagonalizacion-uade, matriz-cambio-base-uade]
+fuentes: ["[[fuentes/transformaciones-lineales-uade]]", "[[fuentes/autovalores-autovectores-diagonalizacion-uade]]", "[[fuentes/matriz-cambio-base-uade]]"]
 ---
 
 # Virginia Bravo Barletta

@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [argumentacion, escritura, texto-argumentativo]
-fuentes: [textos-argumentativos-mm]
+fuentes: ["[[fuentes/textos-argumentativos-mm]]"]
 ---
 
 # Texto Argumentativo

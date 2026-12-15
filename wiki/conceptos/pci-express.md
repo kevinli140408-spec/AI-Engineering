@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [pcie, carriles, ancho-de-banda, entrada-salida, compatibilidad]
-fuentes: [arquitectura-computadoras-clase9-apuntes-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 ---
 
 # PCI Express (PCIe) y Arquitectura de E/S Moderna

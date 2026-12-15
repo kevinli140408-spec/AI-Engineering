@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, relaciones-logicas, tablas-de-verdad]
-fuentes: [relaciones-logicas-mm]
+fuentes: ["[[fuentes/relaciones-logicas-mm]]"]
 ---
 
 # Relaciones Lógicas

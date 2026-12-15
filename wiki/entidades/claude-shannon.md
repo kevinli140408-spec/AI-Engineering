@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-07-24
 actualizado: 2026-09-15
 tags: [persona, teoria-de-la-informacion, matematica, historia-de-la-ciencia]
-fuentes: [teoria-sistemas-clase4-uade, arquitectura-computadoras-clase5-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase5-uade]]"]
 ---
 
 # Claude Elwood Shannon

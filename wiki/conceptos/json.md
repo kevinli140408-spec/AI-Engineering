@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [json, python, modulo-json, serializacion, jsonl]
-fuentes: [programacion1-json-thompson]
+fuentes: ["[[fuentes/programacion1-json-thompson]]"]
 ---
 
 # JSON (JavaScript Object Notation)

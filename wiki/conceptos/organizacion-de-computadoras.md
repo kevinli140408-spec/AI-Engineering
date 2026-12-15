@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-10-24
 tags: [hardware, arquitectura-von-neumann, memoria, procesadores]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion, arquitectura-computadoras-clase2-uade]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]"]
 ---
 
 # Organización de una Computadora

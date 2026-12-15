@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, filosofia, razonamiento]
-fuentes: [logica-mm, razonamientos-mm]
+fuentes: ["[[fuentes/logica-mm]]", "[[fuentes/razonamientos-mm]]"]
 ---
 
 # Lógica

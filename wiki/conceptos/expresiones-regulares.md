@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [expresiones-regulares, regex, python, modulo-re]
-fuentes: [programacion1-expresiones-regulares-thompson]
+fuentes: ["[[fuentes/programacion1-expresiones-regulares-thompson]]"]
 ---
 
 # Expresiones Regulares

@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, endianness, direccionamiento, hexadecimal]
-fuentes: [arquitectura-computadoras-clase5-apunte-uade, arquitectura-computadoras-clase8-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase5-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
 ---
 
 # Endianness

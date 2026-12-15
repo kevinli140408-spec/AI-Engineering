@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [especificaciones, intel, amd, turbo, nucleos-hibridos, binning, tp]
-fuentes: [arquitectura-computadoras-clase7-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 ---
 
 # Cómo Leer las Especificaciones de un Procesador

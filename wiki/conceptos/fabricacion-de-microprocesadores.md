@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [fabricacion, silicio, oblea, fotolitografia, semiconductores]
-fuentes: [arquitectura-computadoras-clase7-apunte-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 ---
 
 # Fabricación de Microprocesadores

@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [geometria, planos, algebra-lineal]
-fuentes: [planos-uade]
+fuentes: ["[[fuentes/planos-uade]]"]
 ---
 
 # Planos

@@ -4,7 +4,7 @@ tipo: analisis
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [python, programacion, sintesis, uji, joyanes-aguilar, uade]
-fuentes: [introduccion-a-la-programacion-con-python-3, joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Estructura del Libro *Introducción a la Programación con Python 3* (Marzal et al.) y su relación con el resto del wiki

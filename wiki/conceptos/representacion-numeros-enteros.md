@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-09-15
 actualizado: 2026-09-15
 tags: [representacion, binario, complemento-a-dos, punto-fijo]
-fuentes: [arquitectura-computadoras-clase4-uade, arquitectura-computadoras-clase4-notas-uade]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase4-notas-uade]]"]
 ---
 
 # Representación de Números Enteros

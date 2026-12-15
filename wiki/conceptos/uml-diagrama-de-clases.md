@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-28
 tags: [uml, diagrama-de-clases, objetos, visibilidad, ocl]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 
 # Diagrama de Clases UML: Notación de Objetos y Clases

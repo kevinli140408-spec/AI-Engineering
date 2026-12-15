@@ -4,7 +4,7 @@ tipo: analisis
 creado: 2026-06-30
 actualizado: 2026-07-01
 tags: [algoritmia, uade, sintesis, curso, python]
-fuentes: [pensamiento-computacional-mm, algoritmos-secuenciales-mm, control-flujo-ciclos-mm, funciones-existentes-mm, resumen-clase5-mm, cadenas-caracteres-mm, taller-listas-mm, funciones-listas-mm, listas-python-mm, orden-busqueda-mm, guia-estudio-algoritmia-mm]
+fuentes: ["[[fuentes/pensamiento-computacional-mm]]", "[[fuentes/algoritmos-secuenciales-mm]]", "[[fuentes/control-flujo-ciclos-mm]]", "[[fuentes/funciones-existentes-mm]]", "[[fuentes/resumen-clase5-mm]]", "[[fuentes/cadenas-caracteres-mm]]", "[[fuentes/taller-listas-mm]]", "[[fuentes/funciones-listas-mm]]", "[[fuentes/listas-python-mm]]", "[[fuentes/orden-busqueda-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]"]
 ---
 
 # Estructura del Curso Fundamentos de Informática / Algoritmia (UADE)

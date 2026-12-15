@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-09-09
 tags: [cadenas, strings, python]
-fuentes: [cadenas-caracteres-mm, joyanes-aguilar-fundamentos-de-programacion, introduccion-a-la-programacion-con-python-3, programacion1-cadenas1-thompson, programacion1-cadenas2-thompson]
+fuentes: ["[[fuentes/cadenas-caracteres-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-cadenas1-thompson]]", "[[fuentes/programacion1-cadenas2-thompson]]"]
 ---
 
 # Cadenas de Caracteres (Strings)

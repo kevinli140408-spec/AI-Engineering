@@ -4,7 +4,7 @@ tipo: entidad
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [docente, python, programacion]
-fuentes: [programacion1-introduccion-thompson, programacion1-funciones-thompson, programacion1-listas1-thompson, programacion1-listas2-thompson, programacion1-cadenas1-thompson, programacion1-cadenas2-thompson, programacion1-expresiones-regulares-thompson, programacion1-tuplas-conjuntos-diccionarios-thompson, programacion1-excepciones-thompson, programacion1-archivos-thompson, programacion1-json-thompson, programacion1-recursividad-thompson]
+fuentes: ["[[fuentes/programacion1-introduccion-thompson]]", "[[fuentes/programacion1-funciones-thompson]]", "[[fuentes/programacion1-listas1-thompson]]", "[[fuentes/programacion1-listas2-thompson]]", "[[fuentes/programacion1-cadenas1-thompson]]", "[[fuentes/programacion1-cadenas2-thompson]]", "[[fuentes/programacion1-expresiones-regulares-thompson]]", "[[fuentes/programacion1-tuplas-conjuntos-diccionarios-thompson]]", "[[fuentes/programacion1-excepciones-thompson]]", "[[fuentes/programacion1-archivos-thompson]]", "[[fuentes/programacion1-json-thompson]]", "[[fuentes/programacion1-recursividad-thompson]]"]
 ---
 
 # Ricardo Thompson

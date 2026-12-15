@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-10-24
 tags: [logica, proposiciones]
-fuentes: [logica-mm, simbolizacion-proposiciones-mm, tablas-de-verdad-mm]
+fuentes: ["[[fuentes/logica-mm]]", "[[fuentes/simbolizacion-proposiciones-mm]]", "[[fuentes/tablas-de-verdad-mm]]"]
 ---
 
 # Proposición

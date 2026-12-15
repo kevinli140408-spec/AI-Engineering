@@ -5,7 +5,7 @@ description: On-demand health check and light cleanup of the Obsidian wiki — f
 
 # Wiki Maintenance Skill
 
-> Canonical spec: `CLAUDE.md` at the vault root defines the Lint operation this skill implements (buscar contradicciones, identificar páginas huérfanas, detectar conceptos mencionados pero sin página propia, verificar index.md, sugerir fuentes o preguntas para llenar vacíos), plus the frontmatter schema/body conventions. Shared operational detail lives in `../_shared/wiki-conventions.md`. Never contradicts `CLAUDE.md`.
+> Canonical spec: `CLAUDE.md` at the vault root defines the Lint operation this skill implements (buscar contradicciones, identificar páginas huérfanas, detectar conceptos mencionados pero sin página propia, verificar index.md, sugerir fuentes o preguntas para llenar vacíos), plus the frontmatter schema/body conventions. Shared operational detail lives in `../../_shared/wiki-conventions.md`. Never contradicts `CLAUDE.md`.
 
 ## Purpose
 On-demand Lint: health check and light cleanup of the wiki, anytime the user asks — not tied to a weekly schedule (that's `weekly-review`, which produces a dated report instead of acting directly).

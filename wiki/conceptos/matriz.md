@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, matrices]
-fuentes: [matrices-definiciones-operaciones-uade]
+fuentes: ["[[fuentes/matrices-definiciones-operaciones-uade]]"]
 ---
 
 # Matriz

@@ -1,6 +1,6 @@
 # Wiki Conventions (Shared Reference)
 
-> Location: `.claude/skills/_shared/wiki-conventions.md` — referenced via `../_shared/wiki-conventions.md` from each skill's SKILL.md: `ingest`, `wiki-maintenance`, `research-assistant`, `weekly-review`, `git-backup`.
+> Location: `.claude/_shared/wiki-conventions.md` — referenced via `../../_shared/wiki-conventions.md` from each skill's SKILL.md: `ingest`, `wiki-maintenance`, `research-assistant`, `weekly-review`, `git-backup`.
 > Purpose: single source of truth for rules that were previously duplicated (and drifting) across multiple skills.
 >
 > **Authority order: `CLAUDE.md` (at the vault root) is the canonical operating spec — it defines the frontmatter schema, body conventions, and the three core operations (Ingest, Query, Lint). This file does not override anything in `CLAUDE.md`. It only adds: (a) extra optional fields/conventions not addressed by `CLAUDE.md`, and (b) operational detail for skills `CLAUDE.md` doesn't itself define (batch processing, weekly reports, git backup). If this file and `CLAUDE.md` ever appear to conflict, `CLAUDE.md` wins — flag the conflict to the user rather than silently picking one.**
@@ -28,7 +28,7 @@ tipo: fuente | entidad | concepto | analisis
 creado: YYYY-MM-DD
 actualizado: YYYY-MM-DD
 tags: [tag1, tag2]
-fuentes: [nombre-de-fuente]   # solo para entidades/conceptos/analisis — NOT on tipo: fuente pages
+fuentes: ["[[fuentes/nombre-de-fuente]]"]   # solo para entidades/conceptos/analisis — NOT on tipo: fuente pages
 ---
 ```
 
@@ -37,7 +37,7 @@ fuentes: [nombre-de-fuente]   # solo para entidades/conceptos/analisis — NOT o
 - `creado`: ISO date, set once when the page is first created, never overwritten afterward.
 - `actualizado`: ISO date, **bumped every time the page's content changes** (including append-only updates). On first creation, `actualizado` equals `creado`.
 - `tags`: lowercase, hyphenated, no `#` prefix. At least 1 tag.
-- `fuentes`: array of `fuente` page names (not arbitrary URLs/paths) this page draws on. Only present on `entidad`/`concepto`/`analisis` pages — a `tipo: fuente` page doesn't reference itself here; its own provenance (original file path, URL) goes in its body, not in frontmatter.
+- `fuentes`: array of quoted wikilinks to `fuente` pages (`"[[fuentes/x]]"`, not bare names, URLs or paths) this page draws on. Quoted wikilinks make Obsidian count them as real links (graph, backlinks, clickable in the Properties panel) and Dataview reads them as links. Empty list: `fuentes: []`. Only present on `entidad`/`concepto`/`analisis` pages — a `tipo: fuente` page doesn't reference itself here; its own provenance (original file path, URL) goes in its body, not in frontmatter.
 
 **Optional extension field (not in `CLAUDE.md`, additive only):**
 - `aliases: [alias-uno, alias-dos]` — may be added to `entidad`/`concepto` pages to support the duplicate-detection rule in §5. This is a convenience field on top of the canonical schema, not a replacement for anything in it. Omit it if you'd rather keep pages strictly to the `CLAUDE.md` field set; duplicate detection still works via title matching without it, just less precisely.
@@ -102,7 +102,7 @@ Per `CLAUDE.md`, exactly:
 - [[analisis/nombre]] — Descripción breve
 ```
 
-**`log.md`** (reverse-chronological), one entry per operation:
+**`log.md`** (chronological: append new entries at the end of the file), one entry per operation:
 ```markdown
 ## [YYYY-MM-DD] tipo | Título
 Descripción breve de lo que se hizo.

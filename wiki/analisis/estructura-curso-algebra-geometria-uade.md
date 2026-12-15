@@ -4,7 +4,7 @@ tipo: analisis
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [sintesis, algebra, geometria, uade]
-fuentes: [numeros-reales-uade, complejos-uade, polinomios-uade, vectores-uade, rectas-uade, planos-uade, conicas-uade, superficies-uade]
+fuentes: ["[[fuentes/numeros-reales-uade]]", "[[fuentes/complejos-uade]]", "[[fuentes/polinomios-uade]]", "[[fuentes/vectores-uade]]", "[[fuentes/rectas-uade]]", "[[fuentes/planos-uade]]", "[[fuentes/conicas-uade]]", "[[fuentes/superficies-uade]]"]
 ---
 
 # Estructura del Curso: Elementos de Álgebra y Geometría

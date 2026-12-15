@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-09-09
 tags: [torres-de-hanoi, recursividad, algoritmia]
-fuentes: [joyanes-aguilar-fundamentos-de-programacion, programacion1-recursividad-thompson]
+fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/programacion1-recursividad-thompson]]"]
 ---
 
 # Torres de Hanoi

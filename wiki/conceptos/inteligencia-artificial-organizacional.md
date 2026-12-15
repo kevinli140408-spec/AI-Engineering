@@ -4,7 +4,7 @@ tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, inteligencia-artificial, sistemas-expertos, redes-neuronales, iot]
-fuentes: [teoria-sistemas-clase5-uade]
+fuentes: ["[[fuentes/teoria-sistemas-clase5-uade]]"]
 ---
 
 # Inteligencia Artificial en las Organizaciones
