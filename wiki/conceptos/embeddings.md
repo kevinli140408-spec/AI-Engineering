@@ -3,7 +3,7 @@ titulo: "Embeddings (Representaciones Vectoriales)"
 tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [embeddings, vectores, semantica, nlp, rag]
+tags: [embeddings, vectores, ia, rag]
 fuentes: []
 aliases: ["Embeddings (Representaciones Vectoriales)", "Representaciones vectoriales"]
 ---

@@ -3,7 +3,7 @@ titulo: "Virginia Bravo Barletta"
 tipo: entidad
 creado: 2026-08-03
 actualizado: 2026-08-03
-tags: [profesora, uade, algebra-lineal]
+tags: [persona, uade, algebra-lineal]
 fuentes: ["[[fuentes/transformaciones-lineales-uade]]", "[[fuentes/autovalores-autovectores-diagonalizacion-uade]]", "[[fuentes/matriz-cambio-base-uade]]"]
 ---
 

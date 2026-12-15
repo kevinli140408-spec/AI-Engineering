@@ -3,7 +3,7 @@ titulo: "Base de Datos Vectorial"
 tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [vector-database, recuperacion, embeddings, rag, similitud]
+tags: [rag, recuperacion, embeddings]
 fuentes: []
 ---
 

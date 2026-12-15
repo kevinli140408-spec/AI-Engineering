@@ -3,7 +3,7 @@ titulo: "Modelado Estructurado (Análisis Estructurado)"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, ingenieria-de-software, analisis-estructurado, dfd, der]
+tags: [teoria-de-sistemas, ingenieria-de-software]
 fuentes: ["[[fuentes/teoria-sistemas-clase6-uade]]"]
 aliases: ["Modelado Estructurado (Análisis Estructurado)", "Análisis Estructurado"]
 ---

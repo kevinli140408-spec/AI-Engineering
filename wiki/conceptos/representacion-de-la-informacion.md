@@ -3,7 +3,7 @@ titulo: "Representación de la Información"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-09-15
-tags: [bits, codificacion, ascii, unicode, sistemas-de-numeracion]
+tags: [sistemas-de-numeracion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-uade]]"]
 aliases: ["Representación de la Información"]
 ---

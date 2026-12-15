@@ -3,7 +3,7 @@ titulo: "Programación I — Clase 5: Cadenas de Caracteres (Primera Parte)"
 tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
-tags: [python, cadenas, strings]
+tags: [python, cadenas]
 aliases: ["Programación I — Clase 5: Cadenas de Caracteres (Primera Parte)"]
 ---
 

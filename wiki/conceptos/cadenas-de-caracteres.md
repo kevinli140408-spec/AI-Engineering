@@ -3,7 +3,7 @@ titulo: "Cadenas de Caracteres (Strings)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-09-09
-tags: [cadenas, strings, python]
+tags: [cadenas, python]
 fuentes: ["[[fuentes/cadenas-caracteres-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-cadenas1-thompson]]", "[[fuentes/programacion1-cadenas2-thompson]]"]
 aliases: ["Cadenas de Caracteres (Strings)", "Strings"]
 ---

@@ -3,7 +3,7 @@ titulo: "Tipos de Procesadores (CPU, GPU, NPU, TPU, DPU, SoC)"
 tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [procesadores, gpu, npu, tpu, soc, flynn, simd, mimd]
+tags: [procesadores, gpu]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
 aliases: ["Tipos de Procesadores (CPU, GPU, NPU, TPU, DPU, SoC)"]
 ---

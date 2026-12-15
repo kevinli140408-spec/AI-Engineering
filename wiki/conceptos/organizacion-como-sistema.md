@@ -3,7 +3,7 @@ titulo: "La Organización como Sistema"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, organizaciones, sistemas-abiertos]
+tags: [teoria-de-sistemas, organizaciones]
 fuentes: ["[[fuentes/teoria-sistemas-clase5-uade]]"]
 aliases: ["La Organización como Sistema"]
 ---

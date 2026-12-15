@@ -3,7 +3,7 @@ titulo: "Retrieval-Augmented Generation (RAG)"
 tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [rag, llm, recuperacion, generacion, arquitectura]
+tags: [rag, ia, recuperacion, arquitectura]
 fuentes: []
 aliases: ["Retrieval-Augmented Generation (RAG)", "RAG"]
 ---

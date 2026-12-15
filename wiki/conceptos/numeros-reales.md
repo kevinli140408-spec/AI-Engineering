@@ -3,7 +3,7 @@ titulo: "Números Reales"
 tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [algebra, conjuntos-numericos]
+tags: [algebra]
 fuentes: ["[[fuentes/numeros-reales-uade]]"]
 aliases: ["Números Reales"]
 ---

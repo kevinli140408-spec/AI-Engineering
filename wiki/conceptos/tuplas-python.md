@@ -3,7 +3,7 @@ titulo: "Tuplas en Python"
 tipo: concepto
 creado: 2026-09-09
 actualizado: 2026-09-09
-tags: [tuplas, tuple, python, estructuras-de-datos]
+tags: [tuplas, python, estructuras-de-datos]
 fuentes: ["[[fuentes/programacion1-tuplas-conjuntos-diccionarios-thompson]]"]
 aliases: ["Tuplas en Python"]
 ---

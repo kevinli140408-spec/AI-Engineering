@@ -3,7 +3,7 @@ titulo: "Arrays: Vectores y Matrices"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-01
-tags: [arrays, vectores, matrices, estructuras-de-datos, algoritmia]
+tags: [vectores, matrices, estructuras-de-datos, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Arrays: Vectores y Matrices"]
 ---

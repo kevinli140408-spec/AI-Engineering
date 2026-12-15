@@ -3,7 +3,7 @@ titulo: "Depuración y Pruebas (Testing)"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [depuracion, pruebas, testing, caja-negra, caja-blanca, verificacion]
+tags: [depuracion, pruebas]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Depuración y Pruebas (Testing)", "Testing"]
 ---

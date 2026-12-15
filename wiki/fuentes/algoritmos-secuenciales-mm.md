@@ -3,7 +3,7 @@ titulo: "Clase 2 — Algoritmos Secuenciales"
 tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [algoritmia, variables, estructura-secuencial, uade]
+tags: [algoritmia, variables, estructuras-de-control, uade]
 aliases: ["Clase 2 — Algoritmos Secuenciales"]
 ---
 

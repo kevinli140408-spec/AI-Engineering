@@ -3,7 +3,7 @@ titulo: "Superficies Cilíndricas y Cuádricas"
 tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [geometria, superficies, 3d]
+tags: [geometria, superficies]
 fuentes: ["[[fuentes/superficies-uade]]"]
 aliases: ["Superficies Cilíndricas y Cuádricas"]
 ---

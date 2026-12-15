@@ -3,7 +3,7 @@ titulo: "UML (Unified Modeling Language)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-28
-tags: [uml, modelado, diagramas, poo, omg]
+tags: [uml, poo]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["UML (Unified Modeling Language)", "Unified Modeling Language"]
 ---

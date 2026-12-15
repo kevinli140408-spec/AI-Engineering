@@ -3,7 +3,7 @@ titulo: "TSMC"
 tipo: entidad
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [empresa, semiconductores, fundicion, taiwan]
+tags: [empresa, semiconductores, taiwan]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "Artefacto: Libro de texto de redstone de Minecraft (我的世界红石�
 tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [artefacto-claude, minecraft, redstone, compuertas-logicas]
+tags: [artefacto-claude, minecraft, compuertas-logicas]
 aliases: ["Artefacto: Libro de texto de redstone de Minecraft (我的世界红石教科书)"]
 ---
 

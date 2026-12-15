@@ -3,7 +3,7 @@ titulo: "Algoritmo"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-10-24
-tags: [algoritmos, pseudocodigo, diagramas-de-flujo]
+tags: [algoritmos, pseudocodigo]
 fuentes: ["[[fuentes/pensamiento-computacional-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "Teoría del Caos"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, teoria-del-caos, sistemas-dinamicos]
+tags: [teoria-de-sistemas]
 fuentes: ["[[fuentes/teoria-sistemas-clase4-uade]]"]
 aliases: ["Teoría del Caos"]
 ---

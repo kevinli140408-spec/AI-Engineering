@@ -3,7 +3,7 @@ titulo: "Archivos (Ficheros)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-09-09
-tags: [archivos, ficheros, almacenamiento-secundario, algoritmia]
+tags: [archivos, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-archivos-thompson]]"]
 aliases: ["Archivos (Ficheros)", "Ficheros"]
 ---

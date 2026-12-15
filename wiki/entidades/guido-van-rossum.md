@@ -3,7 +3,7 @@ titulo: "Guido van Rossum"
 tipo: entidad
 creado: 2026-06-30
 actualizado: 2026-07-01
-tags: [persona, python, creador]
+tags: [persona, python]
 fuentes: ["[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 ---
 

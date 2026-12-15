@@ -3,7 +3,7 @@ titulo: "USB y Thunderbolt"
 tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [conectividad, usb, thunderbolt, usb4, buses-externos]
+tags: [hardware, buses]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 ---
 

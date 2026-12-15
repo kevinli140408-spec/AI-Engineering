@@ -3,7 +3,7 @@ titulo: "GraphRAG"
 tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [graphrag, rag, knowledge-graph, microsoft, comunidades, razonamiento]
+tags: [graphrag, rag, knowledge-graph, razonamiento]
 fuentes: []
 aliases: ["GraphRAG"]
 ---

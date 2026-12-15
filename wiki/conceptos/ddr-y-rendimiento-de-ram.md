@@ -3,7 +3,7 @@ titulo: "DDR y Rendimiento de la RAM"
 tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [memoria, ram, ddr, ancho-de-banda, latencia-cas, prefetch]
+tags: [memoria, ancho-de-banda, prefetch]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
 aliases: ["DDR y Rendimiento de la RAM"]
 ---

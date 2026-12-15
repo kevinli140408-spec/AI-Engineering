@@ -3,7 +3,7 @@ titulo: "Cómo Leer las Especificaciones de un Procesador"
 tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [especificaciones, intel, amd, turbo, nucleos-hibridos, binning, tp]
+tags: [especificaciones, intel, procesadores, tp]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 aliases: ["Cómo Leer las Especificaciones de un Procesador"]
 ---

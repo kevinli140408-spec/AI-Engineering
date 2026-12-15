@@ -3,7 +3,7 @@ titulo: "La Lógica — Pensamiento Crítico y Comunicación"
 tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [logica, pensamiento-critico, uade]
+tags: [logica, argumentacion, uade]
 aliases: ["La Lógica — Pensamiento Crítico y Comunicación"]
 ---
 

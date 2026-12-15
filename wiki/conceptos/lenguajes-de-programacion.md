@@ -3,7 +3,7 @@ titulo: "Lenguajes de Programación"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-01
-tags: [lenguajes-de-programacion, compiladores, paradigmas]
+tags: [lenguaje-de-programacion, paradigmas]
 fuentes: ["[[fuentes/pensamiento-computacional-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Lenguajes de Programación"]
 ---

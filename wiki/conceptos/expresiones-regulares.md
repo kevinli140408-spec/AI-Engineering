@@ -3,7 +3,7 @@ titulo: "Expresiones Regulares"
 tipo: concepto
 creado: 2026-09-09
 actualizado: 2026-09-09
-tags: [expresiones-regulares, regex, python, modulo-re]
+tags: [expresiones-regulares, python]
 fuentes: ["[[fuentes/programacion1-expresiones-regulares-thompson]]"]
 ---
 

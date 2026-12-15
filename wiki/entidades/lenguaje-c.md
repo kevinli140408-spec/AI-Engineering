@@ -3,7 +3,7 @@ titulo: "C / C++ (lenguajes)"
 tipo: entidad
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [c, cplusplus, lenguaje-de-programacion, herramienta]
+tags: [lenguaje-c, lenguaje-de-programacion, herramienta]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["C / C++ (lenguajes)", "C", "C++"]
 ---

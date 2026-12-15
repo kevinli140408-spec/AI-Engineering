@@ -3,7 +3,7 @@ titulo: "Base de un Espacio Vectorial"
 tipo: concepto
 creado: 2026-08-03
 actualizado: 2026-08-03
-tags: [algebra-lineal, espacios-vectoriales, base, coordenadas]
+tags: [algebra-lineal, espacios-vectoriales]
 fuentes: ["[[fuentes/espacios-vectoriales-uade]]"]
 ---
 

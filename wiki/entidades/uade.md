@@ -3,7 +3,7 @@ titulo: "UADE (Universidad Argentina de la Empresa)"
 tipo: entidad
 creado: 2026-06-29
 actualizado: 2026-08-19
-tags: [universidad, argentina, educacion]
+tags: [organizacion]
 fuentes: ["[[fuentes/numeros-reales-uade]]", "[[fuentes/complejos-uade]]", "[[fuentes/polinomios-uade]]", "[[fuentes/vectores-uade]]", "[[fuentes/rectas-uade]]", "[[fuentes/planos-uade]]", "[[fuentes/conicas-uade]]", "[[fuentes/superficies-uade]]", "[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/teoria-sistemas-clase1-uade]]", "[[fuentes/matrices-definiciones-operaciones-uade]]", "[[fuentes/arquitectura-computadoras-clase1-uade]]"]
 aliases: ["UADE (Universidad Argentina de la Empresa)", "Universidad Argentina de la Empresa"]
 ---

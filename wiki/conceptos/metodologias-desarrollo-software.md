@@ -3,7 +3,7 @@ titulo: "Metodologías de Desarrollo de Software: Tradicional vs. Ágil"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, ingenieria-de-software, metodologias-agiles, scrum, kanban, xp]
+tags: [teoria-de-sistemas, ingenieria-de-software]
 fuentes: ["[[fuentes/teoria-sistemas-clase6-uade]]"]
 aliases: ["Metodologías de Desarrollo de Software: Tradicional vs. Ágil"]
 ---

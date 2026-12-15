@@ -3,7 +3,7 @@ titulo: "Teoría General de Sistemas"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, epistemologia, interdisciplinariedad]
+tags: [teoria-de-sistemas, epistemologia]
 fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]", "[[fuentes/teoria-sistemas-clase2-uade]]"]
 aliases: ["Teoría General de Sistemas"]
 ---

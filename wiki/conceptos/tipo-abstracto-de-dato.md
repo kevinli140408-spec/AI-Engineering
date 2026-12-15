@@ -3,7 +3,7 @@ titulo: "Tipo Abstracto de Dato (TAD)"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [tad, abstraccion-de-datos, clases, poo]
+tags: [poo, clases]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Tipo Abstracto de Dato (TAD)", "TAD"]
 ---

@@ -3,7 +3,7 @@ titulo: "Programación I — Clase 9: Archivos"
 tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
-tags: [python, archivos, ficheros]
+tags: [python, archivos]
 aliases: ["Programación I — Clase 9: Archivos"]
 ---
 

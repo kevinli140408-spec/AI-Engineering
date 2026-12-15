@@ -3,7 +3,7 @@ titulo: "Teoría de Sistemas — Clase 6: Proceso, Proyecto, Ingeniería de Soft
 tipo: fuente
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, uade, clase6]
+tags: [teoria-de-sistemas, uade]
 aliases: ["Teoría de Sistemas — Clase 6: Proceso, Proyecto, Ingeniería de Software y Metodologías"]
 ---
 

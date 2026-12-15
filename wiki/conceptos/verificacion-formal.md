@@ -3,7 +3,7 @@ titulo: "Verificación Formal"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [verificacion-formal, pruebas, precondiciones, postcondiciones]
+tags: [verificacion-formal, pruebas]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Verificación Formal"]
 ---

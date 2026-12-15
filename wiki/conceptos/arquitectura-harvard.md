@@ -3,7 +3,7 @@ titulo: "Arquitectura Harvard"
 tipo: concepto
 creado: 2026-08-19
 actualizado: 2026-08-19
-tags: [hardware, arquitectura-von-neumann, sistemas-embebidos]
+tags: [hardware, arquitectura-von-neumann]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "Economía y Geopolítica de los Semiconductores"
 tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [semiconductores, geopolitica, asml, taiwan, economia]
+tags: [semiconductores, taiwan]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase6-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 aliases: ["Economía y Geopolítica de los Semiconductores"]
 ---

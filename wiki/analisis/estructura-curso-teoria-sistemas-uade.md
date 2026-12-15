@@ -3,7 +3,7 @@ titulo: "Estructura del Curso de Teoría de Sistemas (UADE)"
 tipo: analisis
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, uade, sintesis-de-curso]
+tags: [teoria-de-sistemas, uade, sintesis]
 fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]", "[[fuentes/teoria-sistemas-clase2-uade]]", "[[fuentes/teoria-sistemas-clase3-uade]]", "[[fuentes/teoria-sistemas-clase4-uade]]", "[[fuentes/teoria-sistemas-clase5-uade]]", "[[fuentes/teoria-sistemas-clase6-uade]]", "[[fuentes/teoria-sistemas-clase7-uade]]", "[[fuentes/teoria-sistemas-clase8-uade]]", "[[fuentes/teoria-sistemas-clase9-uade]]"]
 aliases: ["Estructura del Curso de Teoría de Sistemas (UADE)"]
 ---

@@ -3,7 +3,7 @@ titulo: "Funciones del Lenguaje"
 tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [logica, lenguaje, comunicacion]
+tags: [logica, comunicacion]
 fuentes: ["[[fuentes/logica-mm]]"]
 ---
 

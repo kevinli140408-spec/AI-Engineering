@@ -3,7 +3,7 @@ titulo: "Arquitectura de Computadoras — Clase 8: Memorias internas (apunte UAD
 tipo: fuente
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [arquitectura-de-computadoras, uade, memoria, ram, vram, gpu, tp, apunte]
+tags: [arquitectura-de-computadoras, uade, memoria, vram, gpu, tp, apunte]
 aliases: ["Arquitectura de Computadoras — Clase 8: Memorias internas (apunte UADE)"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "Control de Flujo y Ciclos en Python"
 tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [algoritmia, ciclos, while, for, uade]
+tags: [algoritmia, estructuras-de-control, uade]
 aliases: ["Control de Flujo y Ciclos en Python"]
 ---
 

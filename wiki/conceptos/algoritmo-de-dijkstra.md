@@ -3,7 +3,7 @@ titulo: "Algoritmo de Dijkstra"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [grafos, algoritmos, camino-mas-corto]
+tags: [grafos, algoritmos]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 

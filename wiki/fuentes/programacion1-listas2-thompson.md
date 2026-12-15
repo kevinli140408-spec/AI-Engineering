@@ -3,7 +3,7 @@ titulo: "Programación I — Clase 4: Listas (Segunda Parte)"
 tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
-tags: [python, listas, matrices, lambda, comprension-de-listas]
+tags: [python, listas, matrices, lambda]
 aliases: ["Programación I — Clase 4: Listas (Segunda Parte)"]
 ---
 

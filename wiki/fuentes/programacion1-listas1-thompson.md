@@ -3,7 +3,7 @@ titulo: "Programación I — Clase 3: Listas (Primera Parte)"
 tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
-tags: [python, listas, random]
+tags: [python, listas]
 aliases: ["Programación I — Clase 3: Listas (Primera Parte)"]
 ---
 

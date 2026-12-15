@@ -3,7 +3,7 @@ titulo: "Relaciones entre Clases: Dependencia, Asociación, Agregación"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [uml, relaciones, asociacion, agregacion, composicion, multiplicidad]
+tags: [uml, relaciones]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Relaciones entre Clases: Dependencia, Asociación, Agregación"]
 ---

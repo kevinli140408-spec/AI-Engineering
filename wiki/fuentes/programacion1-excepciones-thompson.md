@@ -3,7 +3,7 @@ titulo: "Programación I — Clase 8: Tratamiento de Errores a través de Excepc
 tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
-tags: [python, excepciones, try-except]
+tags: [python, excepciones]
 aliases: ["Programación I — Clase 8: Tratamiento de Errores a través de Excepciones"]
 ---
 

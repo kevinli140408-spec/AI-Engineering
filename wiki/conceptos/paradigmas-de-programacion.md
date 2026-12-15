@@ -3,7 +3,7 @@ titulo: "Paradigmas de Programación"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [paradigmas, programacion, poo, historia-lenguajes]
+tags: [paradigmas, programacion, poo, historia-computacion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Paradigmas de Programación"]
 ---

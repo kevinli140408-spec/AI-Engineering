@@ -3,7 +3,7 @@ titulo: "Algoritmos de Procesamiento de Archivos"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [archivos, algoritmos, hash, indexacion, algoritmia]
+tags: [archivos, algoritmos, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Algoritmos de Procesamiento de Archivos"]
 ---

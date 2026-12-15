@@ -3,7 +3,7 @@ titulo: "Herencia: Generalización y Especialización"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [herencia, generalizacion, especializacion, uml, poo, herencia-multiple]
+tags: [herencia, uml, poo]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Herencia: Generalización y Especialización"]
 ---

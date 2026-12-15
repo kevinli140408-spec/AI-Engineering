@@ -3,7 +3,7 @@ titulo: "Teoría de Sistemas — Clase 5: Organizaciones, Sistemas de Informaci�
 tipo: fuente
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, uade, clase5]
+tags: [teoria-de-sistemas, uade]
 aliases: ["Teoría de Sistemas — Clase 5: Organizaciones, Sistemas de Información e IA"]
 ---
 

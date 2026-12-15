@@ -3,7 +3,7 @@ titulo: "Estructura de Control Condicional"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-09-09
-tags: [estructuras-de-control, condicional, python, operadores-logicos, match-case]
+tags: [estructuras-de-control, python, match-case]
 fuentes: ["[[fuentes/algoritmos-secuenciales-mm]]", "[[fuentes/control-flujo-ciclos-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-introduccion-thompson]]"]
 aliases: ["Estructura de Control Condicional"]
 ---

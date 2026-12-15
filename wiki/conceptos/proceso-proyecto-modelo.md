@@ -3,7 +3,7 @@ titulo: "Proceso, Proyecto y Modelo"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, gestion-de-proyectos, ingenieria-de-software, pmi]
+tags: [teoria-de-sistemas, ingenieria-de-software]
 fuentes: ["[[fuentes/teoria-sistemas-clase6-uade]]"]
 aliases: ["Proceso, Proyecto y Modelo"]
 ---

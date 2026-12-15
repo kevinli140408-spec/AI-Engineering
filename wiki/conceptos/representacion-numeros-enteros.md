@@ -3,7 +3,7 @@ titulo: "Representación de Números Enteros (BSS, MyS, Ca1, Ca2, Exceso)"
 tipo: concepto
 creado: 2026-09-15
 actualizado: 2026-09-15
-tags: [representacion, binario, complemento-a-dos, punto-fijo]
+tags: [representacion, binario]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase4-notas-uade]]"]
 aliases: ["Representación de Números Enteros (BSS, MyS, Ca1, Ca2, Exceso)", "Complemento a dos"]
 ---

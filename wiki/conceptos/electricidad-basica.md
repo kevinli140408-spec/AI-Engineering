@@ -3,7 +3,7 @@ titulo: "Electricidad Básica Aplicada a Hardware"
 tipo: concepto
 creado: 2026-08-19
 actualizado: 2026-08-19
-tags: [hardware, electricidad, ley-de-ohm]
+tags: [hardware, electricidad]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]"]
 aliases: ["Electricidad Básica Aplicada a Hardware"]
 ---

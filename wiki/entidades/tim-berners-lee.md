@@ -3,7 +3,7 @@ titulo: "Tim Berners-Lee"
 tipo: entidad
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [persona, web, internet, cern]
+tags: [persona, web, internet]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "Obsidian"
 tipo: entidad
 creado: 2026-06-25
 actualizado: 2026-06-25
-tags: [herramienta, editor, markdown]
+tags: [herramienta]
 fuentes: ["[[fuentes/bienvenido-obsidian]]"]
 ---
 

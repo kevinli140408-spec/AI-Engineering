@@ -3,7 +3,7 @@ titulo: "Grafo de Conocimiento (Knowledge Graph)"
 tipo: concepto
 creado: 2026-06-29
 actualizado: 2026-10-24
-tags: [knowledge-graph, grafos, entidades, relaciones, rag]
+tags: [knowledge-graph, grafos, relaciones, rag]
 fuentes: []
 aliases: ["Grafo de Conocimiento (Knowledge Graph)", "Knowledge Graph"]
 ---

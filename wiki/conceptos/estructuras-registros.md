@@ -3,7 +3,7 @@ titulo: "Estructuras (Registros), Uniones y Enumeraciones"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-01
-tags: [estructuras, registros, uniones, enumeraciones, estructuras-de-datos, algoritmia]
+tags: [registros, estructuras-de-datos, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Estructuras (Registros), Uniones y Enumeraciones"]
 ---

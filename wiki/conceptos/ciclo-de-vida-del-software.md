@@ -3,7 +3,7 @@ titulo: "Ciclo de Vida del Software"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-28
-tags: [ciclo-de-vida, ingenieria-de-software, modelo-en-cascada, proceso-unificado, uml]
+tags: [ingenieria-de-software, uml]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/teoria-sistemas-clase6-uade]]"]
 ---
 

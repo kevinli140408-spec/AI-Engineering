@@ -3,7 +3,7 @@ titulo: "Autovalores y Autovectores"
 tipo: concepto
 creado: 2026-08-03
 actualizado: 2026-08-03
-tags: [algebra-lineal, autovalores, autovectores]
+tags: [algebra-lineal, autovalores]
 fuentes: ["[[fuentes/autovalores-autovectores-diagonalizacion-uade]]"]
 aliases: ["Autovalores y Autovectores"]
 ---

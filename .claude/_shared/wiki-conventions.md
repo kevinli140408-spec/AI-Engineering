@@ -36,7 +36,7 @@ fuentes: ["[[fuentes/nombre-de-fuente]]"]   # solo para entidades/conceptos/anal
 - `tipo`: one of the four enum values. No freeform values.
 - `creado`: ISO date, set once when the page is first created, never overwritten afterward.
 - `actualizado`: ISO date, **bumped every time the page's content changes** (including append-only updates). On first creation, `actualizado` equals `creado`.
-- `tags`: lowercase, hyphenated, no `#` prefix. At least 1 tag.
+- `tags`: lowercase, hyphenated, no `#` prefix. 2-4 per page (at least 1). Reuse existing tags first; only create a new tag if it will group several pages, never for a term that is already the page's own title, and keep one canonical tag per synonym group (see `CLAUDE.md`). Subject/domain tags (`quimica`, `minecraft`) are the only allowed single-page tags. Since the 2026-12-15 cleanup the vault has 180 tags.
 - `fuentes`: array of quoted wikilinks to `fuente` pages (`"[[fuentes/x]]"`, not bare names, URLs or paths) this page draws on. Quoted wikilinks make Obsidian count them as real links (graph, backlinks, clickable in the Properties panel) and Dataview reads them as links. Empty list: `fuentes: []`. Only present on `entidad`/`concepto`/`analisis` pages — a `tipo: fuente` page doesn't reference itself here; its own provenance (original file path, URL) goes in its body, not in frontmatter.
 
 **`aliases` (defined in `CLAUDE.md` since 2026-12-15):**

@@ -3,7 +3,7 @@ titulo: "Chunking (Fragmentación de Documentos)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [chunking, rag, preprocesamiento, nlp]
+tags: [rag, ia]
 fuentes: []
 aliases: ["Chunking (Fragmentación de Documentos)", "Fragmentación de documentos"]
 ---

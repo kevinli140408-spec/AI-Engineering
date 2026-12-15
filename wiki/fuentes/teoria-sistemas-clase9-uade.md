@@ -3,7 +3,7 @@ titulo: "Teoría de Sistemas — Clase 9: Arquetipos Sistémicos"
 tipo: fuente
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, uade, clase9]
+tags: [teoria-de-sistemas, uade]
 aliases: ["Teoría de Sistemas — Clase 9: Arquetipos Sistémicos"]
 ---
 

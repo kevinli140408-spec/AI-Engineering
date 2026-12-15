@@ -3,7 +3,7 @@ titulo: "Programación Orientada a Objetos (POO)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-01
-tags: [poo, objetos, clases, herencia, polimorfismo, uml]
+tags: [poo, objetos, clases, herencia, uml]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Programación Orientada a Objetos (POO)", "POO"]
 ---

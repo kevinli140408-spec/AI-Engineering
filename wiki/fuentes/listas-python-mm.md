@@ -3,7 +3,7 @@ titulo: "Listas en Python — Clase Práctica y Teórica"
 tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [algoritmia, listas, slicing, uade]
+tags: [algoritmia, listas, uade]
 aliases: ["Listas en Python — Clase Práctica y Teórica"]
 ---
 

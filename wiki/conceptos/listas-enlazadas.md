@@ -3,7 +3,7 @@ titulo: "Listas Enlazadas (Punteros y Estructuras Dinámicas)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [listas-enlazadas, punteros, estructuras-dinamicas, algoritmia]
+tags: [estructuras-dinamicas, punteros, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Listas Enlazadas (Punteros y Estructuras Dinámicas)"]
 ---

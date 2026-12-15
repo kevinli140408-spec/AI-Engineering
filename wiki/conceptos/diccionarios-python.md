@@ -3,7 +3,7 @@ titulo: "Diccionarios en Python"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-09-09
-tags: [diccionarios, dict, estructuras-de-datos, python]
+tags: [diccionarios, estructuras-de-datos, python]
 fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-tuplas-conjuntos-diccionarios-thompson]]"]
 aliases: ["Diccionarios en Python"]
 ---

@@ -3,7 +3,7 @@ titulo: "Memoria Virtual"
 tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [memoria, memoria-virtual, paginacion, sistema-operativo]
+tags: [memoria]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 ---
 

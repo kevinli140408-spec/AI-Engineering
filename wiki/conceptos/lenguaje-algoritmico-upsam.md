@@ -3,7 +3,7 @@ titulo: "Lenguaje Algorítmico UPSAM 2.0 (referencia formal)"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [pseudocodigo, upsam, referencia, sintaxis]
+tags: [pseudocodigo, sintaxis]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Lenguaje Algorítmico UPSAM 2.0 (referencia formal)"]
 ---

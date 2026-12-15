@@ -3,7 +3,7 @@ titulo: "Pilas y Colas (Stack, Queue, Bicola)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-01
-tags: [pilas, colas, stack, queue, estructuras-dinamicas, algoritmia]
+tags: [estructuras-dinamicas, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Pilas y Colas (Stack, Queue, Bicola)", "Stack", "Queue", "Bicola"]
 ---

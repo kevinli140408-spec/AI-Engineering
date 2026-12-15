@@ -3,7 +3,7 @@ titulo: "Programación I — Clase 9b: JSON"
 tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
-tags: [python, json, modulo-json]
+tags: [python, json]
 aliases: ["Programación I — Clase 9b: JSON"]
 ---
 

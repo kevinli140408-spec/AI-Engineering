@@ -3,7 +3,7 @@ titulo: "Procesamiento de Datos"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, datos, procesamiento-de-datos]
+tags: [teoria-de-sistemas]
 fuentes: ["[[fuentes/teoria-sistemas-clase5-uade]]"]
 ---
 

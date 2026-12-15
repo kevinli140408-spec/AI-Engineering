@@ -3,7 +3,7 @@ titulo: "Ing. Rodrigo Ferrare"
 tipo: entidad
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [persona, docente, uade]
+tags: [persona, uade]
 fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]"]
 aliases: ["Ing. Rodrigo Ferrare"]
 ---

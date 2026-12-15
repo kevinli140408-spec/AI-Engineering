@@ -3,7 +3,7 @@ titulo: "Diagrama de Clases UML: Notación de Objetos y Clases"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-07-28
-tags: [uml, diagrama-de-clases, objetos, visibilidad, ocl]
+tags: [uml, objetos]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Diagrama de Clases UML: Notación de Objetos y Clases"]
 ---

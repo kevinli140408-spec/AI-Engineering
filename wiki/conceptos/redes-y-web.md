@@ -3,7 +3,7 @@ titulo: "Redes y la Web"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [redes, internet, web, cliente-servidor]
+tags: [redes, internet, web]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Redes y la Web"]
 ---

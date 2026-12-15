@@ -3,7 +3,7 @@ titulo: "Sistema"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, sistema, elementos, tipologia]
+tags: [teoria-de-sistemas]
 fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "GPU, VRAM y RAM: Ancho de Banda frente a Latencia"
 tipo: concepto
 creado: 2026-10-24
 actualizado: 2026-10-24
-tags: [gpu, vram, gddr, blackwell, tops, ia, ancho-de-banda]
+tags: [gpu, vram, memoria, ia, ancho-de-banda]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 aliases: ["GPU, VRAM y RAM: Ancho de Banda frente a Latencia"]
 ---

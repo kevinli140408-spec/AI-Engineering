@@ -3,7 +3,7 @@ titulo: "Estructura del Curso Pensamiento Crítico y Comunicación (UADE)"
 tipo: analisis
 creado: 2026-06-29
 actualizado: 2026-06-29
-tags: [logica, uade, sintesis, curso]
+tags: [logica, uade, sintesis]
 fuentes: ["[[fuentes/logica-mm]]", "[[fuentes/simbolizacion-proposiciones-mm]]", "[[fuentes/tablas-de-verdad-mm]]", "[[fuentes/relaciones-logicas-mm]]", "[[fuentes/razonamientos-mm]]", "[[fuentes/validez-razonamientos-mm]]", "[[fuentes/metodo-demostrativo-mm]]", "[[fuentes/logica-predicados-mm]]", "[[fuentes/argumentacion-inductiva-mm]]", "[[fuentes/falacias-materiales-mm]]", "[[fuentes/textos-argumentativos-mm]]"]
 aliases: ["Estructura del Curso Pensamiento Crítico y Comunicación (UADE)"]
 ---

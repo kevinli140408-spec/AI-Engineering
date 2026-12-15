@@ -3,7 +3,7 @@ titulo: "Guía de Sintaxis del Lenguaje C"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [lenguaje-c, preprocesador, punteros, sintaxis]
+tags: [lenguaje-c, punteros, sintaxis]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Guía de Sintaxis del Lenguaje C"]
 ---

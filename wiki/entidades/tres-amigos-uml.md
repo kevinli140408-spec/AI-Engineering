@@ -3,7 +3,7 @@ titulo: "Los Tres Amigos de UML (Rumbaugh, Jacobson, Booch)"
 tipo: entidad
 creado: 2026-07-01
 actualizado: 2026-07-01
-tags: [persona, uml, poo, historia-software]
+tags: [persona, uml, poo, historia-computacion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Los Tres Amigos de UML (Rumbaugh, Jacobson, Booch)", "Tres Amigos"]
 ---

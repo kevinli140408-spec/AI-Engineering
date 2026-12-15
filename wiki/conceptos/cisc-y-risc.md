@@ -3,7 +3,7 @@ titulo: "CISC y RISC (ISA)"
 tipo: concepto
 creado: 2026-09-15
 actualizado: 2026-10-24
-tags: [cpu, isa, cisc, risc, x86, arm]
+tags: [cpu, cisc, risc, x86]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase5-notas-uade]]"]
 aliases: ["CISC y RISC (ISA)", "CISC", "RISC"]
 ---

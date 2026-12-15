@@ -47,6 +47,7 @@ aliases: ["Título Legible", "SIGLA"]          # opcional, ver abajo
 
 - `fuentes` se escribe como lista de wikilinks entre comillas (`"[[fuentes/x]]"`), no como nombres sueltos: así Obsidian los cuenta como enlaces (grafo, backlinks, clic en el panel de Propiedades) y Dataview los lee como links. Lista vacía: `fuentes: []`.
 - `aliases` lleva el `titulo` (salvo que sea idéntico al nombre de archivo, p. ej. `Grafos` en `grafos.md`) y sinónimos o siglas reales (`RAG`, `POO`). Sirve para que el buscador rápido y el autocompletado de `[[` encuentren la página por su título legible con acentos. No repetir un alias que ya use otra página; si cambia el `titulo`, actualizar también su alias.
+- `tags`: 2 a 4 por página, en minúsculas y con guiones. Usar primero los tags que ya existen (ver `dashboard.md`, consultas 6 y 7); crear uno nuevo solo si va a agrupar varias páginas, nunca para un término que ya es el título de la página. Sinónimos: un solo tag canónico (`cadenas`, no `strings`; `memoria`, no `ram`/`sram`). Excepción: el tag de materia o dominio (`quimica`, `minecraft`) se crea aunque por ahora tenga una sola página.
 - Los artefactos de Claude (documentos de claude.ai) se registran como `tipo: fuente` con el tag `artefacto-claude` y el enlace en el cuerpo; inventario en [[entidades/claude-artifacts]].
 
 ### Contenido

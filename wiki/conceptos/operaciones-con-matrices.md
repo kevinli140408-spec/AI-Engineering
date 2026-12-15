@@ -3,7 +3,7 @@ titulo: "Operaciones con Matrices"
 tipo: concepto
 creado: 2026-08-03
 actualizado: 2026-08-03
-tags: [algebra-lineal, matrices, operaciones]
+tags: [algebra-lineal, matrices]
 fuentes: ["[[fuentes/matrices-definiciones-operaciones-uade]]", "[[fuentes/determinante-matriz-inversa-uade]]"]
 ---
 

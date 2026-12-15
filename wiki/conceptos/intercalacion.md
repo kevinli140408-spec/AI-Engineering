@@ -3,7 +3,7 @@ titulo: "Intercalación (Merge)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-06-30
-tags: [intercalacion, merge, algoritmos, algoritmia]
+tags: [algoritmos, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Intercalación (Merge)", "Merge"]
 ---

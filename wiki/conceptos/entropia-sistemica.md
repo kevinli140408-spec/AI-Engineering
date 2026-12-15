@@ -3,7 +3,7 @@ titulo: "Entropía (Teoría de Sistemas)"
 tipo: concepto
 creado: 2026-07-24
 actualizado: 2026-07-24
-tags: [teoria-de-sistemas, propiedades-sistemicas, entropia]
+tags: [teoria-de-sistemas, propiedades-sistemicas]
 fuentes: ["[[fuentes/teoria-sistemas-clase3-uade]]"]
 aliases: ["Entropía (Teoría de Sistemas)"]
 ---
