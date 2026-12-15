@@ -2,8 +2,8 @@
 titulo: "Arquitectura de Computadoras — Clase 6: Álgebra de Boole y ALU de 1 bit (UADE)"
 tipo: fuente
 creado: 2026-09-15
-actualizado: 2026-09-15
-tags: [arquitectura-de-computadoras, uade, algebra-de-boole, alu, sumadores]
+actualizado: 2026-12-15
+tags: [arquitectura-de-computadoras, uade, alu, sumadores]
 aliases: ["Arquitectura de Computadoras — Clase 6: Álgebra de Boole y ALU de 1 bit (UADE)"]
 ---
 

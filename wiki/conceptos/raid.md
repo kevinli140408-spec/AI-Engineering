@@ -2,8 +2,8 @@
 titulo: "RAID (Redundant Array of Independent Disks)"
 tipo: concepto
 creado: 2026-10-24
-actualizado: 2026-10-24
-tags: [almacenamiento, raid, data-center]
+actualizado: 2026-12-15
+tags: [almacenamiento, data-center]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 aliases: ["RAID (Redundant Array of Independent Disks)", "Redundant Array of Independent Disks"]
 ---

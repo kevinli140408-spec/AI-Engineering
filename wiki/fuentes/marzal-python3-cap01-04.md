@@ -3,7 +3,7 @@ titulo: "Marzal et al. — Capítulos 1-4: introducción, expresiones, programas
 tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [python, programacion, algoritmia, libro-de-texto, uji]
+tags: [python, programacion, libro-de-texto, uji]
 aliases: ["Marzal et al. — Capítulos 1-4: introducción, expresiones, programas y control"]
 ---
 

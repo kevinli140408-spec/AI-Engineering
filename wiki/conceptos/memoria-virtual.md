@@ -2,8 +2,8 @@
 titulo: "Memoria Virtual"
 tipo: concepto
 creado: 2026-10-24
-actualizado: 2026-10-24
-tags: [memoria]
+actualizado: 2026-12-15
+tags: [memoria, arquitectura-de-computadoras]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 ---
 

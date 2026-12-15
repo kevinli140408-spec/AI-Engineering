@@ -3,7 +3,7 @@ titulo: "Funciones (Programación Modular)"
 tipo: concepto
 creado: 2026-06-30
 actualizado: 2026-12-15
-tags: [funciones, programacion-modular, python, modulos, lambda]
+tags: [funciones, programacion-modular, python, modulos]
 fuentes: ["[[fuentes/funciones-existentes-mm]]", "[[fuentes/funciones-listas-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-funciones-thompson]]"]
 aliases: ["Funciones (Programación Modular)"]
 ---

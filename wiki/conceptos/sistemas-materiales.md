@@ -3,7 +3,7 @@ titulo: "Sistemas materiales (materia, propiedades, fases, mezclas)"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [quimica]
+tags: [quimica, estructura-de-la-materia]
 fuentes: ["[[fuentes/fundamentos-quimica-clase1-uade]]"]
 aliases: ["Sistemas materiales (materia, propiedades, fases, mezclas)", "Propiedades intensivas y extensivas", "Estados de agregación"]
 ---

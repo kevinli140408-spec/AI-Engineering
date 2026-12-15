@@ -3,7 +3,7 @@ titulo: "Artefacto: Guía de estudio del TPO de Programación I (Grupo 01)"
 tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [artefacto-claude, programacion, python, tpo, defensa-oral, guia-de-estudio]
+tags: [artefacto-claude, programacion, python, defensa-oral]
 aliases: ["Artefacto: Guía de estudio del TPO de Programación I (Grupo 01)"]
 ---
 

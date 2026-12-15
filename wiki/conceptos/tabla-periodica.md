@@ -3,7 +3,7 @@ titulo: "Tabla periódica y propiedades periódicas"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [quimica]
+tags: [quimica, estructura-de-la-materia]
 fuentes: ["[[fuentes/fundamentos-quimica-clase2-uade]]"]
 aliases: ["Tabla periódica y propiedades periódicas", "Metales y no metales", "Electronegatividad"]
 ---

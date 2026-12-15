@@ -2,8 +2,8 @@
 titulo: "Clase 6 — Funciones y Listas"
 tipo: fuente
 creado: 2026-06-30
-actualizado: 2026-06-30
-tags: [algoritmia, funciones, listas, programacion-modular, uade]
+actualizado: 2026-12-15
+tags: [algoritmia, funciones, listas, uade]
 aliases: ["Clase 6 — Funciones y Listas"]
 ---
 

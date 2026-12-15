@@ -2,8 +2,8 @@
 titulo: "Arquitectura de Computadoras — Clase 5: CISC y RISC (UADE)"
 tipo: fuente
 creado: 2026-09-15
-actualizado: 2026-09-15
-tags: [arquitectura-de-computadoras, uade, cisc, risc, pipelining, compuertas-logicas]
+actualizado: 2026-12-15
+tags: [arquitectura-de-computadoras, uade, cisc, risc]
 aliases: ["Arquitectura de Computadoras — Clase 5: CISC y RISC (UADE)"]
 ---
 

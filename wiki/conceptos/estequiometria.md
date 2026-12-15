@@ -3,7 +3,7 @@ titulo: "Estequiometría (balanceo, reactivo limitante, pureza, rendimiento)"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [quimica, estequiometria]
+tags: [quimica, reacciones-quimicas]
 fuentes: ["[[fuentes/fundamentos-quimica-clase3-uade]]"]
 aliases: ["Estequiometría (balanceo, reactivo limitante, pureza, rendimiento)", "Reactivo limitante", "Balanceo de ecuaciones"]
 ---

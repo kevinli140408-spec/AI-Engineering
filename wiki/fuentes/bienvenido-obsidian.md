@@ -2,8 +2,8 @@
 titulo: "Nota de Bienvenida de Obsidian"
 tipo: fuente
 creado: 2026-06-25
-actualizado: 2026-07-28
-tags: [herramienta]
+actualizado: 2026-12-15
+tags: [herramienta, gestion-del-conocimiento]
 aliases: ["Nota de Bienvenida de Obsidian"]
 ---
 

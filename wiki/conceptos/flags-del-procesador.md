@@ -2,8 +2,8 @@
 titulo: "Flags del Procesador (Z, N, C, V)"
 tipo: concepto
 creado: 2026-09-15
-actualizado: 2026-10-24
-tags: [cpu, alu, flags, registros]
+actualizado: 2026-12-15
+tags: [cpu, alu, registros]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase4-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase4-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase5-apunte-uade]]"]
 aliases: ["Flags del Procesador (Z, N, C, V)"]
 ---

@@ -2,8 +2,8 @@
 titulo: "Recolección de Basura (Garbage Collection)"
 tipo: concepto
 creado: 2026-07-01
-actualizado: 2026-07-01
-tags: [recoleccion-de-basura, memoria, poo, java, csharp, python]
+actualizado: 2026-12-15
+tags: [memoria, poo, java, csharp]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Recolección de Basura (Garbage Collection)", "Garbage Collection"]
 ---

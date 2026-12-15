@@ -3,7 +3,7 @@ titulo: "Artefacto: Matemática Discreta — Guía de estudio, clases 6 a 12"
 tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [artefacto-claude, matematica-discreta, guia-de-estudio, parcial, grafos]
+tags: [artefacto-claude, matematica-discreta, guia-de-estudio, parcial]
 aliases: ["Artefacto: Matemática Discreta — Guía de estudio, clases 6 a 12"]
 ---
 
@@ -29,4 +29,4 @@ Guía de la segunda mitad de Matemática Discreta. El título dice "clases 6 a 1
 
 - Grafos: [[conceptos/grafos]] los trata como estructura de datos (Joyanes); aquí el enfoque es matemático (grados, isomorfismo, matrices).
 - Inducción y recurrencia se emparentan con [[conceptos/recursividad]].
-- Relaciones, inducción y estructuras algebraicas no tienen página propia todavía.
+- Desde el 2026-12-15 tienen página propia: [[conceptos/relaciones-binarias]], [[conceptos/induccion-matematica]], [[conceptos/teoria-de-grafos]], [[conceptos/ecuaciones-en-recurrencia]] y [[conceptos/estructuras-algebraicas]]. Mapa del curso: [[analisis/estructura-curso-matematica-discreta-uade]].

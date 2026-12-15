@@ -2,8 +2,8 @@
 titulo: "Operadores y Expresiones"
 tipo: concepto
 creado: 2026-06-30
-actualizado: 2026-07-01
-tags: [tipos-de-datos]
+actualizado: 2026-12-15
+tags: [tipos-de-datos, programacion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "Nomenclatura química (tradicional)"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [quimica]
+tags: [quimica, reacciones-quimicas]
 fuentes: ["[[fuentes/fundamentos-quimica-clase3-uade]]"]
 aliases: ["Nomenclatura química (tradicional)", "Óxidos", "Oxoácidos", "Sales ternarias"]
 ---

@@ -2,8 +2,8 @@
 titulo: "Arquitectura de Computadoras — Clase 4: Notas de clase (UADE)"
 tipo: fuente
 creado: 2026-09-15
-actualizado: 2026-09-15
-tags: [arquitectura-de-computadoras, uade, representacion, flags, notas-de-clase]
+actualizado: 2026-12-15
+tags: [arquitectura-de-computadoras, uade, representacion, notas-de-clase]
 aliases: ["Arquitectura de Computadoras — Clase 4: Notas de clase (UADE)"]
 ---
 

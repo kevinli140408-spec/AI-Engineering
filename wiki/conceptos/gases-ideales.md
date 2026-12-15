@@ -3,7 +3,7 @@ titulo: "Gases ideales (leyes, PV = nRT, Dalton)"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [quimica]
+tags: [quimica, estequiometria]
 fuentes: ["[[fuentes/fundamentos-quimica-clase4-uade]]"]
 aliases: ["Gases ideales (leyes, PV = nRT, Dalton)", "Ecuación de estado", "Ley de Dalton", "Presión parcial"]
 ---

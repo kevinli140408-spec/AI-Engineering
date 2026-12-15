@@ -2,8 +2,8 @@
 titulo: "Jerarquía y Clasificación de Memorias"
 tipo: concepto
 creado: 2026-10-24
-actualizado: 2026-10-24
-tags: [memoria]
+actualizado: 2026-12-15
+tags: [memoria, hardware]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
 aliases: ["Jerarquía y Clasificación de Memorias"]
 ---

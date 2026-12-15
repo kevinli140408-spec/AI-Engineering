@@ -2,9 +2,10 @@
 titulo: "Tim Berners-Lee"
 tipo: entidad
 creado: 2026-07-01
-actualizado: 2026-07-01
+actualizado: 2026-12-15
 tags: [persona, web, internet]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Tim Berners-Lee"]
 ---
 
 # Tim Berners-Lee

@@ -2,8 +2,8 @@
 titulo: "Arquitectura de Computadoras — Clase 5: Apunte organizado con erratas (UADE)"
 tipo: fuente
 creado: 2026-10-24
-actualizado: 2026-10-24
-tags: [arquitectura-de-computadoras, uade, erratas, flags, direccionamiento, tpo, apunte]
+actualizado: 2026-12-15
+tags: [arquitectura-de-computadoras, uade, direccionamiento, apunte]
 aliases: ["Arquitectura de Computadoras — Clase 5: Apunte organizado con erratas (UADE)"]
 ---
 

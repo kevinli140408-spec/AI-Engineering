@@ -2,8 +2,8 @@
 titulo: "Discos HDD y SSD (SATA, SAS, NVMe, M.2)"
 tipo: concepto
 creado: 2026-10-24
-actualizado: 2026-10-24
-tags: [almacenamiento]
+actualizado: 2026-12-15
+tags: [almacenamiento, hardware]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
 aliases: ["Discos HDD y SSD (SATA, SAS, NVMe, M.2)", "HDD", "SSD", "NVMe"]
 ---

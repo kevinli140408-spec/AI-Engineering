@@ -2,8 +2,8 @@
 titulo: "Fabricación de Microprocesadores"
 tipo: concepto
 creado: 2026-10-24
-actualizado: 2026-10-24
-tags: [fabricacion, semiconductores]
+actualizado: 2026-12-15
+tags: [semiconductores, procesadores]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 aliases: ["Fabricación de Microprocesadores"]
 ---

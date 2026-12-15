@@ -3,7 +3,7 @@ titulo: "Artefacto: Matemática Discreta — Guía para el parcial (clases 1-5)"
 tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [artefacto-claude, matematica-discreta, guia-de-estudio, parcial, logica]
+tags: [artefacto-claude, matematica-discreta, guia-de-estudio, parcial]
 aliases: ["Artefacto: Matemática Discreta — Guía para el parcial (clases 1-5)"]
 ---
 
@@ -30,4 +30,4 @@ Cierra con **errores comunes** (por ejemplo, "p es necesario para q" es q → p,
 ## Notas
 
 - La lógica de las unidades 1 y 2 se superpone con el curso de Pensamiento Crítico ([[analisis/estructura-curso-pensamiento-critico-uade]]); allí el enfoque es argumentativo, aquí es formal.
-- Conjuntos, álgebras de Boole y combinatoria todavía no tienen página propia en el wiki: candidatos si se ingieren los apuntes de la materia.
+- Desde el 2026-12-15 están ingeridos los apuntes de la cátedra (Clases 1-12): ver [[analisis/estructura-curso-matematica-discreta-uade]]. Conjuntos, Boole y combinatoria tienen página propia: [[conceptos/conjuntos]], [[conceptos/algebra-de-boole]], [[conceptos/binomio-de-newton]] y [[conceptos/tecnicas-de-conteo]].

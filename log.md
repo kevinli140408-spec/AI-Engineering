@@ -65,7 +65,7 @@ Siguiendo al hallazgo del lint anterior, se creó la página de concepto faltant
 Páginas creadas: [[conceptos/chunking]]
 Páginas actualizadas: index.md
 
-## [2026-06-30 a 2026-07-01] ingesta | Libro completo: *Fundamentos de Programación* (Joyanes Aguilar) — 18 capítulos + 4 apéndices
+## [2026-07-01] ingesta | Libro completo: *Fundamentos de Programación* (Joyanes Aguilar) — 18 capítulos + 4 apéndices (2026-06-30 a 2026-07-01)
 Ingesta capítulo por capítulo (802 páginas) de [[fuentes/joyanes-aguilar-fundamentos-de-programacion]], con checkpoint de discusión previo a cada capítulo. Cobertura: Cap. 1 (organización de computadoras, representación de la información, lenguajes), Cap. 2 (metodología, POO introductoria), Cap. 3-6 (estructura de un programa, control de flujo selectivo/iterativo, subprogramas), Cap. 7-11 (arrays, registros, cadenas, archivos, ordenación/búsqueda interna y externa), Cap. 12-14 (listas enlazadas, pilas/colas, árboles, grafos, recursividad en profundidad), Cap. 15-17 (TAD/objetos, UML, diagrama de clases, constructores/destructores, relaciones entre clases, herencia, clases abstractas), Cap. 18 (ciclo de vida del software, principios de diseño, estilo/documentación, depuración/pruebas), y Apéndices A-D (especificación formal del pseudocódigo UPSAM, prioridad de operadores, ASCII/Unicode, sintaxis de C — tratados como material de referencia liviano por su naturaleza). Cierra con una página de análisis que mapea el libro completo y lo contrasta con el alcance del curso UADE.
 Páginas creadas: [[fuentes/joyanes-aguilar-fundamentos-de-programacion]], [[conceptos/paradigmas-de-programacion]], [[conceptos/organizacion-de-computadoras]], [[conceptos/representacion-de-la-informacion]], [[conceptos/redes-y-web]], [[conceptos/metodologia-de-la-programacion]], [[conceptos/programacion-orientada-a-objetos]], [[conceptos/operadores-y-expresiones]], [[conceptos/recursividad]], [[conceptos/arrays-vectores-matrices]], [[conceptos/estructuras-registros]], [[conceptos/archivos-ficheros]], [[conceptos/algoritmos-archivos]], [[conceptos/intercalacion]], [[conceptos/ordenacion-externa]], [[conceptos/listas-enlazadas]], [[conceptos/pilas-y-colas]], [[conceptos/arboles]], [[conceptos/grafos]], [[conceptos/torres-de-hanoi]], [[conceptos/uml]], [[conceptos/uml-diagrama-de-clases]], [[conceptos/constructores-destructores]], [[conceptos/relaciones-entre-clases]], [[conceptos/herencia]], [[conceptos/clases-abstractas]], [[conceptos/ciclo-de-vida-del-software]], [[conceptos/principios-diseno-software]], [[conceptos/estilo-y-documentacion]], [[conceptos/depuracion-y-pruebas]], [[conceptos/lenguaje-algoritmico-upsam]], [[conceptos/guia-sintaxis-c]], [[analisis/estructura-libro-joyanes-fundamentos-programacion]]
 Páginas actualizadas: [[conceptos/lenguajes-de-programacion]], [[conceptos/algoritmo]], [[conceptos/variable-programacion]], [[conceptos/estructura-condicional]], [[conceptos/estructura-iterativa]], [[conceptos/funciones-programacion]], [[conceptos/listas-python]], [[conceptos/cadenas-de-caracteres]], [[conceptos/algoritmos-ordenamiento]], [[conceptos/algoritmos-busqueda]], [[analisis/estructura-curso-algoritmia-uade]], index.md
@@ -286,3 +286,23 @@ Páginas tocadas: [[fuentes/fundamentos-quimica-clase6-uade]], [[conceptos/cinet
 ## [2026-12-15] ingesta | Mapas de curso de Matemática Discreta y Fundamentos de Química
 Cierre del lote de 18 apuntes, tratado como un solo alcance de análisis. Se crearon dos mapas de curso, uno por materia, con la tabla clase → concepto, la arquitectura y la lista de erratas. Se actualizó la nota de la guía-artefacto de Química: ya no es la única fuente de la materia.
 Páginas tocadas: [[analisis/estructura-curso-fundamentos-quimica-uade]], [[analisis/estructura-curso-matematica-discreta-uade]], [[fuentes/artefacto-guia-fundamentos-quimica]], index.md
+
+## [2026-12-15] lint | Lint del wiki
+Lint mecánico por script sobre las 365 páginas: frontmatter, enlaces, huérfanas, index.md, aliases, tags, longitud y formato de log.md. Resultado: sin enlaces rotos, sin claves duplicadas o faltantes, index.md completo y sin entradas rotas ni repetidas, sin alias duplicados.
+Fixes aplicados (3 páginas):
+- El mapa de curso de Matemática Discreta estaba huérfano; ahora lo enlazan las dos guías-artefacto.
+- Las notas de esas guías decían que conjuntos, Boole, combinatoria, relaciones, inducción y estructuras algebraicas "no tienen página propia"; desde la ingesta del 2026-12-15 eso es falso, así que se reemplazaron por enlaces.
+- Se agregó el alias faltante en tim-berners-lee.
+Pendiente de decisión del usuario: 28 páginas con 1 tag y 43 con más de 4 (la regla pide 2 a 4), y un encabezado de log.md con rango de fechas.
+Páginas tocadas: [[fuentes/artefacto-matematica-discreta-guia-parcial]], [[fuentes/artefacto-matematica-discreta-clases-6-12]], [[entidades/tim-berners-lee]]
+
+## [2026-12-15] lint | Normalización de tags (regla de 2 a 4)
+Aprobado por el usuario tras el lint del mismo día. Se ajustaron los tags de 77 páginas para que todas queden con 2 a 4:
+- **28 páginas con un solo tag** recibieron un segundo tag que ya existía (por ejemplo, `hardware` en las páginas de memoria y `ingenieria-de-software` en las de documentación).
+- En Química se crearon dos tags que agrupan conceptos por unidad: `estructura-de-la-materia` (sistemas materiales, átomo, tabla periódica) y `reacciones-quimicas` (nomenclatura, estequiometría, cinética). Gases y soluciones pasan a `estequiometria`, junto con el mol: son las formas de contar moles. La página estequiometria deja de llevar su propio título como tag.
+- Se creó `gestion-del-conocimiento` para Obsidian y su nota de bienvenida.
+- **43 páginas con más de 4 tags** se recortaron a 4. Se dejaron los tags de materia, tipo y tema, y se quitaron los meta (`erratas`, `tpo`, `tp`) y los redundantes.
+- Se quitaron los tags que repetían el título de su página: `flags`, `raid`, `vram`, `pipelining`, `fabricacion`, `especificaciones`, `recoleccion-de-basura`. También desapareció `joyanes-aguilar`.
+- Tags del vault: 185 → 178. Sin tags de uso único salvo `minecraft`, que es la excepción de dominio.
+- log.md: el encabezado de la ingesta de Joyanes usaba un rango de fechas; ahora es `[2026-07-01]`, con el rango en el título.
+Páginas tocadas: log.md

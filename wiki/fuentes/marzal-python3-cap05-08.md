@@ -3,7 +3,7 @@ titulo: "Marzal et al. — Capítulos 5-8: secuencias, funciones, clases y fiche
 tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [python, programacion, algoritmia, libro-de-texto, uji]
+tags: [python, programacion, libro-de-texto, uji]
 aliases: ["Marzal et al. — Capítulos 5-8: secuencias, funciones, clases y ficheros"]
 ---
 

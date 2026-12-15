@@ -2,8 +2,8 @@
 titulo: "Arquitectura de Computadoras — Clase 9: Almacenamiento, memoria y compatibilidad (apuntes UADE)"
 tipo: fuente
 creado: 2026-10-24
-actualizado: 2026-10-24
-tags: [arquitectura-de-computadoras, uade, almacenamiento, raid, buses, tp, apunte]
+actualizado: 2026-12-15
+tags: [arquitectura-de-computadoras, uade, almacenamiento, apunte]
 aliases: ["Arquitectura de Computadoras — Clase 9: Almacenamiento, memoria y compatibilidad (apuntes UADE)"]
 ---
 

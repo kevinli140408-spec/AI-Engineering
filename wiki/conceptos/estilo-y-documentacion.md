@@ -3,7 +3,7 @@ titulo: "Estilo de Programación y Documentación"
 tipo: concepto
 creado: 2026-07-01
 actualizado: 2026-12-15
-tags: [programacion]
+tags: [programacion, ingenieria-de-software]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Estilo de Programación y Documentación"]
 ---

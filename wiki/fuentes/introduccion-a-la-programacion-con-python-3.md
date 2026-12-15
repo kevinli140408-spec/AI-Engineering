@@ -3,7 +3,7 @@ titulo: "Introducción a la Programación con Python 3 (Marzal, Gracia, García)
 tipo: fuente
 creado: 2026-07-01
 actualizado: 2026-12-15
-tags: [python, programacion, algoritmia, libro-de-texto, uji]
+tags: [python, programacion, libro-de-texto, uji]
 aliases: ["Introducción a la Programación con Python 3 (Marzal, Gracia, García)"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "Joyanes Aguilar — Apéndices A-D: lenguaje algorítmico UPSAM"
 tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [programacion, algoritmia, estructuras-de-datos, libro-de-texto, uade]
+tags: [programacion, algoritmia, libro-de-texto, uade]
 aliases: ["Joyanes Aguilar — Apéndices A-D: lenguaje algorítmico UPSAM"]
 ---
 

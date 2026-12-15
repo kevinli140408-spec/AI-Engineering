@@ -3,7 +3,7 @@ titulo: "Fundamentos de Programación (Joyanes Aguilar)"
 tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-12-15
-tags: [programacion, algoritmia, estructuras-de-datos, libro-de-texto, uade]
+tags: [programacion, algoritmia, libro-de-texto, uade]
 aliases: ["Fundamentos de Programación (Joyanes Aguilar)"]
 ---
 

@@ -2,8 +2,8 @@
 titulo: "Sistema"
 tipo: concepto
 creado: 2026-07-24
-actualizado: 2026-07-24
-tags: [teoria-de-sistemas]
+actualizado: 2026-12-15
+tags: [teoria-de-sistemas, propiedades-sistemicas]
 fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]"]
 ---
 

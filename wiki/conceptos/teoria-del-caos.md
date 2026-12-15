@@ -2,8 +2,8 @@
 titulo: "Teoría del Caos"
 tipo: concepto
 creado: 2026-07-24
-actualizado: 2026-07-24
-tags: [teoria-de-sistemas]
+actualizado: 2026-12-15
+tags: [teoria-de-sistemas, pensamiento-sistemico]
 fuentes: ["[[fuentes/teoria-sistemas-clase4-uade]]"]
 aliases: ["Teoría del Caos"]
 ---

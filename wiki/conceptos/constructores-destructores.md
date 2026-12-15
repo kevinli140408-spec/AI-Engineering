@@ -2,8 +2,8 @@
 titulo: "Constructores y Destructores"
 tipo: concepto
 creado: 2026-06-30
-actualizado: 2026-06-30
-tags: [recoleccion-de-basura, poo, lenguaje-c, java, csharp]
+actualizado: 2026-12-15
+tags: [poo, lenguaje-c, java, csharp]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Constructores y Destructores"]
 ---

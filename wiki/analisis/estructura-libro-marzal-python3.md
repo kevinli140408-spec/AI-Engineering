@@ -2,8 +2,8 @@
 titulo: "Estructura del Libro Introducción a la Programación con Python 3 (Marzal et al.) y su relación con el resto del wiki"
 tipo: analisis
 creado: 2026-07-01
-actualizado: 2026-07-01
-tags: [python, programacion, sintesis, uji, joyanes-aguilar, uade]
+actualizado: 2026-12-15
+tags: [python, programacion, sintesis, uji]
 fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Estructura del Libro Introducción a la Programación con Python 3 (Marzal et al.) y su relación con el resto del wiki"]
 ---

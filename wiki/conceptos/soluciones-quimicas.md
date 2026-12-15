@@ -3,7 +3,7 @@ titulo: "Soluciones (concentración, dilución, propiedades coligativas)"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [quimica]
+tags: [quimica, estequiometria]
 fuentes: ["[[fuentes/fundamentos-quimica-clase5-uade]]"]
 aliases: ["Soluciones (concentración, dilución, propiedades coligativas)", "Molaridad", "Molalidad", "Propiedades coligativas"]
 ---

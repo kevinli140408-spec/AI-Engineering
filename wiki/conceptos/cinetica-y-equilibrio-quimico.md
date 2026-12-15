@@ -3,7 +3,7 @@ titulo: "Cinética y equilibrio químico"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [quimica]
+tags: [quimica, reacciones-quimicas]
 fuentes: ["[[fuentes/fundamentos-quimica-clase6-uade]]"]
 aliases: ["Cinética y equilibrio químico", "Ley de velocidad", "Principio de Le Chatelier", "Constante de equilibrio"]
 ---

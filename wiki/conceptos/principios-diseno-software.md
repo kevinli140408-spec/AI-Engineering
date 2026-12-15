@@ -2,8 +2,8 @@
 titulo: "Principios de Diseño de Software"
 tipo: concepto
 creado: 2026-07-01
-actualizado: 2026-07-01
-tags: [ingenieria-de-software]
+actualizado: 2026-12-15
+tags: [ingenieria-de-software, programacion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Principios de Diseño de Software"]
 ---

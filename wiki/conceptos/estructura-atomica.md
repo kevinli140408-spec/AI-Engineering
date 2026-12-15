@@ -3,7 +3,7 @@ titulo: "Estructura atómica (modelos, partículas, isótopos, iones)"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [quimica]
+tags: [quimica, estructura-de-la-materia]
 fuentes: ["[[fuentes/fundamentos-quimica-clase2-uade]]"]
 aliases: ["Estructura atómica (modelos, partículas, isótopos, iones)", "Modelos atómicos", "Isótopos", "Número atómico"]
 ---

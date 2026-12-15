@@ -2,8 +2,8 @@
 titulo: "Obsidian"
 tipo: entidad
 creado: 2026-06-25
-actualizado: 2026-06-25
-tags: [herramienta]
+actualizado: 2026-12-15
+tags: [herramienta, gestion-del-conocimiento]
 fuentes: ["[[fuentes/bienvenido-obsidian]]"]
 ---
 

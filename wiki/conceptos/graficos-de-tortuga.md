@@ -2,8 +2,8 @@
 titulo: "Gráficos de Tortuga (módulo turtle)"
 tipo: concepto
 creado: 2026-07-01
-actualizado: 2026-07-01
-tags: [python]
+actualizado: 2026-12-15
+tags: [python, modulos]
 fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Gráficos de Tortuga (módulo turtle)", "turtle"]
 ---

@@ -2,8 +2,8 @@
 titulo: "Estructura del Libro Fundamentos de Programación (Joyanes Aguilar) y su relación con el curso UADE"
 tipo: analisis
 creado: 2026-07-01
-actualizado: 2026-07-01
-tags: [algoritmia, programacion, sintesis, uade, joyanes-aguilar]
+actualizado: 2026-12-15
+tags: [algoritmia, programacion, sintesis, uade]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Estructura del Libro Fundamentos de Programación (Joyanes Aguilar) y su relación con el curso UADE"]
 ---

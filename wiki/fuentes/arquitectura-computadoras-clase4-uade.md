@@ -2,8 +2,8 @@
 titulo: "Arquitectura de Computadoras — Clase 4: Sistemas de Representación (UADE)"
 tipo: fuente
 creado: 2026-09-15
-actualizado: 2026-09-15
-tags: [arquitectura-de-computadoras, uade, representacion, punto-flotante, flags]
+actualizado: 2026-12-15
+tags: [arquitectura-de-computadoras, uade, representacion, punto-flotante]
 aliases: ["Arquitectura de Computadoras — Clase 4: Sistemas de Representación (UADE)"]
 ---
 

@@ -3,7 +3,7 @@ titulo: "Artefacto: Guía de estudio completa de Arquitectura de Computadoras"
 tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [artefacto-claude, arquitectura-de-computadoras, uade, guia-de-estudio, parcial]
+tags: [artefacto-claude, arquitectura-de-computadoras, guia-de-estudio, parcial]
 aliases: ["Artefacto: Guía de estudio completa de Arquitectura de Computadoras"]
 ---
 

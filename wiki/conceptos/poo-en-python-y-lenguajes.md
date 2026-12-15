@@ -3,7 +3,7 @@ titulo: "POO: lenguajes, UML y sintaxis de clases en Python"
 tipo: concepto
 creado: 2026-12-15
 actualizado: 2026-12-15
-tags: [poo, objetos, clases, herencia, uml]
+tags: [poo, objetos, clases, uml]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["POO: lenguajes, UML y sintaxis de clases en Python"]
 ---

@@ -2,8 +2,8 @@
 titulo: "Computación Cuántica"
 tipo: concepto
 creado: 2026-10-24
-actualizado: 2026-10-24
-tags: [procesadores]
+actualizado: 2026-12-15
+tags: [procesadores, hardware]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
 aliases: ["Computación Cuántica"]
 ---

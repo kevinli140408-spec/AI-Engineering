@@ -2,8 +2,8 @@
 titulo: "Arquitectura de Computadoras — Clase 5: Notas de clase (UADE)"
 tipo: fuente
 creado: 2026-09-15
-actualizado: 2026-09-15
-tags: [arquitectura-de-computadoras, uade, cisc, risc, cache, notas-de-clase]
+actualizado: 2026-12-15
+tags: [arquitectura-de-computadoras, uade, cache, notas-de-clase]
 aliases: ["Arquitectura de Computadoras — Clase 5: Notas de clase (UADE)"]
 ---
 
