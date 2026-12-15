@@ -2,9 +2,9 @@
 titulo: "Álgebra de Boole y Compuertas Lógicas"
 tipo: concepto
 creado: 2026-09-15
-actualizado: 2026-10-24
+actualizado: 2026-12-15
 tags: [algebra-de-boole, compuertas-logicas, circuitos-digitales]
-fuentes: ["[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase6-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase6-apunte-uade]]"]
+fuentes: ["[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase6-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase6-apunte-uade]]", "[[fuentes/matematica-discreta-clase4]]"]
 aliases: ["Álgebra de Boole y Compuertas Lógicas"]
 ---
 
@@ -55,8 +55,18 @@ Circuitos integrados de la familia 74xx: **7408** (4 compuertas AND, 14 pines), 
 
 Las operaciones de la [[conceptos/componentes-de-la-cpu|ALU]] (suma/resta aritméticas; AND/OR/NOT lógicas) se construyen con compuertas: semi-sumador, sumador completo, sumadores de 8 bits y la ALU de 1 bit con multiplexor — desarrollado en [[conceptos/alu-de-1-bit]] ([[fuentes/arquitectura-computadoras-clase6-uade]]).
 
+## De una tabla a una expresión (Matemática Discreta)
+
+[[fuentes/matematica-discreta-clase4]] agrega el método para diseñar un circuito a partir de su tabla:
+- **Suma de productos**: por cada fila con salida 1, un producto de las variables (negando las que valen 0); luego se suman. Ejemplo: si la salida es 1 en 111, 100 y 010, queda x₁x₂x₃ + x₁x₂'x₃' + x₁'x₂x₃'.
+- **Producto de sumas**: por cada fila con salida 0, una suma de las variables (negando las que valen 1); luego se multiplican.
+
+Después se simplifica con los teoremas del [[conceptos/algebra-de-boole]] y se dibuja el circuito equivalente más chico. Ejemplo de clase: [x₁(x₂x₂')'] + [x₂(x₁'x₃)'] se reduce a **x₁ + x₂x₃'**, con De Morgan, inverso, dominación y absorción.
+
 ## Referencias
 - [[fuentes/arquitectura-computadoras-clase5-uade]]
 - [[conceptos/logica-proposicional]]
+- [[conceptos/circuitos-logicos]] — la misma lógica con interruptores en serie (AND) y en paralelo (OR)
 - [[conceptos/tabla-de-verdad]]
 - [[conceptos/semiconductores-y-transistores]]
+- [[fuentes/matematica-discreta-clase4]]

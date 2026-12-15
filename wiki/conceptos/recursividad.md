@@ -47,6 +47,8 @@ Las llamadas recursivas se gestionan con una estructura de [[conceptos/pilas-y-c
 ## Subpáginas
 - [[conceptos/recursividad-ejemplos-y-problemas]] — Factorial, Fibonacci, recursión sobre listas y problemas clásicos resueltos
 
+Base matemática: la inducción ([[conceptos/induccion-matematica]]) demuestra propiedades de definiciones recursivas con el mismo esquema de caso base + paso.
+
 ## Referencias
 
 - [[fuentes/joyanes-aguilar-fundamentos-de-programacion]]

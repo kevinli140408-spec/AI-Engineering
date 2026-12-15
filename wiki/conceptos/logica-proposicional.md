@@ -2,9 +2,9 @@
 titulo: "Lógica Proposicional"
 tipo: concepto
 creado: 2026-06-29
-actualizado: 2026-06-29
+actualizado: 2026-12-15
 tags: [logica, simbolizacion, conectivas]
-fuentes: ["[[fuentes/simbolizacion-proposiciones-mm]]", "[[fuentes/tablas-de-verdad-mm]]", "[[fuentes/relaciones-logicas-mm]]", "[[fuentes/metodo-demostrativo-mm]]"]
+fuentes: ["[[fuentes/simbolizacion-proposiciones-mm]]", "[[fuentes/tablas-de-verdad-mm]]", "[[fuentes/relaciones-logicas-mm]]", "[[fuentes/metodo-demostrativo-mm]]", "[[fuentes/matematica-discreta-clase1]]"]
 aliases: ["Lógica Proposicional"]
 ---
 
@@ -55,6 +55,20 @@ Lenguaje natural: "si... entonces...", "sólo si", "suficiente/necesaria".
 Lenguaje natural: "si y sólo si", "es equivalente".
 p ↔ q = (p → q) • (q → p).
 
+## Notación según la materia
+
+Los cursos del wiki usan símbolos distintos para las mismas conectivas:
+
+| Conectiva | Pensamiento Crítico | Matemática Discreta |
+|---|---|---|
+| Negación | ~ | ¬ |
+| Conjunción | • | ∧ |
+| Disyunción incluyente | v | ∨ |
+| Disyunción excluyente | w | ⊻ |
+| Condicional / bicondicional | → / ↔ | → / ↔ |
+
+En Matemática Discreta ([[fuentes/matematica-discreta-clase1]]) la negación se presenta como la única conectiva unaria, y el condicional se lee también "p es condición suficiente para q" y "q es condición necesaria para p". Del condicional se derivan los [[conceptos/condicionales-asociados]], y las fórmulas se pueden representar como [[conceptos/circuitos-logicos]].
+
 ## Código y fórmula
 
 El proceso de simbolización requiere:
@@ -81,3 +95,4 @@ El proceso de simbolización requiere:
 - [[fuentes/tablas-de-verdad-mm]]
 - [[fuentes/relaciones-logicas-mm]]
 - [[fuentes/metodo-demostrativo-mm]]
+- [[fuentes/matematica-discreta-clase1]]

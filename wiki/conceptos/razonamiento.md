@@ -2,9 +2,9 @@
 titulo: "Razonamiento"
 tipo: concepto
 creado: 2026-06-29
-actualizado: 2026-06-30
+actualizado: 2026-12-15
 tags: [logica, razonamiento, argumentacion]
-fuentes: ["[[fuentes/razonamientos-mm]]"]
+fuentes: ["[[fuentes/razonamientos-mm]]", "[[fuentes/matematica-discreta-clase2]]"]
 ---
 
 # Razonamiento
@@ -44,3 +44,4 @@ Tres perspectivas complementarias:
 - [[fuentes/razonamientos-mm]]
 - [[conceptos/logica]]
 - [[conceptos/validez]]
+- [[fuentes/matematica-discreta-clase2]] — razonamiento deductivo con premisas p₁…pₙ y ∴ q

@@ -2,7 +2,7 @@
 titulo: "Grafos"
 tipo: concepto
 creado: 2026-06-30
-actualizado: 2026-06-30
+actualizado: 2026-12-15
 tags: [grafos, estructuras-no-lineales, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 ---
@@ -31,6 +31,10 @@ El libro anticipa, por analogía con los árboles, dos estrategias de recorrido:
 
 ## Equivalente en Python
 No hay tipo grafo nativo. Se modela típicamente con un `dict` de listas de adyacencia (`{nodo: [vecinos]}`) o con la matriz como lista de listas. Bibliotecas como `networkx` proveen estructuras de grafo completas con algoritmos (camino más corto, conectividad, etc.) ya implementados.
+
+Una relación binaria R ⊆ A² es un grafo dirigido y su matriz booleana es la matriz de adyacencia: ver [[conceptos/relaciones-binarias]].
+
+Teoría matemática (grados, lema del apretón de manos, caminos, conexidad, isomorfismo): [[conceptos/teoria-de-grafos]].
 
 ## Referencias
 - [[fuentes/joyanes-aguilar-fundamentos-de-programacion]]

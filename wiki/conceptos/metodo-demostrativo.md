@@ -2,9 +2,9 @@
 titulo: "Método Demostrativo"
 tipo: concepto
 creado: 2026-06-29
-actualizado: 2026-06-29
+actualizado: 2026-12-15
 tags: [logica, demostracion, reglas-logicas]
-fuentes: ["[[fuentes/metodo-demostrativo-mm]]"]
+fuentes: ["[[fuentes/metodo-demostrativo-mm]]", "[[fuentes/matematica-discreta-clase2]]"]
 aliases: ["Método Demostrativo"]
 ---
 
@@ -49,8 +49,13 @@ Cada paso se justifica indicando premisas usadas y regla/ley aplicada:
 5. r              de 2 y 4, MP
 ```
 
+## En Matemática Discreta
+
+[[fuentes/matematica-discreta-clase2]] presenta las **reglas de inferencia** como "formatos estandarizados de razonamientos válidos". Cada una se justifica mostrando que su condicional asociado es tautológico; por ejemplo, para el modus tollens, [(p → q) ∧ ¬q] → ¬p. Las demostraciones combinan reglas de inferencia (MP, MT, silogismo hipotético, simplificación, conjunción) con leyes lógicas (contrarrecíproco, equivalencia del condicional, De Morgan, doble negación), justificando cada paso con la regla y los números de los pasos que usa. Notación: ¬, ∧, ∨ (ver [[conceptos/logica-proposicional]]).
+
 ## Referencias
 
 - [[fuentes/metodo-demostrativo-mm]]
 - [[conceptos/validez]]
 - [[conceptos/logica-proposicional]]
+- [[fuentes/matematica-discreta-clase2]]

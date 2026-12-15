@@ -22,4 +22,5 @@ Guía práctica para el parcial del 2026-11-25 de Fundamentos de Química ([[ent
 
 ## Notas
 
-- Es la única fuente de Química del wiki: no hay páginas de conceptos de la materia. Si se ingieren los apuntes de la cátedra, candidatos a página propia: estequiometría, gases ideales, soluciones y propiedades coligativas.
+- Desde el 2026-12-15 están ingeridos los apuntes de la cátedra (Clases 0-6): ver [[analisis/estructura-curso-fundamentos-quimica-uade]]. Los 9 ejercicios de la guía salen de las diapositivas de las clases 3 a 5. Se resuelven también en [[conceptos/estequiometria]], [[conceptos/gases-ideales]] y [[conceptos/soluciones-quimicas]], y los resultados coinciden.
+- La fecha del parcial (2026-11-25) no coincide con el cronograma de [[fuentes/fundamentos-quimica-clase0-uade]], que lo pone el 11/11.

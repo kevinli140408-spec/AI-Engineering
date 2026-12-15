@@ -2,7 +2,7 @@
 titulo: "Conjuntos (Sets)"
 tipo: concepto
 creado: 2026-07-01
-actualizado: 2026-09-09
+actualizado: 2026-12-15
 tags: [conjuntos, python, estructuras-de-datos]
 fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-tuplas-conjuntos-diccionarios-thompson]]"]
 aliases: ["Conjuntos (Sets)", "Sets"]
@@ -63,6 +63,8 @@ Los elementos de un conjunto deben ser de un tipo inmutable (números, cadenas, 
 
 ## Ejemplo: cartas sin repetir
 Un uso típico de conjuntos es evitar duplicados generados al azar — p. ej. repartir cartas de una mano de póker sin repetir carta, agregando tuplas `(numero, palo)` a un `set` hasta alcanzar el tamaño de mano deseado con `while len(mano) < 5:`.
+
+Teoría matemática (operaciones, leyes, conjunto de partes): [[conceptos/conjuntos]], [[conceptos/operaciones-entre-conjuntos]].
 
 ## Referencias
 - [[fuentes/introduccion-a-la-programacion-con-python-3]]

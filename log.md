@@ -210,3 +210,79 @@ Páginas tocadas: CLAUDE.md, 145 páginas del wiki (solo frontmatter)
 ## [2026-12-15] lint | División de páginas demasiado largas
 A pedido del usuario (opción "solo las páginas infladas") se dividieron 18 páginas en 27 subpáginas nuevas. El contenido se movió por secciones, tal cual, sin reescribirlo. Las páginas divididas son 15 conceptos (listas-python, archivos-ficheros, cadenas-de-caracteres, funciones-programacion, recursividad, programacion-orientada-a-objetos, estructura-iterativa, depuracion-y-pruebas, algoritmo, ciclo-de-vida-del-software, estilo-y-documentacion, estructura-condicional, lenguajes-de-programacion, variable-programacion, representacion-de-la-informacion) y los resúmenes de los libros de Joyanes (6 subpáginas por bloques de capítulos) y de Marzal (2). Cada página original queda como página principal con la sección `## Subpáginas`; cada subpágina abre con "Subpágina de" y hereda `tags`, `fuentes` y Referencias. Los enlaces existentes siguen apuntando a la página principal, así que no se rompió ninguno. Ahora todas las páginas no exentas están por debajo de ~700 palabras contando el código. La regla quedó como "~500 palabras sin código, tolerancia ~700", con exenciones explícitas (guías de estudio, mapas de curso o libro, análisis de TP, resúmenes de un solo apunte de clase), en CLAUDE.md y en wiki-conventions.md. La consulta 3 de dashboard.md se ajustó al nuevo umbral.
 Páginas tocadas: 18 páginas divididas, 27 subpáginas nuevas, index.md, CLAUDE.md, dashboard.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 1 (lógica proposicional)
+Ingesta de `Clase 1.pdf` (10 páginas escaneadas, apunte impreso con resoluciones a mano, todas correctas). Primera de un lote de 18 apuntes (11 de Matemática Discreta y 7 de Química) que se procesan uno por uno. Puntos acordados con el usuario: condicionales asociados, equivalencia lógica y leyes como herramienta, circuitos lógicos. Se crearon la fuente y 2 conceptos: condicionales asociados y circuitos lógicos. Se actualizaron `logica-proposicional` (tabla de notación Pensamiento Crítico vs. Matemática Discreta: ~ • v w vs. ¬ ∧ ∨ ⊻), `relaciones-logicas` (definición formal de A ⇔ B), `validez` y `compuertas-logicas` (enlaces). **Ambigüedad señalada**: "condicional asociado" de un razonamiento (`validez`, Pensamiento Crítico) no es lo mismo que los "condicionales asociados" a la implicación (Matemática Discreta); quedó aclarado en ambas páginas. Sin contradicciones de contenido. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase1]], [[conceptos/condicionales-asociados]], [[conceptos/circuitos-logicos]], [[conceptos/logica-proposicional]], [[conceptos/relaciones-logicas]], [[conceptos/validez]], [[conceptos/compuertas-logicas]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 2 (validez y predicados)
+Ingesta de `Clase 2.pdf` (9 páginas escaneadas; resoluciones correctas), en modo continuo a pedido del usuario. Fuente nueva; se actualizaron validez (método del contraejemplo; agrupación de métodos distinta a la de Pensamiento Crítico), relaciones-logicas (⇒/⇔ como condicional/bicondicional tautológico), metodo-demostrativo, logica-de-predicados (esquema proposicional, raíz, negación de cuantificadores) y razonamiento. Sin contradicciones: solo cambian la terminología y la notación. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase2]], [[conceptos/validez]], [[conceptos/relaciones-logicas]], [[conceptos/metodo-demostrativo]], [[conceptos/logica-de-predicados]], [[conceptos/razonamiento]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 3 (conjuntos)
+Ingesta de `Clase 3.pdf` (8 páginas escaneadas). Fuente nueva y 2 conceptos nuevos: conjuntos y operaciones-entre-conjuntos. Se enlazó desde conjuntos-python. **Errata señalada**: una nota a mano del apunte escribe A Δ B = (A ∪ B) − (B ∪ A); lo correcto es (A ∪ B) − (A ∩ B), que es lo que dice la ley impresa. El resto es correcto. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase3]], [[conceptos/conjuntos]], [[conceptos/operaciones-entre-conjuntos]], [[conceptos/conjuntos-python]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 4 (álgebras de Boole)
+Ingesta de `Clase 4.pdf` (8 páginas escaneadas). Fuente nueva y concepto nuevo, algebra-de-boole (la visión axiomática; la de hardware sigue en compuertas-logicas). En compuertas-logicas se agregó cómo pasar de una tabla a una expresión (suma de productos y producto de sumas); en circuitos-logicos, un enlace. **Errata señalada**: la tabla del producto binario completada a mano tiene intercambiados 0·1 y 1·1. El resto es correcto. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase4]], [[conceptos/algebra-de-boole]], [[conceptos/compuertas-logicas]], [[conceptos/circuitos-logicos]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 5 (combinatorio y binomio)
+Ingesta de `Clase 5.pdf` (4 páginas escaneadas; resoluciones verificadas, todas correctas). Fuente nueva y concepto nuevo, binomio-de-newton, que reúne factorial, número combinatorio, triángulo de Pascal y binomio, con la guía de los tres tipos de ejercicio. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase5]], [[conceptos/binomio-de-newton]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 6 (técnicas de conteo)
+Ingesta de `Clase 6.pdf` (6 páginas escaneadas; todos los resultados se verificaron y son correctos). Fuente nueva y concepto nuevo, tecnicas-de-conteo, con una tabla para decidir qué fórmula usar según si importa el orden, si se usan todos y si hay repetidos. Se enlazó desde binomio-de-newton. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase6]], [[conceptos/tecnicas-de-conteo]], [[conceptos/binomio-de-newton]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clases 7 y 8 (relaciones)
+Ingesta de `Clase 7 y 8.pdf` (13 páginas escaneadas). Fuente nueva y 2 conceptos nuevos: relaciones-binarias y relaciones-de-equivalencia-y-orden. En grafos se agregó un enlace (la relación vista como grafo dirigido). **Erratas señaladas**: (1) la respuesta a "reflexiva, antisimétrica y no transitiva" en realidad es transitiva; se propone una corrección. (2) El análisis a mano de R₃ usa pares que no están en el R₃ impreso, aunque las conclusiones coinciden. El resto es correcto. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase7-8]], [[conceptos/relaciones-binarias]], [[conceptos/relaciones-de-equivalencia-y-orden]], [[conceptos/grafos]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 9 (inducción)
+Ingesta de `Clase 9.pdf` (5 páginas, solo resoluciones a mano, todas correctas). Fuente nueva y concepto nuevo, induccion-matematica, con estrategias según el tipo de ejercicio y los errores frecuentes. Se enlazó desde recursividad. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase9]], [[conceptos/induccion-matematica]], [[conceptos/recursividad]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 10 (grafos)
+Ingesta de `Clase 10.pdf` (10 páginas escaneadas; el encabezado impreso dice "Clase 12"). Fuente nueva y concepto nuevo, teoria-de-grafos (la visión matemática; la de estructura de datos sigue en grafos, que ahora la enlaza). **Errata señalada**: en la columna de grado total del dígrafo hay 3 valores mal (v₂ = 3, v₃ = 4, v₄ = 2). Se agregó la justificación del ejercicio 7d, que el apunte dejó sin resolver: ese grafo simple es imposible. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase10]], [[conceptos/teoria-de-grafos]], [[conceptos/grafos]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 11 (recurrencias)
+Ingesta de `Clase 11.pdf` (7 páginas escaneadas). Fuente nueva y concepto nuevo, ecuaciones-en-recurrencia; se enlazó desde induccion-matematica. **Errata señalada**: en el ejercicio 4 los signos están sobrescritos y el resultado final quedó mal; lo correcto es aₙ = (1 + 2n)·3ⁿ. Se agregó el término a₉₀₀ que pedía el ejercicio 1 y el apunte no calculó. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase11]], [[conceptos/ecuaciones-en-recurrencia]], [[conceptos/induccion-matematica]], index.md
+
+## [2026-12-15] ingesta | Matemática Discreta — Clase 12 (estructuras algebraicas)
+Ingesta de `Clase 12.pdf` (6 páginas escaneadas; resoluciones correctas). Es la última clase de Matemática Discreta: las 11 PDF del lote OneDrive_1 quedaron procesadas. Fuente nueva y concepto nuevo, estructuras-algebraicas; se enlazó desde algebra-de-boole. Se agregó una aclaración de método sobre la prueba de (x∘y)' = y'∘x'. PDF movido a `raw/assets/Matemática Discreta/`.
+Páginas tocadas: [[fuentes/matematica-discreta-clase12]], [[conceptos/estructuras-algebraicas]], [[conceptos/algebra-de-boole]], index.md
+
+## [2026-12-15] ingesta | Fundamentos de Química — Clase 0 (presentación)
+Ingesta de `Clase 0 Miércoles - Introducción.pdf` (6 diapositivas): unidades, cronograma y aprobación. **Inconsistencias señaladas**: dentro del apunte, cinética figura como U7 y también como "U8"; con el wiki, el parcial cae el 11/11 según el cronograma y el 2026-11-25 según la guía-artefacto. PDF movido a `raw/assets/Química/`.
+Páginas tocadas: [[fuentes/fundamentos-quimica-clase0-uade]], index.md
+
+## [2026-12-15] ingesta | Fundamentos de Química — Clase 1 (sistemas materiales)
+Ingesta de `Clase 1 - Sistemas materiales.pdf`. Fuente nueva y concepto nuevo, sistemas-materiales; enlaza con sistema (TGS). PDF movido a `raw/assets/Química/`.
+Páginas tocadas: [[fuentes/fundamentos-quimica-clase1-uade]], [[conceptos/sistemas-materiales]], index.md
+
+## [2026-12-15] ingesta | Fundamentos de Química — Clase 2 (estructura de la materia y tabla periódica)
+Ingesta de `Clase 2 - Estructura de la materia y clasificación periódica.pdf`. Fuente nueva y conceptos nuevos: estructura-atomica, tabla-periodica, mol-y-masa-molar. **Observaciones**: diapositivas contradictorias sobre metales y metaloides; una sustancia metálica llamada "compuesto"; el orden en que se dibujan tritio y deuterio. PDF movido a `raw/assets/Química/`.
+Páginas tocadas: [[fuentes/fundamentos-quimica-clase2-uade]], [[conceptos/estructura-atomica]], [[conceptos/tabla-periodica]], [[conceptos/mol-y-masa-molar]], index.md
+
+## [2026-12-15] ingesta | Fundamentos de Química — Clase 3 (nomenclatura y estequiometría)
+Ingesta de `Clase 3 - Fórmulas Nomenclatura y Estequiometría.pdf` (20 diapositivas). Fuente nueva y conceptos nuevos: nomenclatura-quimica, estequiometria. Se resolvieron los dos ejercicios que el apunte deja planteados: el balanceo de KMnO₄ + HCl (2, 16 → 2, 2, 5, 8) y la aluminotermia (≈ 5,46 t de Fe). **Errata**: "Sílice" por silicio. PDF movido a `raw/assets/Química/`.
+Páginas tocadas: [[fuentes/fundamentos-quimica-clase3-uade]], [[conceptos/nomenclatura-quimica]], [[conceptos/estequiometria]], index.md
+
+## [2026-12-15] ingesta | Fundamentos de Química — Clase 4 (gases ideales)
+Ingesta de `Clase 4 - Gases Ideales.pdf` (16 diapositivas). Fuente nueva y concepto nuevo, gases-ideales. Se resolvieron los ejercicios 3, 14 y 19 (≈ 344 K; ≈ 3,52 atm; ≈ 1,00 g); los resultados coinciden con la guía-artefacto. PDF movido a `raw/assets/Química/`.
+Páginas tocadas: [[fuentes/fundamentos-quimica-clase4-uade]], [[conceptos/gases-ideales]], index.md
+
+## [2026-12-15] ingesta | Fundamentos de Química — Clase 5 (soluciones)
+Ingesta de `Clase 5 - Soluciones.pdf` (15 diapositivas). Fuente nueva y concepto nuevo, soluciones-quimicas (incluye propiedades coligativas). Se resolvieron los ejercicios 1, 3, 9 y 22. **Erratas**: R = 0,0827 en lugar de 0,082; la solubilidad se define "por solución" pero se expresa por solvente. PDF movido a `raw/assets/Química/`.
+Páginas tocadas: [[fuentes/fundamentos-quimica-clase5-uade]], [[conceptos/soluciones-quimicas]], index.md
+
+## [2026-12-15] ingesta | Fundamentos de Química — Clase 6 (cinética y equilibrio)
+Ingesta de `Clase 6 - Cinética y Equilibrio Químico.pdf` (27 diapositivas). Fuente nueva y concepto nuevo, cinetica-y-equilibrio-quimico; se resolvieron los ejemplos de Le Chatelier. **Observaciones**: la unidad no se evalúa en el parcial; K_c "adimensional" solo vale con actividades. Las 7 PDF del lote OneDrive_2 quedaron procesadas y se eliminó la carpeta vacía.
+Páginas tocadas: [[fuentes/fundamentos-quimica-clase6-uade]], [[conceptos/cinetica-y-equilibrio-quimico]], index.md
+
+## [2026-12-15] ingesta | Mapas de curso de Matemática Discreta y Fundamentos de Química
+Cierre del lote de 18 apuntes, tratado como un solo alcance de análisis. Se crearon dos mapas de curso, uno por materia, con la tabla clase → concepto, la arquitectura y la lista de erratas. Se actualizó la nota de la guía-artefacto de Química: ya no es la única fuente de la materia.
+Páginas tocadas: [[analisis/estructura-curso-fundamentos-quimica-uade]], [[analisis/estructura-curso-matematica-discreta-uade]], [[fuentes/artefacto-guia-fundamentos-quimica]], index.md

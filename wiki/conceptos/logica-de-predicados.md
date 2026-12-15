@@ -2,9 +2,9 @@
 titulo: "Lógica de Predicados"
 tipo: concepto
 creado: 2026-06-29
-actualizado: 2026-06-29
+actualizado: 2026-12-15
 tags: [logica, predicados, cuantificadores]
-fuentes: ["[[fuentes/logica-predicados-mm]]"]
+fuentes: ["[[fuentes/logica-predicados-mm]]", "[[fuentes/matematica-discreta-clase2]]"]
 aliases: ["Lógica de Predicados"]
 ---
 
@@ -59,8 +59,17 @@ Más de un predicado y no categóricas: `(x)[(Fx • Gx) → Hx]` = "Todo ingeni
 | ~(x) ~Fx | (Ex) Fx |
 | ~(Ex) ~Fx | (x) Fx |
 
+## En Matemática Discreta
+
+[[fuentes/matematica-discreta-clase2]] usa otra terminología:
+- **Predicado o esquema proposicional** p(x): expresión con variables que se vuelve proposición al sustituirlas por valores de un **conjunto de referencia** U. "3x − 1" no es esquema (no afirma nada); "3x − 1 = 9" sí lo es; "∀x: 3x − 1 = 9" ya es una proposición.
+- **Raíz**: valor que hace verdadera la proposición (x + 10 = 7 tiene raíz −3).
+- **∀x ∈ U: p(x)** es V si todos los elementos de U cumplen p(x) y F si al menos uno no la cumple; **∃x ∈ U: p(x)** es V si al menos uno la cumple y F si ninguno.
+- **Negación**: ¬∀x p(x) ⇔ ∃x ¬p(x) y ¬∃x p(x) ⇔ ∀x ¬p(x). Combinada con De Morgan: ¬[(∀x p(x)) ∧ (∃y q(y))] ⇔ (∃x ¬p(x)) ∨ (∀y ¬q(y)).
+
 ## Referencias
 
 - [[fuentes/logica-predicados-mm]]
 - [[conceptos/logica-proposicional]]
 - [[conceptos/proposicion]]
+- [[fuentes/matematica-discreta-clase2]]

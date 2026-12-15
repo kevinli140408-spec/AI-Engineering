@@ -93,6 +93,24 @@
 - [[fuentes/artefacto-guia-fundamentos-quimica]] — Artefacto de Claude: guía práctica del parcial de Fundamentos de Química, unidades 1-6 (2026-12-15)
 - [[fuentes/artefacto-guia-tpo-programacion1]] — Artefacto de Claude: guía del TPO de Programación I, sistema de gestión de contactos (2026-12-15)
 - [[fuentes/artefacto-guia-arquitectura-computadoras-completa]] — Artefacto de Claude: guía completa de Arquitectura de Computadoras (clases 1-9) con 50 preguntas de examen (2026-12-15)
+- [[fuentes/matematica-discreta-clase1]] — Matemática Discreta, Clase 1: proposiciones, conectivos, tablas de verdad, condicionales asociados, equivalencias, circuitos lógicos (2026-12-15)
+- [[fuentes/matematica-discreta-clase2]] — Matemática Discreta, Clase 2: implicación vs. equivalencia lógica, validez (condicional asociado, contraejemplo, demostrativo), predicados y cuantificadores (2026-12-15)
+- [[fuentes/matematica-discreta-clase3]] — Matemática Discreta, Clase 3: conjuntos, pertenencia/inclusión, conjunto de partes, operaciones y leyes de conjuntos (2026-12-15)
+- [[fuentes/matematica-discreta-clase4]] — Matemática Discreta, Clase 4: álgebra de Boole axiomática, teoremas, dualidad, circuitos combinatorios y de tabla a expresión (2026-12-15)
+- [[fuentes/matematica-discreta-clase5]] — Matemática Discreta, Clase 5: factorial, número combinatorio, triángulo de Pascal, binomio de Newton (2026-12-15)
+- [[fuentes/matematica-discreta-clase6]] — Matemática Discreta, Clase 6: principios de multiplicación y suma, permutaciones (con repetición), variaciones, combinaciones (2026-12-15)
+- [[fuentes/matematica-discreta-clase7-8]] — Matemática Discreta, Clases 7-8: producto cartesiano, relaciones, propiedades, equivalencia (cociente, partición) y orden (Hasse) (2026-12-15)
+- [[fuentes/matematica-discreta-clase9]] — Matemática Discreta, Clase 9: siete demostraciones por inducción (sumatorias, divisibilidad, desigualdad) (2026-12-15)
+- [[fuentes/matematica-discreta-clase10]] — Matemática Discreta, Clase 10: grafos y dígrafos, grados, caminos, conexidad, matrices, isomorfismo (2026-12-15)
+- [[fuentes/matematica-discreta-clase11]] — Matemática Discreta, Clase 11: sucesiones, recurrencias de 1.º y 2.º orden, ecuación característica (2026-12-15)
+- [[fuentes/matematica-discreta-clase12]] — Matemática Discreta, Clase 12: semigrupo/monoide/grupo, subgrupos, morfismos de grupos (2026-12-15)
+- [[fuentes/fundamentos-quimica-clase0-uade]] — Fundamentos de Química, Clase 0: presentación, unidades, cronograma y régimen de aprobación (2026-12-15)
+- [[fuentes/fundamentos-quimica-clase1-uade]] — Fundamentos de Química, Clase 1: materia, sistemas abierto/cerrado/aislado, propiedades, estados de agregación, clasificación y separación (2026-12-15)
+- [[fuentes/fundamentos-quimica-clase2-uade]] — Fundamentos de Química, Clase 2: modelos atómicos, Z/A, isótopos e iones, tabla periódica, mol y masa molar, uniones químicas (2026-12-15)
+- [[fuentes/fundamentos-quimica-clase3-uade]] — Fundamentos de Química, Clase 3: nomenclatura tradicional, ecuación química y estequiometría en 5 pasos (2026-12-15)
+- [[fuentes/fundamentos-quimica-clase4-uade]] — Fundamentos de Química, Clase 4: gas ideal, leyes de Boyle/Charles/Gay-Lussac, PV = nRT, Dalton (2026-12-15)
+- [[fuentes/fundamentos-quimica-clase5-uade]] — Fundamentos de Química, Clase 5: soluciones, concentración, dilución, propiedades coligativas (2026-12-15)
+- [[fuentes/fundamentos-quimica-clase6-uade]] — Fundamentos de Química, Clase 6: cinética (ley de velocidad, Arrhenius, catalizadores) y equilibrio (K_c, Le Chatelier) (2026-12-15)
 
 ## Entidades
 - [[entidades/obsidian]] — Editor de notas markdown con enlaces bidireccionales
@@ -316,6 +334,28 @@
 - [[conceptos/cintas-lto-y-medios-de-archivo]] — Medios ópticos y portátiles, cinta LTO, WORM, librerías robóticas
 - [[conceptos/raid]] — Niveles 0, 1, 5, 6, 10, 50/60, capacidad útil, controladora y criticidad
 - [[conceptos/nas-san-y-redes-de-almacenamiento]] — NAS (TCP/IP) vs. SAN (Fibre Channel/HBA), switch y diagrama de red
+- [[conceptos/condicionales-asociados]] — Recíproco, contrario y contrarrecíproco; directo ⇔ contrarrecíproco, recíproco ⇔ contrario
+- [[conceptos/circuitos-logicos]] — Circuitos de interruptores: serie = ∧, paralelo = ∨; de fórmula a circuito y simplificación
+- [[conceptos/conjuntos]] — Teoría de conjuntos: comprensión/extensión, pertenencia vs. inclusión, conjunto de partes (2ⁿ)
+- [[conceptos/operaciones-entre-conjuntos]] — Complemento, ∩, ∪, diferencia, diferencia simétrica; 12 leyes de conjuntos y cómo demostrar
+- [[conceptos/algebra-de-boole]] — Álgebra de Boole como estructura: axiomas, ejemplos (proposiciones, P(U), binaria), teoremas, principio de dualidad
+- [[conceptos/binomio-de-newton]] — Factorial, número combinatorio C(n,k) y propiedades, triángulo de Pascal, (a+b)ⁿ y término general
+- [[conceptos/tecnicas-de-conteo]] — Principios de multiplicación y suma; permutaciones, variaciones, combinaciones; tabla para elegir la fórmula
+- [[conceptos/relaciones-binarias]] — Producto cartesiano, relación, dominio/imagen, inversa, representaciones, propiedades reflexiva/simétrica/antisimétrica/transitiva
+- [[conceptos/relaciones-de-equivalencia-y-orden]] — Equivalencia (clases, cociente, partición) y orden (Hasse, maximal/minimal, total/parcial)
+- [[conceptos/induccion-matematica]] — Caso base, hipótesis y tesis inductiva; estrategias para sumatorias, divisibilidad y desigualdades
+- [[conceptos/teoria-de-grafos]] — Grafo/dígrafo, grados y lema del apretón de manos, caminos, conexidad, matrices de adyacencia/incidencia, isomorfismo
+- [[conceptos/ecuaciones-en-recurrencia]] — Sucesiones por fórmula y por recurrencia; conjeturar + inducción; lineales homogéneas de 2.º orden con ecuación característica
+- [[conceptos/estructuras-algebraicas]] — Ley de composición interna; semigrupo, monoide, grupo (abeliano); subgrupos (criterio de 3 condiciones); morfismos
+- [[conceptos/sistemas-materiales]] — Materia, sistemas según intercambio, propiedades, estados de agregación, clasificación y métodos de separación
+- [[conceptos/estructura-atomica]] — Modelos atómicos (Dalton → moderno), partículas, Z y A, isótopos e iones
+- [[conceptos/tabla-periodica]] — Cómo leer una casilla, metales/no metales/metaloides, propiedades periódicas
+- [[conceptos/mol-y-masa-molar]] — Masa atómica, mol (6,022·10²³), masa molar y conversiones masa ↔ moles ↔ partículas
+- [[conceptos/nomenclatura-quimica]] — Nomenclatura tradicional: óxidos, hidróxidos, ácidos y sales (oso/ico, ito/ato)
+- [[conceptos/estequiometria]] — Balanceo, reactivo limitante, pureza y rendimiento; procedimiento de 5 pasos
+- [[conceptos/gases-ideales]] — Modelo de gas ideal, leyes de los gases, PV = nRT, Ley de Dalton, vapor
+- [[conceptos/soluciones-quimicas]] — Concentración (%, M, m, x), dilución, mezcla y propiedades coligativas
+- [[conceptos/cinetica-y-equilibrio-quimico]] — Ley de velocidad, órdenes, Arrhenius, catalizadores, K_c y Le Chatelier
 
 ## Análisis
 - [[analisis/estructura-curso-algebra-geometria-uade]] — Síntesis y mapa del curso de Álgebra y Geometría (UADE)
@@ -330,3 +370,5 @@
 - [[analisis/estructura-curso-programacion1-thompson]] — Síntesis del curso Programación I (Lic. Ricardo Thompson): 12 clases, Python, de variables a recursividad
 - [[analisis/guia-estudio-parcial-arquitectura-computadoras]] — Guía de estudio autocontenida para el primer parcial de Arquitectura de Computadoras (clases 1-6): teoría completa + 19 ejercicios resueltos y consejos del examen (actualizada 2026-10-24)
 - [[analisis/guia-estudio-parcial-programacion1-thompson]] — Guía de estudio autocontenida para el parcial de Programación I (clases 1-6, hasta Cadenas 2ª parte): teoría completa + 14 ejercicios resueltos
+- [[analisis/estructura-curso-fundamentos-quimica-uade]] — Síntesis y mapa del curso de Fundamentos de Química (UADE): todo converge en el mol (clases 0-6)
+- [[analisis/estructura-curso-matematica-discreta-uade]] — Síntesis y mapa del curso de Matemática Discreta (UADE): lógica/Boole → conteo → estructuras discretas (clases 1-12)
