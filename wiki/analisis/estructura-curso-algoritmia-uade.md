@@ -2,7 +2,7 @@
 titulo: "Estructura del Curso Fundamentos de Informática / Algoritmia (UADE)"
 tipo: analisis
 creado: 2026-06-30
-actualizado: 2026-07-01
+actualizado: 2026-12-15
 tags: [algoritmia, uade, sintesis, python]
 fuentes: ["[[fuentes/pensamiento-computacional-mm]]", "[[fuentes/algoritmos-secuenciales-mm]]", "[[fuentes/control-flujo-ciclos-mm]]", "[[fuentes/funciones-existentes-mm]]", "[[fuentes/resumen-clase5-mm]]", "[[fuentes/cadenas-caracteres-mm]]", "[[fuentes/taller-listas-mm]]", "[[fuentes/funciones-listas-mm]]", "[[fuentes/listas-python-mm]]", "[[fuentes/orden-busqueda-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]"]
 aliases: ["Estructura del Curso Fundamentos de Informática / Algoritmia (UADE)"]
@@ -43,11 +43,11 @@ Material transversal
 
 El curso avanza de lo abstracto a lo concreto:
 
-1. **Pensamiento computacional y algoritmos** (sin código): cómo analizar un problema antes de programarlo.
+1. **[[conceptos/pensamiento-computacional|Pensamiento computacional]] y algoritmos** (sin código): cómo analizar un problema antes de programarlo.
 2. **Sintaxis básica de Python**: variables, tipos de datos, entrada/salida.
 3. **Estructuras de control**: secuencial → condicional → iterativa, en orden de complejidad creciente.
 4. **Modularización**: funciones propias y funciones de bibliotecas (`random`, `math`, `time`).
-5. **Estructuras de datos**: cadenas de caracteres y listas, con sus operaciones y métodos.
+5. **Estructuras de datos**: [[conceptos/cadenas-de-caracteres|cadenas de caracteres]] y listas, con sus operaciones y métodos.
 6. **Algoritmos clásicos**: búsqueda (secuencial, binaria) y ordenamiento (selección, burbujeo, inserción) — la culminación práctica que combina todo lo anterior (ciclos, listas, funciones, condicionales).
 
 ## Reglas pedagógicas notables

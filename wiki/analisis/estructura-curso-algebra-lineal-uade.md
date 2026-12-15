@@ -2,7 +2,7 @@
 titulo: "Estructura del Curso: Álgebra Lineal — Matrices y Sistemas (UADE)"
 tipo: analisis
 creado: 2026-08-03
-actualizado: 2026-08-03
+actualizado: 2026-12-15
 tags: [sintesis, algebra-lineal, uade]
 fuentes: ["[[fuentes/matrices-definiciones-operaciones-uade]]", "[[fuentes/determinante-matriz-inversa-uade]]", "[[fuentes/sistemas-ecuaciones-lineales-uade]]", "[[fuentes/espacios-vectoriales-uade]]", "[[fuentes/transformaciones-lineales-uade]]", "[[fuentes/autovalores-autovectores-diagonalizacion-uade]]", "[[fuentes/matriz-cambio-base-uade]]"]
 aliases: ["Estructura del Curso: Álgebra Lineal — Matrices y Sistemas (UADE)"]
@@ -40,7 +40,7 @@ Clases 5-7 (transformaciones lineales en adelante) están a cargo de [[entidades
 
 ## Relación con el otro curso de Álgebra de UADE
 
-Este bloque es distinto de [[analisis/estructura-curso-algebra-geometria-uade]] (que cubre números reales/complejos, polinomios, vectores geométricos, rectas, planos y cónicas/superficies): comparten la etiqueta "Álgebra" y la universidad, pero las diapositivas no dan evidencia directa de que sean el mismo curso, un módulo posterior del mismo cuatrimestre, o cursos independientes. Se señala como relación a confirmar con el humano, no asumida.
+Este bloque es distinto de [[analisis/estructura-curso-algebra-geometria-uade]] (que cubre [[conceptos/numeros-reales|números reales]]/complejos, polinomios, vectores geométricos, rectas, planos y cónicas/superficies): comparten la etiqueta "Álgebra" y la universidad, pero las diapositivas no dan evidencia directa de que sean el mismo curso, un módulo posterior del mismo cuatrimestre, o cursos independientes. Se señala como relación a confirmar con el humano, no asumida.
 
 ## Referencias
 - Ver fuentes individuales en el frontmatter.

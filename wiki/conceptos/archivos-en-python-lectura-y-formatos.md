@@ -28,7 +28,7 @@ Un objeto archivo es iterable: `for linea in arch:` recorre línea por línea ig
 Más allá de la recomendación general de evitar `read()`/`readlines()` con archivos grandes, esta cátedra la trata como una **prohibición absoluta**, equiparándola a un ciclo infinito por mala práctica — un archivo puede tener millones de registros. Esto también descarta patrones aparentemente inofensivos como acumular todas las líneas en una lista dentro de un `for`, o concatenarlas todas en una única cadena con un `while`.
 
 #### Codificación UTF-8 explícita
-Si aparece `UnicodeDecodeError` al leer, o los caracteres regionales (`ñ`, tildes) se leen dañados, el archivo fue grabado en UTF-8 y debe abrirse indicándolo: `open("datos.txt", "rt", encoding="UTF8")`.
+Si aparece `UnicodeDecodeError` al leer, o los caracteres regionales (`ñ`, tildes) se leen dañados, el archivo fue grabado en [[conceptos/representacion-de-la-informacion|UTF-8]] y debe abrirse indicándolo: `open("datos.txt", "rt", encoding="UTF8")`.
 
 #### Buenas prácticas adicionales
 El nombre del archivo es una decisión del programador, no debe pedirse por teclado al usuario; el archivo se abre una sola vez, se procesa por completo y se cierra (nunca abrir/cerrar por cada registro); toda lectura o escritura debe operar sobre el **registro completo** (una línea), nunca campo por campo, por razones de eficiencia.

@@ -48,7 +48,7 @@ En C++ y Java, el acceso a archivos se modela mediante **flujos** (*streams*): u
 
 ## Subpáginas
 - [[conceptos/archivos-en-python]] — Protocolo abrir → leer/escribir → cerrar, pickle, modos de apertura, try/except/finally y por qué cerrar
-- [[conceptos/archivos-en-python-lectura-y-formatos]] — Delimitadores, CSV sin módulos, seek(0), for vs. métodos de lectura, no cargar todo en memoria, UTF-8
+- [[conceptos/archivos-en-python-lectura-y-formatos]] — Delimitadores, CSV sin módulos, seek(0), for vs. métodos de lectura, no cargar todo en memoria, [[conceptos/representacion-de-la-informacion|UTF-8]]
 
 ## Referencias
 - [[fuentes/joyanes-aguilar-fundamentos-de-programacion]]

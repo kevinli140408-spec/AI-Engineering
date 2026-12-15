@@ -5,7 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-12-15
 tags: [sistemas-de-numeracion, representacion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-uade]]"]
-aliases: ["Representación de la Información"]
+aliases: ["Representación de la Información", "ASCII", "Unicode", "UTF-8"]
 ---
 
 # Representación de la Información

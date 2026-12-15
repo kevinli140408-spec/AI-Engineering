@@ -2,7 +2,7 @@
 titulo: "Programación I — Clase 5: Cadenas de Caracteres (Primera Parte)"
 tipo: fuente
 creado: 2026-09-09
-actualizado: 2026-09-09
+actualizado: 2026-12-15
 tags: [python, cadenas]
 aliases: ["Programación I — Clase 5: Cadenas de Caracteres (Primera Parte)"]
 ---
@@ -12,7 +12,7 @@ aliases: ["Programación I — Clase 5: Cadenas de Caracteres (Primera Parte)"]
 Fuente: diapositivas de la materia "Algoritmos y Estructuras de Datos I / Programación I", [[entidades/ricardo-thompson|Lic. Ricardo Thompson]].
 
 ## Resumen
-Primera parte de [[conceptos/cadenas-de-caracteres|cadenas de caracteres]]: codificación UTF-8, constantes de cadena (comillas, continuación de línea, triple comilla), formato `%s`, secuencias de escape y cadenas crudas, similitudes y diferencias con listas (slicing, concatenación, replicación, funciones/métodos compartidos, inmutabilidad), comparación, conversión (`str`/`int`/`float`), `chr`/`ord`, `split`/`join`/`replace`, y semántica de copia de cadenas.
+Primera parte de [[conceptos/cadenas-de-caracteres|cadenas de caracteres]]: codificación [[conceptos/representacion-de-la-informacion|UTF-8]], constantes de cadena (comillas, continuación de línea, triple comilla), formato `%s`, secuencias de escape y cadenas crudas, similitudes y diferencias con listas (slicing, concatenación, replicación, funciones/métodos compartidos, inmutabilidad), comparación, conversión (`str`/`int`/`float`), `chr`/`ord`, `split`/`join`/`replace`, y semántica de copia de cadenas.
 
 ## Contenido principal
 - Python 3 usa UTF-8 (soporta `ñ`, tildes). Comillas simples/dobles intercambiables; continuación con `\` al fin de línea; triple comilla para cadenas multilínea con formato preservado.

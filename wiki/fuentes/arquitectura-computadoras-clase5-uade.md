@@ -29,7 +29,7 @@ Evolución del ciclo secuencial fetch-decode-execute-write back ([[conceptos/arq
 - **x86 vs ARM**: ambos usan Ca2 e IEEE 754; x86 es little endian, ARM soporta little y big endian configurable.
 
 ### Álgebra de Boole y compuertas lógicas
-- De la [[conceptos/logica-proposicional|lógica proposicional]] al álgebra de Boole (Boole 1854, [[entidades/claude-shannon|Shannon]] 1938) — ver [[conceptos/compuertas-logicas]].
+- De la [[conceptos/logica-proposicional|lógica proposicional]] al [[conceptos/algebra-de-boole|álgebra de Boole]] (Boole 1854, [[entidades/claude-shannon|Shannon]] 1938) — ver [[conceptos/compuertas-logicas]].
 - Compuertas OR, AND, NOT, NOR, NAND, XOR, XNOR con tablas de verdad y ejercicios byte a byte.
 - **Circuitos combinacionales vs. secuenciales** (sin/con memoria; flip-flops).
 - Circuitos integrados 7408 (4 AND) y 7400 (4 NAND).

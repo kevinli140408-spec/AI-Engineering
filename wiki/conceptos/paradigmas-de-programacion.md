@@ -2,7 +2,7 @@
 titulo: "Paradigmas de Programación"
 tipo: concepto
 creado: 2026-06-30
-actualizado: 2026-06-30
+actualizado: 2026-12-15
 tags: [paradigmas, programacion, poo, historia-computacion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["Paradigmas de Programación"]
@@ -27,7 +27,7 @@ Basado en funciones matemáticas puras, sin estado mutable. Lenguajes: Lisp, Has
 ## Línea histórica de lenguajes
 | Década | Lenguajes |
 |---|---|
-| 1950s | FORTRAN (1954), ALGOL 58, LISP (1958), COBOL (1959) |
+| 1950s | FORTRAN (diseño 1954, primer compilador 1957), ALGOL 58, LISP (1958), COBOL (1959) |
 | 1960s | BASIC (1964), Simula 67, LOGO |
 | 1970s | Pascal (1970), C (1971), Smalltalk (1969-72), Modula-2 |
 | 1980s | Ada (1979), C++ (1983), Eiffel, Perl |

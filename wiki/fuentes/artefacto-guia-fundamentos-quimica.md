@@ -15,7 +15,7 @@ Guía práctica para el parcial del 2026-11-25 de Fundamentos de Química ([[ent
 
 ## Contenido
 
-- **Cómo resolver cada tipo de problema**, por unidad: sistemas materiales (1); átomos, moles y masa molar (2-3); nomenclatura y estequiometría (4); gases (5); soluciones (6).
+- **Cómo resolver cada tipo de problema**, por unidad: [[conceptos/sistemas-materiales|sistemas materiales]] (1); átomos, moles y [[conceptos/mol-y-masa-molar|masa molar]] (2-3); nomenclatura y estequiometría (4); gases (5); soluciones (6).
 - **Hoja de fórmulas**: mol y masa, estequiometría, gases ideales, soluciones, propiedades coligativas.
 - **9 ejercicios resueltos**: balanceo algebraico, aluminotermia con pureza y rendimiento, neumático a volumen constante, presiones parciales, descomposición del nitrato de plomo (II), expresiones de concentración, comparación de propiedades coligativas, corrección de concentración por mezcla, descenso crioscópico.
 - **Práctica por unidad** y **simulacro de parcial** con soluciones, errores que restan puntos y checklist previo al examen.

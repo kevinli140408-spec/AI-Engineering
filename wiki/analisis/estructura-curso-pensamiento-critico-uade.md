@@ -2,7 +2,7 @@
 titulo: "Estructura del Curso Pensamiento Crítico y Comunicación (UADE)"
 tipo: analisis
 creado: 2026-06-29
-actualizado: 2026-06-29
+actualizado: 2026-12-15
 tags: [logica, uade, sintesis]
 fuentes: ["[[fuentes/logica-mm]]", "[[fuentes/simbolizacion-proposiciones-mm]]", "[[fuentes/tablas-de-verdad-mm]]", "[[fuentes/relaciones-logicas-mm]]", "[[fuentes/razonamientos-mm]]", "[[fuentes/validez-razonamientos-mm]]", "[[fuentes/metodo-demostrativo-mm]]", "[[fuentes/logica-predicados-mm]]", "[[fuentes/argumentacion-inductiva-mm]]", "[[fuentes/falacias-materiales-mm]]", "[[fuentes/textos-argumentativos-mm]]"]
 aliases: ["Estructura del Curso Pensamiento Crítico y Comunicación (UADE)"]
@@ -39,8 +39,8 @@ El curso sigue una estructura de **pirámide invertida**:
 
 1. **Fundamentos** (1-3): qué es la lógica, cómo simbolizar proposiciones, cómo calcular tablas de verdad.
 2. **Relaciones entre fórmulas** (4): implicación, equivalencia, contrariedad — herramientas para comparar fórmulas.
-3. **Razonamientos** (5-7): definición, tipos, evaluación de validez (tablas y método demostrativo).
-4. **Ampliación** (8): lógica de predicados para casos que la proposicional no puede resolver.
+3. **Razonamientos** (5-7): definición, tipos, evaluación de validez (tablas y [[conceptos/metodo-demostrativo|método demostrativo]]).
+4. **Ampliación** (8): [[conceptos/logica-de-predicados|lógica de predicados]] para casos que la proposicional no puede resolver.
 5. **Mundo real** (9-11): razonamientos inductivos, falacias y textos argumentativos — aplicación práctica.
 
 ## Bibliografía principal

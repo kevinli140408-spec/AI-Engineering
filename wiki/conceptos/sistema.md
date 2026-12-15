@@ -35,7 +35,9 @@ Según [[entidades/van-gigch|Van Gigch]] (1978): **"la unión de partes o compon
 - Simple (pocos elementos) vs. complejo (células de un organismo)
 
 **Según su relación con el medio ambiente ([[conceptos/enfoque-sistemico|premisas de la TGS]]):**
-- Abierto (proceso de producción de pan) vs. cerrado (olla de presión, una batería)
+- **Abierto**: intercambia materia, energía o información con su ambiente; por ejemplo, el proceso de producción de pan.
+- **Cerrado**: tiene poco o ningún intercambio con el ambiente; por ejemplo, una olla de presión o una batería.
+- Química usa la misma distinción y agrega el sistema **aislado**, que no intercambia ni materia ni energía ([[conceptos/sistemas-materiales]]). Con ese criterio, la olla de presión es un sistema cerrado: retiene la materia pero intercambia calor.
 
 **Según su naturaleza:**
 - Natural (sistema solar) vs. artificial (sistemas físicos, de procedimiento, conceptuales y sociales)

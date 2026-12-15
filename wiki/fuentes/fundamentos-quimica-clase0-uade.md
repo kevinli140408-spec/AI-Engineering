@@ -14,7 +14,7 @@ aliases: ["Fundamentos de Química — Clase 0: Presentación de la materia"]
 ## Contenido
 
 - **Objetivo**: escribir fórmulas químicas, balancear reacciones, plantear la estequiometría y calcular las masas puestas en juego, e identificar reactivos y productos en una cinética química.
-- **Unidades**: 1 Sistemas materiales · 2 Estructura de la materia · 3 Clasificación periódica · 4 Fórmulas, nomenclatura y estequiometría · 5 Gases · 6 Soluciones · 7 Cinética y equilibrio químico.
+- **Unidades**: 1 [[conceptos/sistemas-materiales|Sistemas materiales]] · 2 Estructura de la materia · 3 Clasificación periódica · 4 Fórmulas, nomenclatura y estequiometría · 5 Gases · 6 Soluciones · 7 [[conceptos/cinetica-y-equilibrio-quimico|Cinética y equilibrio químico]].
 - **Cronograma** de 8 clases, los miércoles: clase 1 (7/10) U1-U2 · clase 2 (14/10) U3-U4 · clase 3 (21/10) U4 · clase 4 (28/10) U5-U6 · clase 5 (4/11) U6 y equilibrio · **clase 6 (11/11) parcial** · clase 7 (18/11) cinética · clase 8 (25/11) final adelantado o recuperatorio · 9/12 final regular.
 - **Aprobación**:
   - 75 % de asistencia, con un máximo de 2 faltas contando el parcial;

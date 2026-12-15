@@ -18,14 +18,14 @@ Diapositivas de la Clase 6 del curso de Arquitectura de Computadoras de [[entida
 - [[conceptos/cisc-y-risc|CISC vs RISC]] con analogías: CISC = "chef maestro" (una instrucción compleja hace todo), RISC = "línea de ensamblaje" (instrucciones simples combinadas); x86 = músculo bruto, ARM = eficiencia absoluta.
 
 ### Álgebra de Boole y compuertas (repite Clase 5, con láminas nuevas)
-- Conexión álgebra proposicional ↔ álgebra de Boole ([[entidades/george-boole|Boole]] 1854, [[entidades/claude-shannon|Shannon]] 1938); equivalencias: suma lógica ↔ disyunción inclusiva, producto lógico ↔ conjunción, complemento ↔ negación.
+- Conexión álgebra proposicional ↔ [[conceptos/algebra-de-boole|álgebra de Boole]] ([[entidades/george-boole|Boole]] 1854, [[entidades/claude-shannon|Shannon]] 1938); equivalencias: suma lógica ↔ disyunción inclusiva, producto lógico ↔ conjunción, complemento ↔ negación.
 - Compuertas OR/AND/NOT/NOR/NAND/XOR/XNOR, ejercicios byte a byte, circuitos combinacionales vs. secuenciales, integrados 7408/7400 — ver [[conceptos/compuertas-logicas]].
 - Lámina "el poder de la abstracción": transistores físicos → compuertas lógicas → sumadores y multiplexores → ALU → procesador moderno.
 
 ### ALU de 1 bit (núcleo de la clase)
 Ver [[conceptos/alu-de-1-bit]]:
 - **Semi-sumador (half adder)**: XOR para la suma, AND para el acarreo.
-- **Sumador completo (full adder de 1 bit)**: dos semi-sumadores + OR; entradas A, B, C_in; salidas S y C_out (tabla de verdad completa en la lámina).
+- **Sumador completo (full adder de 1 bit)**: dos semi-sumadores + OR; entradas A, B, C_in; salidas S y C_out ([[conceptos/tabla-de-verdad|tabla de verdad]] completa en la lámina).
 - **Sumador de 8 bits**: encadenado ripple/parallel carry y alternativa **carry look-ahead**.
 - **ALU de 1 bit**: full adder + compuertas AND (A·B), OR (A+B) y NOT (Ā) alimentando un **multiplexor** (4 entradas → 1 salida) que actúa como *selector de operación*.
 

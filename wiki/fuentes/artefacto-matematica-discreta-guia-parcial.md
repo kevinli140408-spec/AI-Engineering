@@ -18,7 +18,7 @@ Guía del primer parcial de Matemática Discreta (clases 1 a 5). Junta la teorí
 
 | Unidad | Temas | Páginas del wiki |
 |---|---|---|
-| 1. Lógica proposicional | Proposiciones, conectivos, simbolización, condicionales asociados, equivalencia, leyes lógicas, circuitos | [[conceptos/proposicion]], [[conceptos/logica-proposicional]], [[conceptos/tabla-de-verdad]] |
+| 1. Lógica proposicional | Proposiciones, conectivos, simbolización, [[conceptos/condicionales-asociados\|condicionales asociados]], equivalencia, leyes lógicas, circuitos | [[conceptos/proposicion]], [[conceptos/logica-proposicional]], [[conceptos/tabla-de-verdad]] |
 | Clase 2. Razonamientos | Implicación, validez por condicional asociado, contraejemplo y método demostrativo; cuantificadores | [[conceptos/razonamiento]], [[conceptos/relaciones-logicas]], [[conceptos/metodo-demostrativo]], [[conceptos/logica-de-predicados]] |
 | 2. Conjuntos | Pertenencia (∈) vs. inclusión (⊆), conjunto de partes (2ⁿ), operaciones, leyes, demostraciones | — |
 | 3. Álgebras de Boole | Definición, teoremas, dualidad, circuitos combinatorios, expresión desde una tabla (suma de productos) | [[entidades/george-boole]], [[conceptos/compuertas-logicas]] |

@@ -2,7 +2,7 @@
 titulo: "Metodología de la Programación"
 tipo: concepto
 creado: 2026-06-30
-actualizado: 2026-07-01
+actualizado: 2026-12-15
 tags: [programacion-modular, programacion-estructurada]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Metodología de la Programación"]
@@ -35,7 +35,7 @@ Lenguajes procedimentales (C, Pascal, FORTRAN) organizan el programa en funcione
 Esta limitación es la motivación directa de la [[conceptos/programacion-orientada-a-objetos|Programación Orientada a Objetos]].
 
 ## De la programación individual a la ingeniería de software
-Las 7 fases anteriores describen la programación a pequeña escala. Cuando el proyecto es grande (equipos de programadores, +100.000 líneas de código) estas fases se formalizan como el [[conceptos/ciclo-de-vida-del-software|ciclo de vida del software]] (modelo en cascada, Proceso Unificado), y se rigen por un conjunto más amplio de [[conceptos/principios-diseno-software|principios de diseño de software]], [[conceptos/estilo-y-documentacion|reglas de estilo y documentación]] y técnicas de [[conceptos/depuracion-y-pruebas|depuración y pruebas]].
+Las 7 fases anteriores describen la programación a pequeña escala. Cuando el proyecto es grande (equipos de programadores, +100.000 líneas de código) estas fases se formalizan como el [[conceptos/ciclo-de-vida-del-software|ciclo de vida del software]] ([[conceptos/modelo-en-cascada|modelo en cascada]], Proceso Unificado), y se rigen por un conjunto más amplio de [[conceptos/principios-diseno-software|principios de diseño de software]], [[conceptos/estilo-y-documentacion|reglas de estilo y documentación]] y técnicas de [[conceptos/depuracion-y-pruebas|depuración y pruebas]].
 
 ## Referencias
 - [[fuentes/joyanes-aguilar-fundamentos-de-programacion]]

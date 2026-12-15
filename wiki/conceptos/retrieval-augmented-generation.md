@@ -2,7 +2,7 @@
 titulo: "Retrieval-Augmented Generation (RAG)"
 tipo: concepto
 creado: 2026-06-29
-actualizado: 2026-06-29
+actualizado: 2026-12-15
 tags: [rag, ia, recuperacion, arquitectura]
 fuentes: []
 aliases: ["Retrieval-Augmented Generation (RAG)", "RAG"]
@@ -28,7 +28,7 @@ Un sistema RAG tiene dos fases principales:
 
 ### Fase de Consulta (tiempo real)
 1. **Query del usuario** — el usuario hace una pregunta
-2. **Embed de la query** — la pregunta se convierte al mismo espacio vectorial
+2. **Embed de la query** — la pregunta se convierte al mismo [[conceptos/espacio-vectorial|espacio vectorial]]
 3. **Búsqueda por similitud** — se recuperan los top-K chunks más similares
 4. **Augmentación del prompt** — los chunks se insertan como contexto en el prompt
 5. **Generación** — el LLM produce la respuesta basándose en el contexto recuperado

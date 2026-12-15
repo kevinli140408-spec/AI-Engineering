@@ -2,7 +2,7 @@
 titulo: "Teoría de Sistemas — Clase 5: Organizaciones, Sistemas de Información e IA"
 tipo: fuente
 creado: 2026-07-24
-actualizado: 2026-07-24
+actualizado: 2026-12-15
 tags: [teoria-de-sistemas, uade]
 aliases: ["Teoría de Sistemas — Clase 5: Organizaciones, Sistemas de Información e IA"]
 ---
@@ -13,7 +13,7 @@ Quinta clase del curso de **Teoría de Sistemas** de [[entidades/uade]]: `raw/as
 
 ## Contenido
 
-- Repaso de clase 4 (teoría de la información, teoría de juegos, teoría del caos, cibernética 1er/2do orden, control-retroalimentación).
+- Repaso de clase 4 ([[conceptos/teoria-de-la-informacion|teoría de la información]], [[conceptos/teoria-de-juegos|teoría de juegos]], [[conceptos/teoria-del-caos|teoría del caos]], cibernética 1er/2do orden, control-retroalimentación).
 - **[[conceptos/organizacion-como-sistema|La organización como sistema]]**: sistema socio-técnico y sistema social abierto, características (Chiavenato 2000: complejidad, anonimato, rutinas estandarizadas, estructuras informales).
 - **[[conceptos/procesamiento-de-datos|Procesamiento de datos]]**: de datos brutos a información; técnicas de filtrado, análisis y visualización.
 - **[[conceptos/sistemas-de-informacion|Sistemas de información]]**: elementos (personal, organización, tecnología); tipos según ejecución gerencial (TPS, EIS, MIS, DSS) y según modo de ejecución (batch, online, tiempo real).

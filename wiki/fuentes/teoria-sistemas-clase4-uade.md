@@ -2,7 +2,7 @@
 titulo: "Teoría de Sistemas — Clase 4: Teorías de la Información, Juegos, Caos y Cibernética"
 tipo: fuente
 creado: 2026-07-24
-actualizado: 2026-07-24
+actualizado: 2026-12-15
 tags: [teoria-de-sistemas, uade]
 aliases: ["Teoría de Sistemas — Clase 4: Teorías de la Información, Juegos, Caos y Cibernética"]
 ---
@@ -13,7 +13,7 @@ Cuarta clase del curso de **Teoría de Sistemas** de [[entidades/uade]]: `raw/as
 
 ## Contenido
 
-- Repaso de clase 3 (sinergia, entropía, homeostasis, recursividad-retroalimentación, equifinalidad/multifinalidad).
+- Repaso de clase 3 (sinergia, entropía, homeostasis, recursividad-retroalimentación, [[conceptos/equifinalidad-multifinalidad|equifinalidad/multifinalidad]]).
 - **Teoría de Sistemas según [[entidades/ludwig-von-bertalanffy|Bertalanffy]]**: comprende un conjunto de teorías y enfoques emparentados.
 - **[[conceptos/teoria-de-la-informacion|Teoría de la información]]** ([[entidades/claude-shannon|Shannon]] y Weaver): compresión de datos, codificación de canales, criptografía.
 - **[[conceptos/teoria-de-juegos|Teoría de juegos]]** ([[entidades/john-von-neumann|Von Neumann]]): homo economicus, cooperación vs. actuación individual, el dilema del prisionero, aplicaciones en economía, ciencias políticas y biología evolutiva.

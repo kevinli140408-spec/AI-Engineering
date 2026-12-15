@@ -2,7 +2,7 @@
 titulo: "Representación de Números Enteros (BSS, MyS, Ca1, Ca2, Exceso)"
 tipo: concepto
 creado: 2026-09-15
-actualizado: 2026-09-15
+actualizado: 2026-12-15
 tags: [representacion, binario]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase4-notas-uade]]"]
 aliases: ["Representación de Números Enteros (BSS, MyS, Ca1, Ca2, Exceso)", "Complemento a dos"]
@@ -32,7 +32,7 @@ Sistemas de **punto fijo** para representar enteros con n bits. Profundiza la se
 No usa bit de signo ni complementos: se suma un **desplazamiento fijo** (bias = 2ⁿ⁻¹) antes de codificar en binario sin signo.
 - Codificar: `guardado = real + bias`. Ej. (exceso 128): +5 → 133 → `10000101`; −13 → 115 → `01110011`.
 - Decodificar: `real = guardado − bias`. El centro del rango (128) representa el cero real.
-- Ventajas: evita operar con negativos y facilita comparaciones; es el formato del **exponente en [[conceptos/punto-flotante-ieee754|IEEE 754]]** (exceso 127 en float de 32 bits).
+- Ventajas: evita operar con negativos y facilita comparaciones; es el formato del **exponente en [[conceptos/punto-flotante-ieee754|IEEE 754]]** (exceso 127 en float de 32 bits). Ojo: IEEE 754 usa un sesgo una unidad menor que el de esta tabla, 2ⁿ⁻¹ − 1. Con los 8 bits del exponente del float es 127, no 128.
 
 ## Ejemplo integrador
 

@@ -18,8 +18,8 @@ Guía de la segunda mitad de Matemática Discreta. El título dice "clases 6 a 1
 
 | Clases | Tema | Herramienta clave |
 |---|---|---|
-| 5 y 6 | Técnicas de conteo | ¿Importa el orden? ¿Se usan todos? ¿Hay repetidos? → permutación, variación o combinación |
-| 7 y 8 | Relaciones | Producto cartesiano; propiedades reflexiva, simétrica, antisimétrica y transitiva; equivalencia, clases y partición; orden, diagrama de Hasse, maximales y minimales |
+| 5 y 6 | [[conceptos/tecnicas-de-conteo\|Técnicas de conteo]] | ¿Importa el orden? ¿Se usan todos? ¿Hay repetidos? → permutación, variación o combinación |
+| 7 y 8 | Relaciones | Producto cartesiano; propiedades reflexiva, simétrica, antisimétrica y transitiva; equivalencia, clases y partición; orden, [[conceptos/relaciones-de-equivalencia-y-orden\|diagrama de Hasse]], maximales y minimales |
 | 9 | Inducción matemática | Caso base + paso inductivo; trucos para sumatorias y divisibilidad |
 | 10 | Grafos y dígrafos | Grados (un lazo cuenta 2), caminos, conexidad, matrices de adyacencia e incidencia, isomorfismo |
 | 11 | Sucesiones y recurrencias | Conjeturar y probar por inducción, o ecuación característica (lineales homogéneas de 2.º orden) |

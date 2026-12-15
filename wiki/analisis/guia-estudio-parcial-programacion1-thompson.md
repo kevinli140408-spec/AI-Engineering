@@ -10,7 +10,7 @@ aliases: ["Guía de Estudio — Parcial de Programación I, Clases 1-6 (Thompson
 
 # Guía de Estudio — Programación I (Thompson), Clases 1 a 6
 
-> **Alcance**: Clase 1 (Introducción) → Clase 6 (Cadenas 2ª parte). **No incluye** expresiones regulares (6b) ni temas posteriores. Documento autocontenido de estudio; consolida las páginas de conceptos de la wiki (excepción deliberada al límite de 500 palabras).
+> **Alcance**: Clase 1 (Introducción) → Clase 6 (Cadenas 2ª parte). **No incluye** [[conceptos/expresiones-regulares|expresiones regulares]] (6b) ni temas posteriores. Documento autocontenido de estudio; consolida las páginas de conceptos de la wiki (excepción deliberada al límite de 500 palabras).
 > **Reglas de oro de la cátedra**: una función = una tarea · nunca salir de una función desde dentro de un ciclo · el ciclo infinito es error grave · los nombres de funciones van en verbo infinitivo.
 
 ---
@@ -231,7 +231,7 @@ Una comprensión suele reemplazar a un `map`/`filter` con menos código.
 
 ## Bloque 5 — Cadenas, primera parte ([[conceptos/cadenas-de-caracteres]])
 
-- Python 3 usa **UTF-8** (admite `ñ`, tildes; Python 2 usaba ASCII).
+- Python 3 usa **[[conceptos/representacion-de-la-informacion|UTF-8]]** (admite `ñ`, tildes; Python 2 usaba ASCII).
 - Comillas simples/dobles intercambiables (`"Mc. Donald's"`); `\` al fin de línea continúa la cadena sin salto; triple comilla `"""..."""` = multilínea con formato preservado.
 - **Escapes**: `\n`, `\t`, `\'`, `\"`, `\\`, `\a` · **cadenas crudas**: `r"..."` (desactivan escapes).
 

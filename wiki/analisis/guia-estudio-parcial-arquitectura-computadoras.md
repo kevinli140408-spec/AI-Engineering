@@ -58,7 +58,7 @@ La tensión es siempre una **diferencia entre dos puntos**, nunca un valor absol
 
 **Diodo**: conduce en un solo sentido (ánodo→cátodo, polarización directa). Un **puente de diodos** rectifica CA en CC pulsante — el corazón de todo cargador. El LED es un diodo que emite luz.
 
-**Transistor** (Bell Labs, 1947): tres terminales (emisor, base, colector); interruptor/amplificador controlado eléctricamente. Circuito cerrado/abierto = 1/0 = **implementación física del bit** y del álgebra de Boole.
+**Transistor** (Bell Labs, 1947): tres terminales (emisor, base, colector); interruptor/amplificador controlado eléctricamente. Circuito cerrado/abierto = 1/0 = **implementación física del bit** y del [[conceptos/algebra-de-boole|álgebra de Boole]].
 
 ---
 
@@ -183,7 +183,7 @@ Puntos que toman en examen:
 - **Resultado aritmético vs. de procesador**: el aritmético muestra todos los bits (`1101+1100 = 11001`); el de la ALU se limita al ancho del registro (`1001`) y el bit sobrante queda en C=1. En un examen hay que interpretar cuál piden.
 - **Con n bits el resultado se presenta siempre con los n bits**, aunque haya ceros a la izquierda.
 - **Procedimiento para un negativo en Ca2**: módulo en binario → invertir (Ca1) → sumar 1. Ej. −3 en 4 bits: `0011 → 1100 → 1101`.
-- **Exceso**: codificar = sumar bias; decodificar = restar bias. Es el formato del exponente en IEEE 754.
+- **Exceso**: codificar = sumar bias; decodificar = restar bias. Es la idea del exponente en IEEE 754, aunque ahí el bias es 2ⁿ⁻¹ − 1 (127 en 8 bits), no 2ⁿ⁻¹ (128).
 - **BCD**: cada dígito decimal por separado en 4 bits (25 → `0010 0101`); origen IBM/tarjetas perforadas. No es base 2 posicional.
 
 ### Flags Z, N, C, V ([[conceptos/flags-del-procesador]])
@@ -212,7 +212,7 @@ Puntos que toman en examen:
 
 ### Códigos alfanuméricos
 
-**ASCII** (7 bits) → **EASCII** (8 bits) → **Unicode** (code points) → **UTF-8** (1 a 4 bytes, retrocompatible con ASCII).
+**ASCII** (7 bits) → **EASCII** (8 bits) → **Unicode** (code points) → **[[conceptos/representacion-de-la-informacion|UTF-8]]** (1 a 4 bytes, retrocompatible con ASCII).
 
 ---
 
@@ -276,7 +276,7 @@ El ciclo se divide en etapas que se **superponen**: mientras una instrucción se
 - **Combinacional**: salida depende solo de las entradas actuales; sin memoria.
 - **Secuencial**: depende también del **estado anterior**, vía **realimentación** (la salida vuelve a la entrada) — base de flip-flops y registros. Ejemplo de clase: la luz de parada del colectivo queda encendida hasta que se abre la puerta.
 
-**Equivalencia**: dos circuitos con la misma tabla de verdad son equivalentes → se simplifica para reducir transistores (AND = transistores en serie; OR = en paralelo). Chips reales: 7408 (4 AND), 7400 (4 NAND).
+**Equivalencia**: dos circuitos con la misma [[conceptos/tabla-de-verdad|tabla de verdad]] son equivalentes → se simplifica para reducir transistores (AND = transistores en serie; OR = en paralelo). Chips reales: 7408 (4 AND), 7400 (4 NAND).
 
 ### De compuertas a ALU (escalera de abstracción)
 

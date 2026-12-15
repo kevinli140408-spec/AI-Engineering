@@ -2,7 +2,7 @@
 titulo: "Semiconductores y Transistores"
 tipo: concepto
 creado: 2026-08-19
-actualizado: 2026-08-19
+actualizado: 2026-12-15
 tags: [hardware, electricidad, transistores, semiconductores]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase2-uade]]"]
 ---
@@ -29,7 +29,7 @@ Componente semiconductor que conduce corriente en un solo sentido (polarización
 
 ## Transistor
 
-Componente semiconductor de tres terminales (**emisor, base, colector**) que actúa como interruptor o amplificador electrónico controlado por una señal eléctrica. Inventado en 1947 en los **Bell Labs**. Es la pieza fundamental de toda la electrónica digital moderna: un transistor en estado de "circuito cerrado" o "circuito abierto" es la implementación física del **álgebra de Boole**, y por lo tanto del bit (1/0) — ver [[conceptos/sistemas-de-numeracion]] y [[conceptos/componentes-de-la-cpu]].
+Componente semiconductor de tres terminales (**emisor, base, colector**) que actúa como interruptor o amplificador electrónico controlado por una señal eléctrica. Inventado en 1947 en los **Bell Labs**. Es la pieza fundamental de toda la electrónica digital moderna: un transistor en estado de "circuito cerrado" o "circuito abierto" es la implementación física del **[[conceptos/algebra-de-boole|álgebra de Boole]]**, y por lo tanto del bit (1/0) — ver [[conceptos/sistemas-de-numeracion]] y [[conceptos/componentes-de-la-cpu]].
 
 La cantidad de transistores que pueden integrarse en un chip, y su miniaturización progresiva, es el eje de la [[conceptos/ley-de-moore|Ley de Moore]] y de toda la [[conceptos/historia-de-la-computacion|evolución histórica de la computación]].
 

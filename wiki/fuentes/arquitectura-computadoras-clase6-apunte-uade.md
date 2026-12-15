@@ -9,7 +9,7 @@ aliases: ["Arquitectura de Computadoras — Clase 6: Apunte organizado con errat
 
 # Clase 6: Apunte organizado con erratas (UADE)
 
-Versión reorganizada (10 páginas) de las notas de la Clase 6 de [[entidades/uade]]. El contenido de fondo (álgebra de Boole, compuertas, circuitos combinacionales y secuenciales, ALU de 1 bit, contexto geopolítico de semiconductores) ya está en [[fuentes/arquitectura-computadoras-clase6-notas-uade]], [[fuentes/arquitectura-computadoras-clase6-uade]], [[conceptos/compuertas-logicas]] y [[conceptos/alu-de-1-bit]]. Aquí solo se registran los aportes nuevos.
+Versión reorganizada (10 páginas) de las notas de la Clase 6 de [[entidades/uade]]. El contenido de fondo ([[conceptos/algebra-de-boole|álgebra de Boole]], compuertas, circuitos combinacionales y secuenciales, ALU de 1 bit, contexto geopolítico de semiconductores) ya está en [[fuentes/arquitectura-computadoras-clase6-notas-uade]], [[fuentes/arquitectura-computadoras-clase6-uade]], [[conceptos/compuertas-logicas]] y [[conceptos/alu-de-1-bit]]. Aquí solo se registran los aportes nuevos.
 
 ## Erratas corregidas
 

@@ -2,10 +2,10 @@
 titulo: "Arquitectura de Von Neumann"
 tipo: concepto
 creado: 2026-07-01
-actualizado: 2026-08-19
+actualizado: 2026-12-15
 tags: [hardware, arquitectura-von-neumann, historia-computacion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]"]
-aliases: ["Arquitectura de Von Neumann"]
+aliases: ["Arquitectura de Von Neumann", "Programa almacenado", "Ciclo de instrucción"]
 ---
 
 # Arquitectura de Von Neumann

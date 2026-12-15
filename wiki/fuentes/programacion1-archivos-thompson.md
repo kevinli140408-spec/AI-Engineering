@@ -2,7 +2,7 @@
 titulo: "Programación I — Clase 9: Archivos"
 tipo: fuente
 creado: 2026-09-09
-actualizado: 2026-09-09
+actualizado: 2026-12-15
 tags: [python, archivos]
 aliases: ["Programación I — Clase 9: Archivos"]
 ---
@@ -26,7 +26,7 @@ Manejo de [[conceptos/archivos-ficheros|archivos]] de texto en Python: concepto 
 - Indicador de posición y `seek(0)` para releer sin cerrar/reabrir.
 - `for linea in archivo:` como iterable, y la advertencia de no combinarlo con métodos de lectura explícitos.
 - Copia de archivo transformando contenido (mayúsculas) usando `else`/`finally`.
-- CSV sin necesidad de `import csv`; parámetro `encoding="UTF8"` para archivos con codificación UTF-8.
+- CSV sin necesidad de `import csv`; parámetro `encoding="UTF8"` para archivos con codificación [[conceptos/representacion-de-la-informacion|UTF-8]].
 - Recomendaciones: no preguntar nombres de archivo al usuario, no abrir/cerrar por registro, operar siempre por registro completo (no por campo).
 
 ## Contraste con el resto de la wiki

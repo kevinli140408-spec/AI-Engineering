@@ -2,7 +2,7 @@
 titulo: "Algoritmia — Guía de Estudio (Primera Parte)"
 tipo: fuente
 creado: 2026-06-30
-actualizado: 2026-06-30
+actualizado: 2026-12-15
 tags: [algoritmia, guia-de-estudio, uade]
 aliases: ["Algoritmia — Guía de Estudio (Primera Parte)"]
 ---
@@ -18,7 +18,7 @@ Guía de estudio integral para el primer parcial: cubre desde qué es una comput
 - **Computadoras**: hardware/software, sistema binario, bit y byte.
 - **[[conceptos/algoritmo|Algoritmos]]**: definición, características (secuencia, finitud, repetibilidad, corrección), formas de representación (pseudocódigo, diagrama de flujo con Flowgorithm, estructograma de Chapin, diagramas UML y de estado).
 - **[[conceptos/lenguajes-de-programacion|Lenguajes de programación]]**: máquina, bajo/medio/alto nivel; programa fuente, objeto y ejecutable; comparación intérprete/compilador/ensamblador; caso especial de Java (bytecode + JVM).
-- **Paradigmas de programación**: procedimental, declarativo, orientado a objetos, funcional.
+- **[[conceptos/paradigmas-de-programacion|Paradigmas de programación]]**: procedimental, declarativo, orientado a objetos, funcional.
 - **Evolución de lenguajes** por décadas (40 a 2000+).
 - **[[entidades/python|Python]]** y [[entidades/guido-van-rossum|Guido van Rossum]]: historia, características, entornos IDLE y Thonny.
 - **Expresiones aritméticas**: operadores, orden de precedencia, esquema Entrada-Proceso-Salida.

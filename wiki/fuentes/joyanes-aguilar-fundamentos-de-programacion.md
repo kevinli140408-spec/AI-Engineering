@@ -29,7 +29,7 @@ Libro de texto de Luis Joyanes Aguilar, *Fundamentos de Programación: Algoritmo
 - [x] Cap. 15 — Tipos abstractos de datos, objetos y UML 2.1
 - [x] Cap. 16 — Diseño de clases y objetos en UML
 - [x] Cap. 17 — Relaciones entre clases (delegación, asociación, agregación, herencia)
-- [x] Cap. 18 — Resolución de problemas y desarrollo de software
+- [x] Cap. 18 — [[conceptos/resolucion-de-problemas|Resolución de problemas]] y desarrollo de software
 - [x] Apéndices A-D (lenguaje algorítmico, prioridad de operadores, ASCII/Unicode, sintaxis C)
 
 ## Subpáginas

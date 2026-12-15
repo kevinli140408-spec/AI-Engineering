@@ -2,10 +2,10 @@
 titulo: "Clasificación de Proposiciones"
 tipo: concepto
 creado: 2026-06-29
-actualizado: 2026-06-30
+actualizado: 2026-12-15
 tags: [logica, tablas-de-verdad]
 fuentes: ["[[fuentes/tablas-de-verdad-mm]]"]
-aliases: ["Clasificación de Proposiciones"]
+aliases: ["Clasificación de Proposiciones", "Tautología", "Contradicción", "Contingencia"]
 ---
 
 # Clasificación de Proposiciones

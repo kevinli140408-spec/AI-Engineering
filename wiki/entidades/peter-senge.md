@@ -2,7 +2,7 @@
 titulo: "Peter Senge"
 tipo: entidad
 creado: 2026-07-24
-actualizado: 2026-07-24
+actualizado: 2026-12-15
 tags: [persona, pensamiento-sistemico, organizaciones-inteligentes]
 fuentes: ["[[fuentes/teoria-sistemas-clase7-uade]]", "[[fuentes/teoria-sistemas-clase8-uade]]", "[[fuentes/teoria-sistemas-clase9-uade]]"]
 ---
@@ -13,7 +13,7 @@ Autor y académico estadounidense (MIT Sloan School of Management), conocido por
 
 ## Aporte central
 
-Senge propone que las **organizaciones inteligentes** (u organizaciones que aprenden) se distinguen por dominar cinco disciplinas en conjunto — ver desarrollo en [[conceptos/la-quinta-disciplina]]. Sostiene que el pensamiento sistémico es la "quinta disciplina" que integra a las demás, porque permite ver patrones totales en vez de piezas aisladas: *"sólo se comprende el sistema de la tormenta al contemplar el todo, no cada elemento individual"*.
+Senge propone que las **[[conceptos/organizaciones-inteligentes|organizaciones inteligentes]]** (u organizaciones que aprenden) se distinguen por dominar cinco disciplinas en conjunto — ver desarrollo en [[conceptos/la-quinta-disciplina]]. Sostiene que el pensamiento sistémico es la "quinta disciplina" que integra a las demás, porque permite ver patrones totales en vez de piezas aisladas: *"sólo se comprende el sistema de la tormenta al contemplar el todo, no cada elemento individual"*.
 
 Formuló las **[[conceptos/leyes-del-pensamiento-sistemico|11 leyes del pensamiento sistémico]]**, entre ellas "los problemas de hoy derivan de las soluciones de ayer" y "cuanto más se presiona, más presiona el sistema", que explican por qué las soluciones rápidas suelen fallar o generar nuevos problemas.
 

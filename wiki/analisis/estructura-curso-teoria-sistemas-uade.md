@@ -2,7 +2,7 @@
 titulo: "Estructura del Curso de Teoría de Sistemas (UADE)"
 tipo: analisis
 creado: 2026-07-24
-actualizado: 2026-07-24
+actualizado: 2026-12-15
 tags: [teoria-de-sistemas, uade, sintesis]
 fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]", "[[fuentes/teoria-sistemas-clase2-uade]]", "[[fuentes/teoria-sistemas-clase3-uade]]", "[[fuentes/teoria-sistemas-clase4-uade]]", "[[fuentes/teoria-sistemas-clase5-uade]]", "[[fuentes/teoria-sistemas-clase6-uade]]", "[[fuentes/teoria-sistemas-clase7-uade]]", "[[fuentes/teoria-sistemas-clase8-uade]]", "[[fuentes/teoria-sistemas-clase9-uade]]"]
 aliases: ["Estructura del Curso de Teoría de Sistemas (UADE)"]
@@ -18,7 +18,7 @@ El curso tiene una progresión clara en tres bloques:
 
 1. **Fundamentos teóricos (clases 1-4)**: parte de la [[conceptos/teoria-general-de-sistemas|Teoría General de Sistemas]] de [[entidades/ludwig-von-bertalanffy|Bertalanffy]] y el contraste entre [[conceptos/enfoque-reduccionista|enfoque reduccionista]] y [[conceptos/enfoque-sistemico|enfoque sistémico]] (clases 1-2), profundiza en las [[conceptos/propiedades-de-los-sistemas|propiedades de los sistemas]] — [[conceptos/sinergia|sinergia]], [[conceptos/entropia-sistemica|entropía]], [[conceptos/homeostasis|homeostasis]], [[conceptos/retroalimentacion|retroalimentación]] (clase 3) — y cierra con las teorías hermanas de la TGS: [[conceptos/teoria-de-la-informacion|información]], [[conceptos/teoria-de-juegos|juegos]], [[conceptos/teoria-del-caos|caos]] y [[conceptos/cibernetica|cibernética]] (clase 4).
 2. **Aplicación a organizaciones y software (clases 5-6)**: traslada el marco teórico a la [[conceptos/organizacion-como-sistema|organización como sistema]], los [[conceptos/sistemas-de-informacion|sistemas de información]] y la [[conceptos/inteligencia-artificial-organizacional|IA organizacional]] (clase 5), y a la ingeniería de software: [[conceptos/proceso-proyecto-modelo|proceso/proyecto/modelo]], [[conceptos/ciclo-de-vida-del-software|ciclo de vida]], [[conceptos/metodologias-desarrollo-software|metodologías ágiles/tradicionales]] y [[conceptos/modelado-estructurado|modelado estructurado]] (clase 6).
-3. **Pensamiento sistémico aplicado (clases 7-9)**: introduce las [[conceptos/organizaciones-inteligentes|organizaciones inteligentes]] y [[conceptos/la-quinta-disciplina|La Quinta Disciplina]] de [[entidades/peter-senge|Peter Senge]] (clase 7), desarrolla las [[conceptos/leyes-del-pensamiento-sistemico|11 leyes del pensamiento sistémico]] (clase 8), y culmina con los [[conceptos/arquetipos-sistemicos|10 arquetipos sistémicos]] (clase 9).
+3. **[[conceptos/pensamiento-sistemico|Pensamiento sistémico]] aplicado (clases 7-9)**: introduce las [[conceptos/organizaciones-inteligentes|organizaciones inteligentes]] y [[conceptos/la-quinta-disciplina|La Quinta Disciplina]] de [[entidades/peter-senge|Peter Senge]] (clase 7), desarrolla las [[conceptos/leyes-del-pensamiento-sistemico|11 leyes del pensamiento sistémico]] (clase 8), y culmina con los [[conceptos/arquetipos-sistemicos|10 arquetipos sistémicos]] (clase 9).
 
 ## Hilo conductor: de la epistemología a la práctica
 

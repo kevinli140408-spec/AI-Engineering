@@ -2,7 +2,7 @@
 titulo: "Propiedades de los Sistemas"
 tipo: concepto
 creado: 2026-07-24
-actualizado: 2026-07-24
+actualizado: 2026-12-15
 tags: [teoria-de-sistemas, propiedades-sistemicas]
 fuentes: ["[[fuentes/teoria-sistemas-clase3-uade]]"]
 ---
@@ -29,7 +29,7 @@ La función y la organización de un [[conceptos/sistema|sistema]] aportan las d
 
 ## Bibliografía de referencia
 
-El curso toma como base los capítulos 1 al 3 del libro de **Teoría General de Sistemas** de John Van Gigch para el desarrollo de estas propiedades.
+El curso toma como base los capítulos 1 al 3 del libro de **[[conceptos/teoria-general-de-sistemas|Teoría General de Sistemas]]** de [[entidades/van-gigch|John Van Gigch]] para el desarrollo de estas propiedades.
 
 ## Referencias
 - [[fuentes/teoria-sistemas-clase3-uade]]

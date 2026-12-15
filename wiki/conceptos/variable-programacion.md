@@ -28,7 +28,7 @@ Espacio en memoria que almacena un dato, representado mediante un nombre (identi
 | Tipo | Descripción | Ejemplo |
 |------|-------------|---------|
 | `int` | Números enteros | `25` |
-| `float` | Números reales | `7.5` |
+| `float` | [[conceptos/numeros-reales\|Números reales]] | `7.5` |
 | `str` | Texto / cadenas de caracteres | `"Lautaro"` |
 | `bool` | Verdadero o falso | `True`, `False` |
 | `None` | Valor "vacío" | — |

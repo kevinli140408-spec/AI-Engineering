@@ -19,7 +19,7 @@ C++ (extensión de C; encapsulamiento + herencia + polimorfismo), Smalltalk (uno
 A partir del Cap. 15, el libro adopta **UML** como notación estándar para diagramar clases y sus relaciones — ver [[conceptos/uml]] y, para la notación gráfica concreta de objetos/clases (visibilidad, compartimentos, declaración), [[conceptos/uml-diagrama-de-clases]].
 
 ## Ciclo de vida del objeto
-La creación y destrucción de un objeto se gestiona con métodos especiales — ver [[conceptos/constructores-destructores]] para constructores, destructores y recolección de basura.
+La creación y destrucción de un objeto se gestiona con métodos especiales — ver [[conceptos/constructores-destructores]] para constructores, destructores y [[conceptos/recoleccion-de-basura|recolección de basura]].
 
 ## Sintaxis concreta de clases en Python
 Ejemplo mínimo ([[fuentes/introduccion-a-la-programacion-con-python-3]]):

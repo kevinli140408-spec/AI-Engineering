@@ -22,7 +22,7 @@ Síntesis de las 12 clases de la materia "Algoritmos y Estructuras de Datos I / 
 7. **Tuplas, conjuntos y diccionarios** ([[fuentes/programacion1-tuplas-conjuntos-diccionarios-thompson]]): las tres estructuras restantes del núcleo del lenguaje.
 8. **Excepciones** ([[fuentes/programacion1-excepciones-thompson]]): `try`/`except`/`else`/`finally`, `raise`, `assert`.
 9-9b. **Archivos y JSON** ([[fuentes/programacion1-archivos-thompson]], [[fuentes/programacion1-json-thompson]]): apertura/lectura/escritura/cierre con manejo de excepciones estricto; serialización.
-10. **Recursividad** ([[fuentes/programacion1-recursividad-thompson]]): factorial, Fibonacci, listas, Torres de Hanoi — cierre del curso.
+10. **Recursividad** ([[fuentes/programacion1-recursividad-thompson]]): factorial, Fibonacci, listas, [[conceptos/torres-de-hanoi|Torres de Hanoi]] — cierre del curso.
 
 **Para el parcial** (clases 1-6, sin expresiones regulares): ver la guía autocontenida [[analisis/guia-estudio-parcial-programacion1-thompson]].
 
@@ -30,7 +30,7 @@ Síntesis de las 12 clases de la materia "Algoritmos y Estructuras de Datos I / 
 Este curso solapa en gran medida con el contenido ya presente a partir de la cátedra de Algoritmia (UADE, prefijo `-mm`) y el libro de Marzal, Gracia y García ([[fuentes/introduccion-a-la-programacion-con-python-3]]): mismos temas de fondo (variables, control de flujo, funciones, listas, recursividad). La ingesta se resolvió **actualizando las páginas de concepto existentes** en la mayoría de los casos, en vez de duplicar contenido, agregando el detalle sintáctico específico de esta cátedra que no estaba cubierto:
 
 - **Nuevo por completo** (sin página previa en la wiki): [[conceptos/expresiones-regulares]], [[conceptos/tuplas-python]], [[conceptos/manejo-de-excepciones]] (desglosado desde [[conceptos/depuracion-y-pruebas]]), [[conceptos/json]].
-- **Ampliadas sustancialmente**: [[conceptos/funciones-programacion]] (docstrings, retorno múltiple, parámetros por omisión/nombre, lambda), [[conceptos/listas-python]] (slicing avanzado, copia, `enumerate`, `map`/`filter`, comprensión, matrices), [[conceptos/cadenas-de-caracteres]] (UTF-8, `%s`, copia, f-strings en profundidad), [[conceptos/conjuntos-python]] y [[conceptos/diccionarios-python]] (sintaxis y métodos concretos), [[conceptos/archivos-ficheros]] (patrón try/except/finally sin `with`, rutas de Windows, `seek`, encoding), [[conceptos/recursividad]] (terminología, recursión sobre listas, `RecursionError`).
+- **Ampliadas sustancialmente**: [[conceptos/funciones-programacion]] (docstrings, retorno múltiple, parámetros por omisión/nombre, lambda), [[conceptos/listas-python]] (slicing avanzado, copia, `enumerate`, `map`/`filter`, comprensión, matrices), [[conceptos/cadenas-de-caracteres]] ([[conceptos/representacion-de-la-informacion|UTF-8]], `%s`, copia, f-strings en profundidad), [[conceptos/conjuntos-python]] y [[conceptos/diccionarios-python]] (sintaxis y métodos concretos), [[conceptos/archivos-ficheros]] (patrón try/except/finally sin `with`, rutas de Windows, `seek`, encoding), [[conceptos/recursividad]] (terminología, recursión sobre listas, `RecursionError`).
 - **Nueva entidad**: [[entidades/ricardo-thompson]].
 
 ## Rasgo distintivo de esta cátedra

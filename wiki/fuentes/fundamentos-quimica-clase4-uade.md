@@ -15,7 +15,7 @@ aliases: ["Fundamentos de Química — Clase 4: Gases ideales"]
 
 - **Gas y gas ideal**: propiedades de los gases; supuestos del modelo (partículas puntuales, choques elásticos, sin fuerzas intermoleculares); variables n, P, V y T; el modelo vale a presiones bajas y temperaturas moderadas o altas.
 - **Leyes**: Boyle (T constante), Charles (P constante), Gay-Lussac (V constante), la ecuación combinada P₁V₁/T₁ = P₂V₂/T₂ y la ecuación general **PV = nRT**, con R en cuatro unidades.
-- **Magnitudes**: volumen molar, densidad, densidad molar, masa molar y fracción molar.
+- **Magnitudes**: volumen molar, densidad, densidad molar, [[conceptos/mol-y-masa-molar|masa molar]] y fracción molar.
 - **Vapor y temperatura crítica**, con una tabla de T_c: agua 373,99 °C, CO₂ 31,0 °C, N₂ −146,9 °C.
 - **Mezclas**: Ley de Dalton de las presiones parciales.
 - **Ejercicios de la guía** (resueltos en el concepto):

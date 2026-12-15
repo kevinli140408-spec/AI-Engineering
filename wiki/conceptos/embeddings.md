@@ -2,7 +2,7 @@
 titulo: "Embeddings (Representaciones Vectoriales)"
 tipo: concepto
 creado: 2026-06-29
-actualizado: 2026-06-29
+actualizado: 2026-12-15
 tags: [embeddings, vectores, ia, rag]
 fuentes: []
 aliases: ["Embeddings (Representaciones Vectoriales)", "Representaciones vectoriales"]
@@ -12,7 +12,7 @@ aliases: ["Embeddings (Representaciones Vectoriales)", "Representaciones vectori
 
 ## Resumen
 
-Un embedding es una representación numérica de texto (o cualquier dato) como un vector de números de punto flotante en un espacio de alta dimensión. La propiedad clave: **textos con significado similar quedan cerca en el espacio vectorial**. Esto permite búsqueda semántica, no solo búsqueda por palabras exactas.
+Un embedding es una representación numérica de texto (o cualquier dato) como un vector de números de punto flotante en un espacio de alta dimensión. La propiedad clave: **textos con significado similar quedan cerca en el [[conceptos/espacio-vectorial|espacio vectorial]]**. Esto permite búsqueda semántica, no solo búsqueda por palabras exactas.
 
 Son el componente que hace posible el retrieval en [[conceptos/retrieval-augmented-generation]].
 

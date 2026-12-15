@@ -2,7 +2,7 @@
 titulo: "Punto Flotante IEEE 754"
 tipo: concepto
 creado: 2026-09-15
-actualizado: 2026-09-15
+actualizado: 2026-12-15
 tags: [punto-flotante, representacion]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
 aliases: ["Punto Flotante IEEE 754"]
@@ -10,7 +10,7 @@ aliases: ["Punto Flotante IEEE 754"]
 
 # Punto Flotante IEEE 754
 
-Estándar para representar números reales en binario. Consolida y amplía la sección de coma flotante de [[conceptos/representacion-de-la-informacion]].
+Estándar para representar [[conceptos/numeros-reales|números reales]] en binario. Consolida y amplía la sección de coma flotante de [[conceptos/representacion-de-la-informacion]].
 
 ## Formatos
 

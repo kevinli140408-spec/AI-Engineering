@@ -2,7 +2,7 @@
 titulo: "Entropía (Teoría de Sistemas)"
 tipo: concepto
 creado: 2026-07-24
-actualizado: 2026-07-24
+actualizado: 2026-12-15
 tags: [teoria-de-sistemas, propiedades-sistemicas]
 fuentes: ["[[fuentes/teoria-sistemas-clase3-uade]]"]
 aliases: ["Entropía (Teoría de Sistemas)"]
@@ -14,7 +14,7 @@ Se refiere a la abundancia de variedad que se presenta en un sistema, interpreta
 
 ## Entropía negativa (sintropía / neguentropía)
 
-Es la entropía que un sistema exporta o libera para mantener bajos sus propios niveles de entropía, conservando su organización interna. Está en tensión directa con la [[conceptos/homeostasis|homeostasis]], que es el mecanismo que permite a un sistema contrarrestar el aumento de entropía.
+Es la entropía que un sistema exporta o libera para mantener bajos sus propios niveles de entropía, conservando su organización interna. Actúa en el mismo sentido que la [[conceptos/homeostasis|homeostasis]], el mecanismo de autorregulación que le permite al sistema contrarrestar el aumento de entropía. Las dos se oponen a la entropía, no entre sí.
 
 ## Ejemplos de entropía (desorden creciente)
 

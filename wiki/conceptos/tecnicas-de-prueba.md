@@ -16,7 +16,7 @@ aliases: ["Técnicas y datos de prueba"]
 Principios: suponer que el programa tiene errores hasta probar lo contrario; ningún test aislado prueba ausencia de errores; empezar las pruebas antes de terminar de codificar; cambiar solo una cosa a la vez. Buenos datos de prueba deben (1) tener una salida correcta conocida de antemano y (2) incluir las entradas con mayor probabilidad de producir errores — en particular **valores extremos o límite** (los bordes de un rango válido, p. ej. 0 y 23 para una hora del día) y asegurar que cada línea de código, y cada rama que a veces se salta por completo, se ejecute al menos una vez en algún caso de prueba.
 
 ## Técnicas de prueba
-- **Prueba de ruta básica**: un conjunto de datos que garantiza que cada sentencia se ejecuta al menos una vez (apoyada en teoría de grafos).
+- **Prueba de ruta básica**: un conjunto de datos que garantiza que cada sentencia se ejecuta al menos una vez (apoyada en [[conceptos/teoria-de-grafos|teoría de grafos]]).
 - **Caja negra**: prueba desde la interfaz/el punto de vista del usuario, sin conocer la implementación — verifica que el software cumple su función correctamente.
 - **Caja blanca**: conoce la implementación y prueba las rutas lógicas internas con casos que cubren condiciones y bucles específicos.
 - **Niveles de prueba**: de módulo/clase (caja blanca, por quien lo implementó), de integración (caja negra, interacción entre módulos), de aplicación (por quien hizo el análisis) y **beta** (versión preliminar entregada a usuarios expertos antes del lanzamiento final).

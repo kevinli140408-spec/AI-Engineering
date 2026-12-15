@@ -52,7 +52,7 @@ No se memorizan modelos exactos (se pueden consultar), pero sí los **criterios 
 
 ## Logística
 
-10 equipos (los primeros 5 definidos); ~30 minutos por grupo, posible división en dos tandas. La asistencia se computa ingresando a la facultad y marcando con QR. Próxima clase: el concepto de nube y un método de resolución de problemas.
+10 equipos (los primeros 5 definidos); ~30 minutos por grupo, posible división en dos tandas. La asistencia se computa ingresando a la facultad y marcando con QR. Próxima clase: el concepto de nube y un método de [[conceptos/resolucion-de-problemas|resolución de problemas]].
 
 ## Preguntas de autoevaluación (Clase 9)
 

@@ -2,7 +2,7 @@
 titulo: "UML (Unified Modeling Language)"
 tipo: concepto
 creado: 2026-06-30
-actualizado: 2026-07-28
+actualizado: 2026-12-15
 tags: [uml, poo]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
 aliases: ["UML (Unified Modeling Language)", "Unified Modeling Language"]
@@ -24,7 +24,7 @@ Un modelo UML captura dos dimensiones de un sistema: su **estructura estática**
 
 **De comportamiento** (cómo cambia/interactúa el sistema en el tiempo): diagrama de actividad, de comunicación, de interacción, de secuencia, de máquinas de estado, de tiempo, de casos de uso.
 
-(El diagrama de clases —el más usado para diseño orientado a objetos— se desarrolla en detalle en [[conceptos/uml-diagrama-de-clases]] (Cap. 16); las relaciones entre clases —asociación, agregación, herencia— en el Cap. 17.)
+(El diagrama de clases —el más usado para diseño orientado a objetos— se desarrolla en detalle en [[conceptos/uml-diagrama-de-clases]] (Cap. 16); las [[conceptos/relaciones-entre-clases|relaciones entre clases]] —asociación, agregación, herencia— en el Cap. 17.)
 
 ## Por qué UML
 Gestiona la complejidad del diseño de sistemas grandes mediante un lenguaje formal, conciso, comprensible y escalable, que encapsula "lecciones aprendidas" de décadas de ingeniería de software, respaldado como estándar por la **[[entidades/omg|OMG (Object Management Group)]]**.

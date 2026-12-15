@@ -19,7 +19,7 @@ Notas HoverNotes de la grabación de la clase del **2026-09-08** del curso de Ar
 - Distinguir combinacional vs. secuencial es "tema recurrente en finales". Incorporado a [[conceptos/compuertas-logicas]].
 
 ### Equivalencia y simplificación de circuitos
-- Dos circuitos con la **misma tabla de verdad son equivalentes**; el flujo de diseño es armar el circuito funcional y luego simplificarlo.
+- Dos circuitos con la **misma [[conceptos/tabla-de-verdad|tabla de verdad]] son equivalentes**; el flujo de diseño es armar el circuito funcional y luego simplificarlo.
 - Objetivo: reducir transistores (ej. de ~20 a 4-5 reemplazando por una XNOR equivalente) — crítico a escala de millones de transistores. Una XOR requiere ~4-8 transistores.
 - **Lógica ≠ aritmética**: en operaciones lógicas bit a bit **no hay acarreo** (`1 OR 1 = 1`, no `10`).
 
@@ -33,7 +33,7 @@ Incorporado a [[conceptos/alu-de-1-bit]]:
 - El hardware limita lo computable: si la electrónica es de 8 bits, no existe "noveno bit" — el software no puede superar la restricción física.
 
 ### Contexto y cursada
-- Geopolítica de semiconductores: subsidios, proteccionismo y el rol crítico de Taiwán en la cadena de suministro.
+- [[conceptos/geopolitica-de-semiconductores|Geopolítica de semiconductores]]: subsidios, proteccionismo y el rol crítico de Taiwán en la cadena de suministro.
 - Temas señalados para el parcial: instrucciones, [[conceptos/interrupciones|interrupciones]], sistemas de representación, [[conceptos/arquitectura-von-neumann|Von Neumann]] vs. [[conceptos/arquitectura-harvard|Harvard]].
 - Pautas del TPO: carátula, índice, defensa individual, entrega por Teams.
 

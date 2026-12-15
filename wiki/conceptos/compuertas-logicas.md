@@ -1,16 +1,16 @@
 ---
-titulo: "Álgebra de Boole y Compuertas Lógicas"
+titulo: "Compuertas lógicas"
 tipo: concepto
 creado: 2026-09-15
 actualizado: 2026-12-15
 tags: [algebra-de-boole, compuertas-logicas, circuitos-digitales]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase6-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase6-apunte-uade]]", "[[fuentes/matematica-discreta-clase4]]"]
-aliases: ["Álgebra de Boole y Compuertas Lógicas"]
+aliases: ["Compuertas lógicas", "Puertas lógicas"]
 ---
 
-# Álgebra de Boole y Compuertas Lógicas
+# Compuertas lógicas
 
-Base matemática y física de los circuitos digitales.
+Bloques físicos de los circuitos digitales, construidos sobre el álgebra de Boole binaria. La estructura algebraica abstracta está en [[conceptos/algebra-de-boole]].
 
 ## Del álgebra proposicional al álgebra de Boole
 

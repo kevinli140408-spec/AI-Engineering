@@ -312,7 +312,7 @@
 - [[conceptos/punto-flotante-ieee754]] — IEEE 754: float/double, signo-exponente(exceso)-mantisa
 - [[conceptos/pipelining-y-superescalaridad]] — Segmentación de cauce, conflictos, branch prediction, superescalar, multithread/multicore
 - [[conceptos/cisc-y-risc]] — ISA; CISC vs RISC, x86 vs x64, x86 vs ARM, núcleos híbridos
-- [[conceptos/compuertas-logicas]] — Álgebra de Boole, las 7 compuertas, circuitos combinacionales vs secuenciales, simplificación
+- [[conceptos/compuertas-logicas]] — Compuertas lógicas sobre el álgebra de Boole binaria: las 7 compuertas, circuitos combinacionales vs secuenciales, simplificación
 - [[conceptos/alu-de-1-bit]] — Semi-sumador, full adder, sumador de 8 bits y ALU de 1 bit con multiplexor
 - [[conceptos/tipos-de-procesadores]] — CPU, GPU, NPU, TPU, DPU, SoC; x86 vs. ARM; taxonomía de Flynn (MIMD vs. SIMD)
 - [[conceptos/localidad-y-cache-de-procesadores]] — Del GHz al multinúcleo, localidad temporal/espacial, prefetch, caché dinámica de Intel vs. 3D V-Cache de AMD

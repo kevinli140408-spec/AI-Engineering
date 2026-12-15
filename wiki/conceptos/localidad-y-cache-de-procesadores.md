@@ -2,10 +2,10 @@
 titulo: "Rendimiento, Localidad y Caché de Procesadores"
 tipo: concepto
 creado: 2026-10-24
-actualizado: 2026-10-24
+actualizado: 2026-12-15
 tags: [cache, prefetch]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
-aliases: ["Rendimiento, Localidad y Caché de Procesadores"]
+aliases: ["Rendimiento, Localidad y Caché de Procesadores", "Caché", "Memoria caché"]
 ---
 
 # Rendimiento, Localidad y Caché de Procesadores

@@ -27,7 +27,7 @@ Notas HoverNotes de la grabación de la clase del **2026-08-25** del curso de Ar
 - Incorporada a [[conceptos/flags-del-procesador]]. El carry sobrante de una suma se captura en el registro de estado; no forma parte del resultado.
 
 ### Momento de atención de interrupciones
-- El procesador chequea [[conceptos/interrupciones|interrupciones]] pendientes **entre el write-back y el próximo fetch** del ciclo de instrucción.
+- El procesador chequea [[conceptos/interrupciones|interrupciones]] pendientes **entre el write-back y el próximo fetch** del [[conceptos/arquitectura-von-neumann|ciclo de instrucción]].
 
 ### Criterios de examen y método de estudio
 - En evaluaciones se exige **justificar cada resultado con el análisis de flags** (C, Z, N, V) y explicitar el sistema de representación y la base (`85₁₀` vs `85₈`).
