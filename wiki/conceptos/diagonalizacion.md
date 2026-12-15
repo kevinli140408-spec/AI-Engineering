@@ -5,6 +5,7 @@ creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, diagonalizacion, autovalores]
 fuentes: ["[[fuentes/autovalores-autovectores-diagonalizacion-uade]]"]
+aliases: ["Diagonalización de Matrices"]
 ---
 
 # Diagonalización de Matrices

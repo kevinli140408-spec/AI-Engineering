@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, simbolizacion, conectivas]
 fuentes: ["[[fuentes/simbolizacion-proposiciones-mm]]", "[[fuentes/tablas-de-verdad-mm]]", "[[fuentes/relaciones-logicas-mm]]", "[[fuentes/metodo-demostrativo-mm]]"]
+aliases: ["Lógica Proposicional"]
 ---
 
 # Lógica Proposicional

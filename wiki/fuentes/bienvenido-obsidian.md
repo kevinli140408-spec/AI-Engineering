@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-25
 actualizado: 2026-07-28
 tags: [obsidian, setup]
+aliases: ["Nota de Bienvenida de Obsidian"]
 ---
 
 # Nota de Bienvenida de Obsidian

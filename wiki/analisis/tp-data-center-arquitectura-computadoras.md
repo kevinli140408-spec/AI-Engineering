@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-12-15
 tags: [arquitectura-de-computadoras, tp, data-center, evaluacion, compatibilidad]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
+aliases: ["TP de Data Center — Arquitectura de Computadoras (síntesis Clases 7-9)"]
 ---
 
 # TP de Data Center — síntesis de las Clases 7, 8 y 9

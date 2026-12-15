@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [algebra, numeros-reales, uade]
+aliases: ["Números Reales — Elementos de Álgebra y Geometría (UADE)"]
 ---
 
 # Números Reales — UADE

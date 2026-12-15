@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [herencia, generalizacion, especializacion, uml, poo, herencia-multiple]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Herencia: Generalización y Especialización"]
 ---
 
 # Herencia: Generalización y Especialización

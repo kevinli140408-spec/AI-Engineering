@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, funciones, modulos, uade]
+aliases: ["Clase 4 — Funciones Existentes en Bibliotecas"]
 ---
 
 # Clase 4 — Funciones Existentes en Bibliotecas

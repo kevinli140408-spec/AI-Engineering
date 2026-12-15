@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, cadenas, strings, uade]
+aliases: ["Cadenas de Caracteres (TPO)"]
 ---
 
 # Cadenas de Caracteres (TPO)

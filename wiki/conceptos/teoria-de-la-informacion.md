@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, teoria-de-la-informacion, comunicacion]
 fuentes: ["[[fuentes/teoria-sistemas-clase4-uade]]", "[[fuentes/teoria-sistemas-clase5-uade]]"]
+aliases: ["Teoría de la Información"]
 ---
 
 # Teoría de la Información

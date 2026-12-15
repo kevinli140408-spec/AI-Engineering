@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, rom, bios, eeprom, arranque]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
+aliases: ["ROM y BIOS (ROM, PROM, EPROM, EEPROM)", "BIOS"]
 ---
 
 # ROM y BIOS

@@ -5,6 +5,7 @@ creado: 2026-08-19
 actualizado: 2026-10-24
 tags: [hardware, sistemas-de-numeracion, binario]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase5-apunte-uade]]"]
+aliases: ["Sistemas de Numeración"]
 ---
 
 # Sistemas de Numeración

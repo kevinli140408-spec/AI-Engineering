@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, matrices, uade]
+aliases: ["Matrices: Definiciones y Operaciones — UADE"]
 ---
 
 # Matrices: Definiciones y Operaciones — UADE

@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [arquitectura-de-computadoras, uade, representacion, flags, erratas, apunte]
+aliases: ["Arquitectura de Computadoras — Clase 4: Apunte organizado con erratas (UADE)"]
 ---
 
 # Clase 4: Apunte organizado con erratas (UADE)

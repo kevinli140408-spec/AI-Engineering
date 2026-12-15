@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [geometria, conicas]
 fuentes: ["[[fuentes/conicas-uade]]"]
+aliases: ["Cónicas"]
 ---
 
 # Cónicas

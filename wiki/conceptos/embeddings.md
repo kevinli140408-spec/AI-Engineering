@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [embeddings, vectores, semantica, nlp, rag]
 fuentes: []
+aliases: ["Embeddings (Representaciones Vectoriales)", "Representaciones vectoriales"]
 ---
 
 # Embeddings (Representaciones Vectoriales)

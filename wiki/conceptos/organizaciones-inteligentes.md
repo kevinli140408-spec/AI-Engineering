@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, pensamiento-sistemico, organizaciones-inteligentes, quinta-disciplina]
 fuentes: ["[[fuentes/teoria-sistemas-clase7-uade]]"]
+aliases: ["Organizaciones Inteligentes (Organizaciones que Aprenden)", "Organizaciones que aprenden"]
 ---
 
 # Organizaciones Inteligentes

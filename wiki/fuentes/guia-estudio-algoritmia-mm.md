@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, guia-de-estudio, uade]
+aliases: ["Algoritmia — Guía de Estudio (Primera Parte)"]
 ---
 
 # Algoritmia — Guía de Estudio (Primera Parte)

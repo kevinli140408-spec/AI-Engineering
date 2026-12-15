@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [persona, teoria-de-sistemas, enfoque-de-sistemas]
 fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]", "[[fuentes/teoria-sistemas-clase2-uade]]"]
+aliases: ["John P. van Gigch"]
 ---
 
 # John P. van Gigch

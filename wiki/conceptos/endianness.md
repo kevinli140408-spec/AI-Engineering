@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, endianness, direccionamiento, hexadecimal]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase5-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
+aliases: ["Endianness: Big Endian y Little Endian"]
 ---
 
 # Endianness

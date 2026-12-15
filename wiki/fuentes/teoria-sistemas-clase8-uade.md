@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, uade, clase8]
+aliases: ["Teoría de Sistemas — Clase 8: Las 11 Leyes del Pensamiento Sistémico"]
 ---
 
 # Teoría de Sistemas — Clase 8

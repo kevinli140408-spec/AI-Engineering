@@ -5,6 +5,7 @@ creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, autovalores, autovectores]
 fuentes: ["[[fuentes/autovalores-autovectores-diagonalizacion-uade]]"]
+aliases: ["Autovalores y Autovectores"]
 ---
 
 # Autovalores y Autovectores

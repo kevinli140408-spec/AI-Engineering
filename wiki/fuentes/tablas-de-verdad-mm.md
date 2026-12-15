@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-30
 tags: [logica, tablas-de-verdad, conectivas, proposiciones]
+aliases: ["Tablas de Verdad — Pensamiento Crítico y Comunicación"]
 ---
 
 # Tablas de Verdad — Pensamiento Crítico y Comunicación

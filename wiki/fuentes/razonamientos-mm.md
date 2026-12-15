@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, razonamiento, uade]
+aliases: ["Razonamientos — Pensamiento Crítico y Comunicación"]
 ---
 
 # Razonamientos (Presentación 5)

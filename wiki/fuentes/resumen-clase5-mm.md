@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, casos-de-prueba, depuracion, uade]
+aliases: ["Clase 5 — Resumen: Crear y Verificar un Programa"]
 ---
 
 # Clase 5 — Resumen: Crear y Verificar un Programa

@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [sintesis, algebra, geometria, uade]
 fuentes: ["[[fuentes/numeros-reales-uade]]", "[[fuentes/complejos-uade]]", "[[fuentes/polinomios-uade]]", "[[fuentes/vectores-uade]]", "[[fuentes/rectas-uade]]", "[[fuentes/planos-uade]]", "[[fuentes/conicas-uade]]", "[[fuentes/superficies-uade]]"]
+aliases: ["Estructura del Curso: Elementos de Álgebra y Geometría (UADE)"]
 ---
 
 # Estructura del Curso: Elementos de Álgebra y Geometría

@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [chunking, rag, preprocesamiento, nlp]
 fuentes: []
+aliases: ["Chunking (Fragmentación de Documentos)", "Fragmentación de documentos"]
 ---
 
 # Chunking (Fragmentación de Documentos)

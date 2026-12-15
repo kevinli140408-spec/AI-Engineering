@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [ordenacion-externa, archivos, particion, fusion, mezcla, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Ordenación Externa: Partición y Fusión de Archivos"]
 ---
 
 # Ordenación Externa: Partición y Fusión de Archivos

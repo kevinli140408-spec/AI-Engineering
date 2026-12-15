@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [uml, relaciones, asociacion, agregacion, composicion, multiplicidad]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Relaciones entre Clases: Dependencia, Asociación, Agregación"]
 ---
 
 # Relaciones entre Clases: Dependencia, Asociación, Agregación

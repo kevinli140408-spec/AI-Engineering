@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [java, lenguaje-de-programacion, herramienta]
 fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
+aliases: ["Java (lenguaje)"]
 ---
 
 # Java (lenguaje)

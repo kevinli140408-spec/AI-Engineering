@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [organizacion, estandares, web]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["W3C (World Wide Web Consortium)", "World Wide Web Consortium"]
 ---
 
 # W3C (World Wide Web Consortium)

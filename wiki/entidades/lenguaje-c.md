@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [c, cplusplus, lenguaje-de-programacion, herramienta]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["C / C++ (lenguajes)", "C", "C++"]
 ---
 
 # C / C++ (lenguajes)

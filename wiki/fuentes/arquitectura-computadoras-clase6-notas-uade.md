@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-15
 actualizado: 2026-09-15
 tags: [arquitectura-de-computadoras, uade, alu, compuertas-logicas, notas-de-clase]
+aliases: ["Arquitectura de Computadoras — Clase 6: Notas de clase (UADE)"]
 ---
 
 # Clase 6: Notas de clase (UADE)

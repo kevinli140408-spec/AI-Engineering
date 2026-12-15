@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-10-24
 tags: [hardware, arquitectura-von-neumann, memoria, procesadores]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]"]
+aliases: ["Organización de una Computadora"]
 ---
 
 # Organización de una Computadora

@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-09-09
 tags: [listas, estructuras-de-datos, python]
 fuentes: ["[[fuentes/taller-listas-mm]]", "[[fuentes/funciones-listas-mm]]", "[[fuentes/listas-python-mm]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-listas1-thompson]]", "[[fuentes/programacion1-listas2-thompson]]"]
+aliases: ["Listas en Python"]
 ---
 
 # Listas en Python

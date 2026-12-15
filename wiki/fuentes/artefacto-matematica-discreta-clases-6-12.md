@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
 tags: [artefacto-claude, matematica-discreta, guia-de-estudio, parcial, grafos]
+aliases: ["Artefacto: Matemática Discreta — Guía de estudio, clases 6 a 12"]
 ---
 
 # Artefacto: Matemática Discreta — Guía de estudio, clases 6 a 12

@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-08-19
 tags: [hardware, arquitectura-von-neumann, historia-computacion]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]"]
+aliases: ["Arquitectura de Von Neumann"]
 ---
 
 # Arquitectura de Von Neumann

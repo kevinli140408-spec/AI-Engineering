@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [geometria, rectas, uade]
+aliases: ["Rectas — Elementos de Álgebra y Geometría (UADE)"]
 ---
 
 # Rectas — UADE

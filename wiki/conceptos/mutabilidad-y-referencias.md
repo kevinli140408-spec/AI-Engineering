@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-09-09
 tags: [python, mutabilidad, referencias, memoria, listas]
 fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-listas2-thompson]]"]
+aliases: ["Mutabilidad, Referencias y el Operador is"]
 ---
 
 # Mutabilidad, Referencias y el Operador `is`

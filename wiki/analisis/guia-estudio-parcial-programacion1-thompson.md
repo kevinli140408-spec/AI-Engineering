@@ -5,6 +5,7 @@ creado: 2026-09-16
 actualizado: 2026-09-16
 tags: [python, programacion, guia-de-estudio, parcial, listas, cadenas, funciones]
 fuentes: ["[[fuentes/programacion1-introduccion-thompson]]", "[[fuentes/programacion1-funciones-thompson]]", "[[fuentes/programacion1-listas1-thompson]]", "[[fuentes/programacion1-listas2-thompson]]", "[[fuentes/programacion1-cadenas1-thompson]]", "[[fuentes/programacion1-cadenas2-thompson]]"]
+aliases: ["Guía de Estudio — Parcial de Programación I, Clases 1-6 (Thompson)"]
 ---
 
 # Guía de Estudio — Programación I (Thompson), Clases 1 a 6

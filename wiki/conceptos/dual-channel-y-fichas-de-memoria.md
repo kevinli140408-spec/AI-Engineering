@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, ram, dual-channel, ecc, xmp, expo, kingston, instalacion]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
+aliases: ["Dual Channel y Fichas Técnicas de Memorias RAM"]
 ---
 
 # Dual Channel y Fichas Técnicas de Memorias RAM

@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [lenguaje-c, preprocesador, punteros, sintaxis]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Guía de Sintaxis del Lenguaje C"]
 ---
 
 # Guía de Sintaxis del Lenguaje C

@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [estructuras-de-control, secuencial, python]
 fuentes: ["[[fuentes/algoritmos-secuenciales-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]"]
+aliases: ["Estructura de Control Secuencial"]
 ---
 
 # Estructura de Control Secuencial

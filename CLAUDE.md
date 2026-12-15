@@ -41,10 +41,12 @@ creado: YYYY-MM-DD
 actualizado: YYYY-MM-DD
 tags: [tag1, tag2]
 fuentes: ["[[fuentes/nombre-de-fuente]]"]   # solo para entidades/conceptos/análisis
+aliases: ["Título Legible", "SIGLA"]          # opcional, ver abajo
 ---
 ```
 
 - `fuentes` se escribe como lista de wikilinks entre comillas (`"[[fuentes/x]]"`), no como nombres sueltos: así Obsidian los cuenta como enlaces (grafo, backlinks, clic en el panel de Propiedades) y Dataview los lee como links. Lista vacía: `fuentes: []`.
+- `aliases` lleva el `titulo` (salvo que sea idéntico al nombre de archivo, p. ej. `Grafos` en `grafos.md`) y sinónimos o siglas reales (`RAG`, `POO`). Sirve para que el buscador rápido y el autocompletado de `[[` encuentren la página por su título legible con acentos. No repetir un alias que ya use otra página; si cambia el `titulo`, actualizar también su alias.
 - Los artefactos de Claude (documentos de claude.ai) se registran como `tipo: fuente` con el tag `artefacto-claude` y el enlace en el cuerpo; inventario en [[entidades/claude-artifacts]].
 
 ### Contenido

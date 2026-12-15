@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, variables, estructura-secuencial, uade]
+aliases: ["Clase 2 — Algoritmos Secuenciales"]
 ---
 
 # Clase 2 — Algoritmos Secuenciales

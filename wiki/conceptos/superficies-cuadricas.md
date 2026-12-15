@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [geometria, superficies, 3d]
 fuentes: ["[[fuentes/superficies-uade]]"]
+aliases: ["Superficies Cilíndricas y Cuádricas"]
 ---
 
 # Superficies Cilíndricas y Cuádricas

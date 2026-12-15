@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, autovalores, diagonalizacion, uade]
+aliases: ["Autovalores, Autovectores y Diagonalización — UADE"]
 ---
 
 # Autovalores, Autovectores y Diagonalización — UADE

@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, sistemas-de-ecuaciones, uade]
+aliases: ["Sistemas de Ecuaciones Lineales — UADE"]
 ---
 
 # Sistemas de Ecuaciones Lineales — UADE

@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, validez, razonamiento]
 fuentes: ["[[fuentes/validez-razonamientos-mm]]"]
+aliases: ["Validez de Razonamientos"]
 ---
 
 # Validez de Razonamientos

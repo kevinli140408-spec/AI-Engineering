@@ -5,6 +5,7 @@ creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [json, python, modulo-json, serializacion, jsonl]
 fuentes: ["[[fuentes/programacion1-json-thompson]]"]
+aliases: ["JSON (JavaScript Object Notation)", "JavaScript Object Notation"]
 ---
 
 # JSON (JavaScript Object Notation)

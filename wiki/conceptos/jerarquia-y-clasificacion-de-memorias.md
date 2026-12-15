@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, jerarquia, volatilidad, latencia, acceso]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]"]
+aliases: ["Jerarquía y Clasificación de Memorias"]
 ---
 
 # Jerarquía y Clasificación de Memorias

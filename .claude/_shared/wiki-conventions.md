@@ -39,8 +39,8 @@ fuentes: ["[[fuentes/nombre-de-fuente]]"]   # solo para entidades/conceptos/anal
 - `tags`: lowercase, hyphenated, no `#` prefix. At least 1 tag.
 - `fuentes`: array of quoted wikilinks to `fuente` pages (`"[[fuentes/x]]"`, not bare names, URLs or paths) this page draws on. Quoted wikilinks make Obsidian count them as real links (graph, backlinks, clickable in the Properties panel) and Dataview reads them as links. Empty list: `fuentes: []`. Only present on `entidad`/`concepto`/`analisis` pages — a `tipo: fuente` page doesn't reference itself here; its own provenance (original file path, URL) goes in its body, not in frontmatter.
 
-**Optional extension field (not in `CLAUDE.md`, additive only):**
-- `aliases: [alias-uno, alias-dos]` — may be added to `entidad`/`concepto` pages to support the duplicate-detection rule in §5. This is a convenience field on top of the canonical schema, not a replacement for anything in it. Omit it if you'd rather keep pages strictly to the `CLAUDE.md` field set; duplicate detection still works via title matching without it, just less precisely.
+**`aliases` (defined in `CLAUDE.md` since 2026-12-15):**
+- `aliases: ["Título Legible", "SIGLA"]` — last key of the frontmatter. Contains the `titulo` (unless it is identical to the filename, e.g. `Grafos` for `grafos.md`) plus genuine synonyms or acronyms (`RAG`, `POO`, `Knowledge Graph`). It lets Obsidian's quick switcher and `[[` autocomplete find a page by its readable title with accents, and it supports the duplicate-detection rule in §5. Never use an alias that is already another page's alias or filename. If `titulo` changes, update its alias too.
 
 Weekly review reports (extension, §10) use a minimal variant: `tipo: weekly-review`, `creado:`.
 
@@ -60,8 +60,8 @@ Per `CLAUDE.md`, page bodies are **freeform**, not a fixed section template — 
 Before creating a new `concepto` or `entidad` page, check in this order — stop at the first match:
 
 1. **Exact match**: filename (case/accent-insensitive) already exists in the target folder → same page. Update, don't create.
-2. **Alias match** (only if you're using the optional `aliases:` field from §3): the new title appears in an existing page's `aliases:` list → same page. Update, don't create.
-3. **Strong title overlap**: new title shares ≥80% of its words with an existing title in the same folder (e.g. "Modelo de Lenguaje" vs "Modelos de Lenguaje Grandes" is *not* a match; "Claude Sonnet" vs "Claude Sonnet 4" *is*) → treat as the same concept, optionally add the new title to that page's `aliases:` if you're using that field, and update rather than create.
+2. **Alias match** (`aliases:` field, §3): the new title appears in an existing page's `aliases:` list → same page. Update, don't create.
+3. **Strong title overlap**: new title shares ≥80% of its words with an existing title in the same folder (e.g. "Modelo de Lenguaje" vs "Modelos de Lenguaje Grandes" is *not* a match; "Claude Sonnet" vs "Claude Sonnet 4" *is*) → treat as the same concept, add the new title to that page's `aliases:`, and update rather than create.
 4. **No match** → safe to create a new page.
 
 If steps 1-3 are ambiguous (genuinely unsure whether two things are the same concept), don't silently pick one — list both candidates and ask the user. This is also a case where `CLAUDE.md`'s general rule "preguntar antes de asumir" applies directly.

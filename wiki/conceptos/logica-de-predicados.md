@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, predicados, cuantificadores]
 fuentes: ["[[fuentes/logica-predicados-mm]]"]
+aliases: ["Lógica de Predicados"]
 ---
 
 # Lógica de Predicados

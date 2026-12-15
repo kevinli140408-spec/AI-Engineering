@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, listas, slicing, uade]
+aliases: ["Listas en Python — Clase Práctica y Teórica"]
 ---
 
 # Listas en Python — Clase Práctica y Teórica

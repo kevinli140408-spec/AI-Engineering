@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [python, programacion, introduccion, match-case]
+aliases: ["Programación I — Clase 1: Introducción"]
 ---
 
 # Programación I — Clase 1: Introducción

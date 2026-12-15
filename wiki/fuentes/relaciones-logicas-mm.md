@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, relaciones-logicas, uade]
+aliases: ["Relaciones Lógicas — Pensamiento Crítico y Comunicación"]
 ---
 
 # Relaciones Lógicas (Presentación 4)

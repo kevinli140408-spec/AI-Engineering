@@ -5,6 +5,7 @@ creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, historia-computacion]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]"]
+aliases: ["Historia de la Computación (Hardware)"]
 ---
 
 # Historia de la Computación (Hardware)

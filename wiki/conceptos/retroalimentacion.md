@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, propiedades-sistemicas, retroalimentacion, control]
 fuentes: ["[[fuentes/teoria-sistemas-clase3-uade]]", "[[fuentes/teoria-sistemas-clase4-uade]]", "[[fuentes/teoria-sistemas-clase6-uade]]"]
+aliases: ["Retroalimentación (Feedback)", "Feedback"]
 ---
 
 # Retroalimentación (Feedback)

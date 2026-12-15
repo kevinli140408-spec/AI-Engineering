@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
 tags: [artefacto-claude, arquitectura-de-computadoras, uade, tp, defensa-oral, almacenamiento]
+aliases: ["Artefacto: Guion de defensa del TPO Nº2 (Equipo 5) — Arquitectura de Computadoras"]
 ---
 
 # Artefacto: Guion de defensa del TPO Nº2 (Equipo 5)

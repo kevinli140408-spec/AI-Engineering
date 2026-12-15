@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [python, graficos, turtle, interfaz-grafica]
 fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
+aliases: ["Gráficos de Tortuga (módulo turtle)", "turtle"]
 ---
 
 # Gráficos de Tortuga (módulo turtle)

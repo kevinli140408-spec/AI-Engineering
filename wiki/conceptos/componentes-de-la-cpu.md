@@ -5,6 +5,7 @@ creado: 2026-08-19
 actualizado: 2026-10-24
 tags: [hardware, cpu, arquitectura-von-neumann]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase5-notas-uade]]"]
+aliases: ["Componentes Internos de la CPU"]
 ---
 
 # Componentes Internos de la CPU

@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, uade, clase4]
+aliases: ["Teoría de Sistemas — Clase 4: Teorías de la Información, Juegos, Caos y Cibernética"]
 ---
 
 # Teoría de Sistemas — Clase 4

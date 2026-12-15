@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, relaciones-logicas, tablas-de-verdad]
 fuentes: ["[[fuentes/relaciones-logicas-mm]]"]
+aliases: ["Relaciones Lógicas"]
 ---
 
 # Relaciones Lógicas

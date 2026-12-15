@@ -5,6 +5,7 @@ creado: 2026-08-19
 actualizado: 2026-12-15
 tags: [hardware, uade, arquitectura-von-neumann, sistemas-de-numeracion, representacion, alu]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]", "[[fuentes/arquitectura-computadoras-clase3-uade]]", "[[fuentes/arquitectura-computadoras-clase4-uade]]", "[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase6-uade]]", "[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
+aliases: ["Estructura del Curso de Arquitectura de Computadoras (UADE)"]
 ---
 
 # Estructura del Curso de Arquitectura de Computadoras (UADE)

@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [verificacion-formal, pruebas, precondiciones, postcondiciones]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Verificación Formal"]
 ---
 
 # Verificación Formal

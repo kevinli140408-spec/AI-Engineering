@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [python, funciones, lambda]
+aliases: ["Programación I — Clase 2: Funciones"]
 ---
 
 # Programación I — Clase 2: Funciones

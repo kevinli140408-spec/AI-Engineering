@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [algebra, numeros-complejos]
 fuentes: ["[[fuentes/complejos-uade]]"]
+aliases: ["Números Complejos"]
 ---
 
 # Números Complejos

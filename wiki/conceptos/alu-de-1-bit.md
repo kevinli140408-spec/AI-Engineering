@@ -5,6 +5,7 @@ creado: 2026-09-15
 actualizado: 2026-10-24
 tags: [alu, sumadores, circuitos-digitales, compuertas-logicas]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase6-uade]]", "[[fuentes/arquitectura-computadoras-clase6-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase6-apunte-uade]]"]
+aliases: ["Sumadores y ALU de 1 Bit"]
 ---
 
 # Sumadores y ALU de 1 Bit

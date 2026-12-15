@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [graphrag, rag, knowledge-graph, microsoft, comunidades, razonamiento]
 fuentes: []
+aliases: ["GraphRAG"]
 ---
 
 # GraphRAG

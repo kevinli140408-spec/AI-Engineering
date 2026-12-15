@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [python, tuplas, conjuntos, diccionarios]
+aliases: ["Programación I — Clase 7: Tuplas, Conjuntos y Diccionarios"]
 ---
 
 # Programación I — Clase 7: Tuplas, Conjuntos y Diccionarios

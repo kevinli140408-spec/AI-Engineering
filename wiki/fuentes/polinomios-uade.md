@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [algebra, polinomios, uade]
+aliases: ["Polinomios — Elementos de Álgebra y Geometría (UADE)"]
 ---
 
 # Polinomios — UADE

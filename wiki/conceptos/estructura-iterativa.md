@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-07-01
 tags: [estructuras-de-control, ciclos, while, for, python]
 fuentes: ["[[fuentes/control-flujo-ciclos-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]"]
+aliases: ["Estructura de Control Iterativa"]
 ---
 
 # Estructura de Control Iterativa

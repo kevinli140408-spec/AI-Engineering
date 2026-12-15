@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [listas-enlazadas, punteros, estructuras-dinamicas, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Listas Enlazadas (Punteros y Estructuras Dinámicas)"]
 ---
 
 # Listas Enlazadas (Punteros y Estructuras Dinámicas)

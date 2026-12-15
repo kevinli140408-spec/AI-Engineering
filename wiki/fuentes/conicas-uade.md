@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [geometria, conicas, uade]
+aliases: ["Cónicas — Elementos de Álgebra y Geometría (UADE)"]
 ---
 
 # Cónicas — UADE

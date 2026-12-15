@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, resolucion-de-problemas, toma-de-decisiones]
 fuentes: ["[[fuentes/teoria-sistemas-clase7-uade]]"]
+aliases: ["Resolución de Problemas y Toma de Decisiones"]
 ---
 
 # Resolución de Problemas y Toma de Decisiones

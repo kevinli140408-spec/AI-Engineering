@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, sistemas-de-informacion, organizaciones, tecnologia-de-la-informacion]
 fuentes: ["[[fuentes/teoria-sistemas-clase5-uade]]"]
+aliases: ["Sistemas de Información"]
 ---
 
 # Sistemas de Información

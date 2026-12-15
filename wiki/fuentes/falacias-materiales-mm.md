@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, falacias, argumentacion, uade]
+aliases: ["Falacias Materiales — Pensamiento Crítico y Comunicación"]
 ---
 
 # Falacias Materiales (Presentación 10)

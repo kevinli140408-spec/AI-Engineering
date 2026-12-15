@@ -5,6 +5,7 @@ creado: 2026-09-15
 actualizado: 2026-10-24
 tags: [algebra-de-boole, compuertas-logicas, circuitos-digitales]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase5-uade]]", "[[fuentes/arquitectura-computadoras-clase6-notas-uade]]", "[[fuentes/arquitectura-computadoras-clase6-apunte-uade]]"]
+aliases: ["Álgebra de Boole y Compuertas Lógicas"]
 ---
 
 # Álgebra de Boole y Compuertas Lógicas

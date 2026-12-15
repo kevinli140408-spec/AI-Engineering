@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [almacenamiento, raid, redundancia, disponibilidad, data-center]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
+aliases: ["RAID (Redundant Array of Independent Disks)", "Redundant Array of Independent Disks"]
 ---
 
 # RAID

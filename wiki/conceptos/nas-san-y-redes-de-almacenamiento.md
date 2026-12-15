@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [almacenamiento, nas, san, switch, redes, data-center, fibre-channel]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
+aliases: ["NAS, SAN y Redes de Almacenamiento"]
 ---
 
 # NAS, SAN y Redes de Almacenamiento

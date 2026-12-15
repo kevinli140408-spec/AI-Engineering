@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, validez, razonamiento, uade]
+aliases: ["Validez de Razonamientos — Pensamiento Crítico y Comunicación"]
 ---
 
 # Validez de Razonamientos (Presentación 6)

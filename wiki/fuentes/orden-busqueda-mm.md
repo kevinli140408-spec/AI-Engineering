@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, busqueda, ordenamiento, uade]
+aliases: ["Métodos de Búsqueda y Ordenamiento"]
 ---
 
 # Métodos de Búsqueda y Ordenamiento

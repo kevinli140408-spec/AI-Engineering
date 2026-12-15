@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [archivos, algoritmos, hash, indexacion, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Algoritmos de Procesamiento de Archivos"]
 ---
 
 # Algoritmos de Procesamiento de Archivos

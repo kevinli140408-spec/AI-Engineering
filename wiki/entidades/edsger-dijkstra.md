@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [persona, algoritmos, programacion-estructurada, verificacion-formal]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Edsger W. Dijkstra"]
 ---
 
 # Edsger W. Dijkstra

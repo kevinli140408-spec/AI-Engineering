@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [arquitectura-de-computadoras, uade, procesadores, cache, fabricacion, especificaciones, tp, apunte]
+aliases: ["Arquitectura de Computadoras — Clase 7: Procesadores modernos (apunte UADE)"]
 ---
 
 # Clase 7: Procesadores modernos (apunte UADE)

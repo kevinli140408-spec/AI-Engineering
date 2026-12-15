@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
 tags: [artefacto-claude, quimica, uade, guia-de-estudio, parcial]
+aliases: ["Artefacto: Guía de estudio de Fundamentos de Química (UADE)"]
 ---
 
 # Artefacto: Guía de estudio de Fundamentos de Química

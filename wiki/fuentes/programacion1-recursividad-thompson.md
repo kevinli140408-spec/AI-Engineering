@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [python, recursividad, torres-de-hanoi]
+aliases: ["Programación I — Clase 10: Recursividad"]
 ---
 
 # Programación I — Clase 10: Recursividad

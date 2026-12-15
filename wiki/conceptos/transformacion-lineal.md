@@ -5,6 +5,7 @@ creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, transformaciones-lineales]
 fuentes: ["[[fuentes/transformaciones-lineales-uade]]"]
+aliases: ["Transformación Lineal"]
 ---
 
 # Transformación Lineal

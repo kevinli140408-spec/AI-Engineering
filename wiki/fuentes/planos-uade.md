@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-07-28
 tags: [geometria, planos, uade]
+aliases: ["Planos y Rectas — Elementos de Álgebra y Geometría (UADE)"]
 ---
 
 # Planos y Rectas — UADE

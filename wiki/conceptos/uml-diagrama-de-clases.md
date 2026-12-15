@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-07-28
 tags: [uml, diagrama-de-clases, objetos, visibilidad, ocl]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Diagrama de Clases UML: Notación de Objetos y Clases"]
 ---
 
 # Diagrama de Clases UML: Notación de Objetos y Clases

@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [clase-abstracta, operacion-abstracta, herencia, poo, uml]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Clases Abstractas y Operaciones Abstractas"]
 ---
 
 # Clases Abstractas y Operaciones Abstractas

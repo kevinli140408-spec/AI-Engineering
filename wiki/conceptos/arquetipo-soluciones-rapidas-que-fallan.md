@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, arquetipos-sistemicos, pensamiento-sistemico]
 fuentes: ["[[fuentes/teoria-sistemas-clase9-uade]]"]
+aliases: ["Arquetipo: Soluciones Rápidas que Fallan"]
 ---
 
 # Arquetipo 9: Soluciones Rápidas que Fallan

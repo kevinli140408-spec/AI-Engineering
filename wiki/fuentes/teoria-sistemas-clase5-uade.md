@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, uade, clase5]
+aliases: ["Teoría de Sistemas — Clase 5: Organizaciones, Sistemas de Información e IA"]
 ---
 
 # Teoría de Sistemas — Clase 5

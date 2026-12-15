@@ -5,6 +5,7 @@ creado: 2026-09-09
 actualizado: 2026-12-15
 tags: [python, programacion, sintesis-de-curso]
 fuentes: ["[[fuentes/programacion1-introduccion-thompson]]", "[[fuentes/programacion1-funciones-thompson]]", "[[fuentes/programacion1-listas1-thompson]]", "[[fuentes/programacion1-listas2-thompson]]", "[[fuentes/programacion1-cadenas1-thompson]]", "[[fuentes/programacion1-cadenas2-thompson]]", "[[fuentes/programacion1-expresiones-regulares-thompson]]", "[[fuentes/programacion1-tuplas-conjuntos-diccionarios-thompson]]", "[[fuentes/programacion1-excepciones-thompson]]", "[[fuentes/programacion1-archivos-thompson]]", "[[fuentes/programacion1-json-thompson]]", "[[fuentes/programacion1-recursividad-thompson]]"]
+aliases: ["Estructura del curso Programación I (Lic. Ricardo Thompson)"]
 ---
 
 # Estructura del curso Programación I (Lic. Ricardo Thompson)

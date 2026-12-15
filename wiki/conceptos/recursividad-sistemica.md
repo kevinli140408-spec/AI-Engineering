@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, propiedades-sistemicas, recursividad]
 fuentes: ["[[fuentes/teoria-sistemas-clase3-uade]]"]
+aliases: ["Recursividad (Teoría de Sistemas)"]
 ---
 
 # Recursividad (Teoría de Sistemas)

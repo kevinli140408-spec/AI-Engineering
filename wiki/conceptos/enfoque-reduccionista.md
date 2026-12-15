@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, epistemologia, metodo-cientifico]
 fuentes: ["[[fuentes/teoria-sistemas-clase2-uade]]", "[[fuentes/teoria-sistemas-clase3-uade]]"]
+aliases: ["Enfoque Reduccionista / Mecanicista / Analítico"]
 ---
 
 # Enfoque Reduccionista / Mecanicista / Analítico

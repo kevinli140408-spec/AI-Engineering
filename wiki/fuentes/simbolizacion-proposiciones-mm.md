@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, simbolizacion, uade]
+aliases: ["Simbolización de Proposiciones — Pensamiento Crítico y Comunicación"]
 ---
 
 # Simbolización de Proposiciones — Pensamiento Crítico y Comunicación

@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [python, programacion, algoritmia, libro-de-texto, uji]
+aliases: ["Introducción a la Programación con Python 3 (Marzal, Gracia, García)"]
 ---
 
 # Introducción a la Programación con Python 3 (Marzal, Gracia, García)

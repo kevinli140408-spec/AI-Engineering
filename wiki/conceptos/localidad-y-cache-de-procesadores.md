@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [cache, localidad, rendimiento, multinucleo, prefetch]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
+aliases: ["Rendimiento, Localidad y Caché de Procesadores"]
 ---
 
 # Rendimiento, Localidad y Caché de Procesadores

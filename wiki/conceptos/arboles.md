@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [arboles, arbol-binario, arbol-binario-de-busqueda, estructuras-no-lineales, algoritmia]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Árboles (Generales, Binarios y de Búsqueda)"]
 ---
 
 # Árboles (Generales, Binarios y de Búsqueda)

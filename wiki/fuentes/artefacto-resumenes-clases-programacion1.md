@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-12-15
 actualizado: 2026-12-15
 tags: [artefacto-claude, programacion, python, resumen-de-clase, parcial]
+aliases: ["Artefacto: Resúmenes por clase de Programación I (clases 1-9)"]
 ---
 
 # Artefacto: Resúmenes por clase de Programación I

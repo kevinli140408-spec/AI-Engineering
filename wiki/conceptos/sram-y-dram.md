@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [memoria, ram, sram, dram, dimm, sincronia]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase8-apunte-uade]]", "[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
+aliases: ["SRAM y DRAM: Construcción, Módulos y Sincronía"]
 ---
 
 # SRAM y DRAM

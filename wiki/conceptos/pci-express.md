@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [pcie, carriles, ancho-de-banda, entrada-salida, compatibilidad]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase9-apuntes-uade]]"]
+aliases: ["PCI Express (PCIe) y Arquitectura de E/S Moderna", "PCIe"]
 ---
 
 # PCI Express (PCIe) y Arquitectura de E/S Moderna

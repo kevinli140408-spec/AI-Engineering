@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, demostracion, reglas-logicas, leyes-logicas]
 fuentes: ["[[fuentes/metodo-demostrativo-mm]]"]
+aliases: ["Método Demostrativo"]
 ---
 
 # Método Demostrativo

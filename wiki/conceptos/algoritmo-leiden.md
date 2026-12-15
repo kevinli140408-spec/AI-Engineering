@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-07-01
 tags: [algoritmo-leiden, deteccion-de-comunidades, grafos, graphrag]
 fuentes: []
+aliases: ["Algoritmo de Leiden"]
 ---
 
 # Algoritmo de Leiden

@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [busqueda, algoritmos, listas, python]
 fuentes: ["[[fuentes/orden-busqueda-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Algoritmos de Búsqueda"]
 ---
 
 # Algoritmos de Búsqueda

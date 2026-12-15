@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-09-09
 tags: [variables, tipos-de-datos, python]
 fuentes: ["[[fuentes/algoritmos-secuenciales-mm]]", "[[fuentes/guia-estudio-algoritmia-mm]]", "[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]", "[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-introduccion-thompson]]", "[[fuentes/programacion1-cadenas1-thompson]]"]
+aliases: ["Variable (Programación)"]
 ---
 
 # Variable (Programación)

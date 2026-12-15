@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, matrices, determinante, uade]
+aliases: ["Determinante y Matriz Inversa — UADE"]
 ---
 
 # Determinante y Matriz Inversa — UADE

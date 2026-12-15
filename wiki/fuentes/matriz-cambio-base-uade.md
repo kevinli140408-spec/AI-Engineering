@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, cambio-de-base, uade]
+aliases: ["Matriz de Cambio de Base — UADE"]
 ---
 
 # Matriz de Cambio de Base — UADE

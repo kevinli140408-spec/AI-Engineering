@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, pensamiento-computacional, uade]
+aliases: ["Clase 1 — Introducción al Pensamiento Computacional"]
 ---
 
 # Clase 1 — Introducción al Pensamiento Computacional

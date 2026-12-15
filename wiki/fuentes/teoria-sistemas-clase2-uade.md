@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, uade, clase2]
+aliases: ["Teoría de Sistemas — Clase 2: Enfoque Reduccionista vs. Enfoque Sistémico"]
 ---
 
 # Teoría de Sistemas — Clase 2

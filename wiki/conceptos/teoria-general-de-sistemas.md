@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, epistemologia, interdisciplinariedad]
 fuentes: ["[[fuentes/teoria-sistemas-clase1-uade]]", "[[fuentes/teoria-sistemas-clase2-uade]]"]
+aliases: ["Teoría General de Sistemas"]
 ---
 
 # Teoría General de Sistemas (TGS)

@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, uade, clase2, arquitectura-von-neumann]
+aliases: ["Arquitectura de Computadoras — Clase 2: Semiconductores, Historia del Hardware y Von Neumann"]
 ---
 
 # Arquitectura de Computadoras — Clase 2

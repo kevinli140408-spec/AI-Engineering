@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-03
 actualizado: 2026-08-03
 tags: [algebra-lineal, espacios-vectoriales, subespacios, uade]
+aliases: ["Espacios Vectoriales y Subespacios — UADE"]
 ---
 
 # Espacios Vectoriales y Subespacios — UADE

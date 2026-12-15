@@ -5,6 +5,7 @@ creado: 2026-07-01
 actualizado: 2026-09-09
 tags: [conjuntos, set, python, estructuras-de-datos]
 fuentes: ["[[fuentes/introduccion-a-la-programacion-con-python-3]]", "[[fuentes/programacion1-tuplas-conjuntos-diccionarios-thompson]]"]
+aliases: ["Conjuntos (Sets)", "Sets"]
 ---
 
 # Conjuntos (Sets)

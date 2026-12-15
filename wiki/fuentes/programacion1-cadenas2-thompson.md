@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [python, cadenas, f-strings]
+aliases: ["Programación I — Clase 6: Cadenas de Caracteres (Segunda Parte)"]
 ---
 
 # Programación I — Clase 6: Cadenas de Caracteres (Segunda Parte)

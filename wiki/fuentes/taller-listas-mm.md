@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, listas, uade]
+aliases: ["Taller — Estructuras de Datos: Listas"]
 ---
 
 # Taller — Estructuras de Datos: Listas

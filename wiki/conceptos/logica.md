@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, filosofia, razonamiento]
 fuentes: ["[[fuentes/logica-mm]]", "[[fuentes/razonamientos-mm]]"]
+aliases: ["Lógica"]
 ---
 
 # Lógica

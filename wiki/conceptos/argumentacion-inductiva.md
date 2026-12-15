@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, induccion, razonamiento]
 fuentes: ["[[fuentes/argumentacion-inductiva-mm]]"]
+aliases: ["Argumentación Inductiva"]
 ---
 
 # Argumentación Inductiva

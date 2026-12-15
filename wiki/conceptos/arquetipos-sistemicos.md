@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, pensamiento-sistemico, arquetipos-sistemicos, quinta-disciplina]
 fuentes: ["[[fuentes/teoria-sistemas-clase9-uade]]"]
+aliases: ["Arquetipos Sistémicos"]
 ---
 
 # Arquetipos Sistémicos

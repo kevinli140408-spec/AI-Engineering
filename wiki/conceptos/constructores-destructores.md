@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [constructores, destructores, recoleccion-de-basura, poo, cpp, java, csharp]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Constructores y Destructores"]
 ---
 
 # Constructores y Destructores

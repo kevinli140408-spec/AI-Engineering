@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [arquitectura-de-computadoras, uade, compuertas-logicas, sumadores, alu, erratas, tp, apunte]
+aliases: ["Arquitectura de Computadoras — Clase 6: Apunte organizado con erratas (UADE)"]
 ---
 
 # Clase 6: Apunte organizado con erratas (UADE)

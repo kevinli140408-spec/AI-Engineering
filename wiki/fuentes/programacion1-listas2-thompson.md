@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [python, listas, matrices, lambda, comprension-de-listas]
+aliases: ["Programación I — Clase 4: Listas (Segunda Parte)"]
 ---
 
 # Programación I — Clase 4: Listas (Segunda Parte)

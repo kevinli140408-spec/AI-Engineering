@@ -5,6 +5,7 @@ creado: 2026-10-24
 actualizado: 2026-10-24
 tags: [fabricacion, silicio, oblea, fotolitografia, semiconductores]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase7-apunte-uade]]"]
+aliases: ["Fabricación de Microprocesadores"]
 ---
 
 # Fabricación de Microprocesadores

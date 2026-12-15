@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, uade, clase1, electricidad]
+aliases: ["Arquitectura de Computadoras — Clase 1: Hardware, Electricidad y Uso de IA"]
 ---
 
 # Arquitectura de Computadoras — Clase 1

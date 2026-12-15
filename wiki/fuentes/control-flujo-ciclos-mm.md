@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, ciclos, while, for, uade]
+aliases: ["Control de Flujo y Ciclos en Python"]
 ---
 
 # Control de Flujo y Ciclos en Python

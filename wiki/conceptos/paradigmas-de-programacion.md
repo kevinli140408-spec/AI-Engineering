@@ -5,6 +5,7 @@ creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [paradigmas, programacion, poo, historia-lenguajes]
 fuentes: ["[[fuentes/joyanes-aguilar-fundamentos-de-programacion]]"]
+aliases: ["Paradigmas de Programación"]
 ---
 
 # Paradigmas de Programación

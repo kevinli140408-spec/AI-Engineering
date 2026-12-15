@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [geometria, superficies, uade]
+aliases: ["Superficies Cilíndricas y Cuádricas — Elementos de Álgebra y Geometría (UADE)"]
 ---
 
 # Superficies Cilíndricas y Cuádricas — UADE

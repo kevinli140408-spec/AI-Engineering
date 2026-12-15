@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, uade, clase3, sistemas-de-numeracion]
+aliases: ["Arquitectura de Computadoras — Clase 3: Repaso de Arquitecturas y Sistemas de Numeración"]
 ---
 
 # Arquitectura de Computadoras — Clase 3

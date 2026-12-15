@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [python, excepciones, try-except]
+aliases: ["Programación I — Clase 8: Tratamiento de Errores a través de Excepciones"]
 ---
 
 # Programación I — Clase 8: Tratamiento de Errores a través de Excepciones

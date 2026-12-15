@@ -5,6 +5,7 @@ creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, inteligencia-artificial, sistemas-expertos, redes-neuronales, iot]
 fuentes: ["[[fuentes/teoria-sistemas-clase5-uade]]"]
+aliases: ["Inteligencia Artificial, Sistemas Expertos, Redes Neuronales e IoT (visión organizacional)"]
 ---
 
 # Inteligencia Artificial en las Organizaciones

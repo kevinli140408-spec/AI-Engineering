@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [argumentacion, escritura, texto-argumentativo, uade]
+aliases: ["Textos Argumentativos — Pensamiento Crítico y Comunicación"]
 ---
 
 # Textos Argumentativos (Presentación 11)

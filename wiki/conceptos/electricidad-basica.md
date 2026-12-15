@@ -5,6 +5,7 @@ creado: 2026-08-19
 actualizado: 2026-08-19
 tags: [hardware, electricidad, ley-de-ohm]
 fuentes: ["[[fuentes/arquitectura-computadoras-clase1-uade]]", "[[fuentes/arquitectura-computadoras-clase2-uade]]"]
+aliases: ["Electricidad Básica Aplicada a Hardware"]
 ---
 
 # Electricidad Básica Aplicada a Hardware

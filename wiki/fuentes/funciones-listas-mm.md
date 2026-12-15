@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-30
 actualizado: 2026-06-30
 tags: [algoritmia, funciones, listas, programacion-modular, uade]
+aliases: ["Clase 6 — Funciones y Listas"]
 ---
 
 # Clase 6 — Funciones y Listas

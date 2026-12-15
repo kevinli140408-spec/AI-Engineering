@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-09-09
 actualizado: 2026-09-09
 tags: [python, expresiones-regulares, modulo-re]
+aliases: ["Programación I — Clase 6b: Expresiones Regulares"]
 ---
 
 # Programación I — Clase 6b: Expresiones Regulares

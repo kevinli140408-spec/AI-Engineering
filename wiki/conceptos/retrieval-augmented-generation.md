@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [rag, llm, recuperacion, generacion, arquitectura]
 fuentes: []
+aliases: ["Retrieval-Augmented Generation (RAG)", "RAG"]
 ---
 
 # Retrieval-Augmented Generation (RAG)

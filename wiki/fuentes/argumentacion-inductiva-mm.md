@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, induccion, razonamiento, uade]
+aliases: ["Argumentación Inductiva — Pensamiento Crítico y Comunicación"]
 ---
 
 # Argumentación Inductiva (Presentación 9)

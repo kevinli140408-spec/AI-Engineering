@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-06-29
 actualizado: 2026-06-29
 tags: [logica, predicados, cuantificadores, uade]
+aliases: ["Lógica de Predicados — Pensamiento Crítico y Comunicación"]
 ---
 
 # Lógica de Predicados (Presentación 8)

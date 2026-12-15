@@ -5,6 +5,7 @@ creado: 2026-06-29
 actualizado: 2026-06-30
 tags: [logica, tautologia, contradiccion, contingencia]
 fuentes: ["[[fuentes/tablas-de-verdad-mm]]"]
+aliases: ["Clasificación de Proposiciones"]
 ---
 
 # Clasificación de Proposiciones

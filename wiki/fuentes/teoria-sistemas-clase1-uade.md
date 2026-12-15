@@ -4,6 +4,7 @@ tipo: fuente
 creado: 2026-07-24
 actualizado: 2026-07-24
 tags: [teoria-de-sistemas, uade, clase1]
+aliases: ["Teoría de Sistemas — Clase 1: Introducción y Orígenes"]
 ---
 
 # Teoría de Sistemas — Clase 1
